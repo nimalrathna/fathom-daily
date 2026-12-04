@@ -71,7 +71,10 @@ Rules:
 - An answer appears in **one** list only. The pearl is not repeated anywhere else.
 - Every answer must truly satisfy the prompt. Check each one; leave out anything doubtful.
 - Add the aliases people will really type: short forms, other spellings (British and American),
-  common names, plurals where natural. Don't list misspellings: the app handles typos.
+  common names, plurals where natural, the local-language name (München, Firenze, Praha) and
+  well-known nicknames or informal names (Big Apple, Sausage Dog). Daily answers are judged only
+  against these lists, so a nickname that is missing gets rejected. Don't list misspellings: the
+  app handles typos, but only small ones, so a nickname is never "close enough" to its real name.
 - Prompts must have a long tail: at least 70 valid answers in total, and preferably far more.
   Avoid prompts with one tiny fixed set (e.g. "Name a primary colour").
 - Mix 7 different categories in a day, e.g. food, geography, animals, science, sport, arts,

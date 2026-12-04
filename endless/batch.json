@@ -1730,6 +1730,14 @@
     {
      "name": "Moorea",
      "aliases": []
+    },
+    {
+     "name": "Little Saint James",
+     "aliases": [
+      "Little St James",
+      "Little St. James",
+      "Epstein Island"
+     ]
     }
    ]
   },
@@ -12489,7 +12497,9 @@
      },
      {
       "name": "Rome",
-      "aliases": []
+      "aliases": [
+       "Roma"
+      ]
      },
      {
       "name": "Berlin",
@@ -12511,19 +12521,27 @@
      },
      {
       "name": "Vienna",
-      "aliases": []
+      "aliases": [
+       "Wien"
+      ]
      },
      {
       "name": "Prague",
-      "aliases": []
+      "aliases": [
+       "Praha"
+      ]
      },
      {
       "name": "Athens",
-      "aliases": []
+      "aliases": [
+       "Athina"
+      ]
      },
      {
       "name": "Lisbon",
-      "aliases": []
+      "aliases": [
+       "Lisboa"
+      ]
      },
      {
       "name": "Dublin",
@@ -12531,23 +12549,35 @@
      },
      {
       "name": "Venice",
-      "aliases": []
+      "aliases": [
+       "Venezia"
+      ]
      },
      {
       "name": "Milan",
-      "aliases": []
+      "aliases": [
+       "Milano"
+      ]
      },
      {
       "name": "Munich",
-      "aliases": []
+      "aliases": [
+       "München",
+       "Muenchen"
+      ]
      },
      {
       "name": "Brussels",
-      "aliases": []
+      "aliases": [
+       "Bruxelles",
+       "Brussel"
+      ]
      },
      {
       "name": "Florence",
-      "aliases": []
+      "aliases": [
+       "Firenze"
+      ]
      },
      {
       "name": "Edinburgh",
@@ -12563,7 +12593,10 @@
      },
      {
       "name": "Copenhagen",
-      "aliases": []
+      "aliases": [
+       "København",
+       "Kobenhavn"
+      ]
      },
      {
       "name": "Stockholm",
@@ -12575,7 +12608,9 @@
      },
      {
       "name": "Warsaw",
-      "aliases": []
+      "aliases": [
+       "Warszawa"
+      ]
      },
      {
       "name": "Manchester",
@@ -12643,7 +12678,10 @@
      },
      {
       "name": "Cologne",
-      "aliases": []
+      "aliases": [
+       "Köln",
+       "Koln"
+      ]
      },
      {
       "name": "Düsseldorf",
@@ -12665,11 +12703,15 @@
      },
      {
       "name": "Naples",
-      "aliases": []
+      "aliases": [
+       "Napoli"
+      ]
      },
      {
       "name": "Turin",
-      "aliases": []
+      "aliases": [
+       "Torino"
+      ]
      },
      {
       "name": "Bologna",
@@ -12685,7 +12727,9 @@
      },
      {
       "name": "Seville",
-      "aliases": []
+      "aliases": [
+       "Sevilla"
+      ]
      },
      {
       "name": "Valencia",
@@ -12713,11 +12757,15 @@
      },
      {
       "name": "The Hague",
-      "aliases": []
+      "aliases": [
+       "Den Haag"
+      ]
      },
      {
       "name": "Antwerp",
-      "aliases": []
+      "aliases": [
+       "Antwerpen"
+      ]
      },
      {
       "name": "Bruges",
@@ -12875,7 +12923,10 @@
      },
      {
       "name": "Gothenburg",
-      "aliases": []
+      "aliases": [
+       "Göteborg",
+       "Goteborg"
+      ]
      },
      {
       "name": "Malmö",
