@@ -65,7 +65,7 @@ daily round. Rounds 1–7 are dive 1, 8–14 dive 2, and so on. The app counts d
 | `rare` | 30–150 | valid answers that only a few players would think of | 60 |
 | `redHerring` | 1–3 | the "clever" obscure-sounding pick that lots of people actually choose | 15 |
 | `pearl` | exactly 1 | one hand-picked valid answer that is obscure but gettable, and satisfying to find | 100 |
-| `deepCuts` | 25 or more | further valid answers, rarer still | 85 |
+| `deepCuts` | 100 or more | further valid answers, rarer still | 85 |
 
 Rules:
 - An answer appears in **one** list only. The pearl is not repeated anywhere else.
@@ -75,8 +75,18 @@ Rules:
   well-known nicknames or informal names (Big Apple, Sausage Dog). Daily answers are judged only
   against these lists, so a nickname that is missing gets rejected. Don't list misspellings: the
   app handles typos, but only small ones, so a nickname is never "close enough" to its real name.
-- Prompts must have a long tail: at least 70 valid answers in total, and preferably far more.
-  Avoid prompts with one tiny fixed set (e.g. "Name a primary colour").
+- The lists must be big: **at least 200 answers per prompt**, and 300 or more where the topic
+  allows. Players type obscure but real answers, and anything missing is rejected or, worse,
+  "corrected" into a listed answer that looks similar. Include answers from every continent, not
+  only famous ones: for rivers, the Nepean and Hawkesbury as well as the Nile.
+- Look-alikes: for every answer you list, think of other real answers spelled within a letter or two
+  of it and list those too (Neman and Nepean, Dnieper and Dniester, Paris and Patras, Stegosaurus
+  and Segnosaurus). The app treats a near-miss as a typo of the listed answer, so a missing
+  look-alike gets turned into the wrong one.
+- The only exception is a complete closed set, such as all 118 elements: list every answer and add
+  `"closedSet": true` to that round. Use such prompts rarely.
+- Prompts must have a long tail: at least 300 valid answers exist. Avoid prompts with one tiny
+  fixed set (e.g. "Name a primary colour").
 - Mix 7 different categories in a day, e.g. food, geography, animals, science, sport, arts,
   everyday things, history, language. Keep the prompts fair for players anywhere in the world,
   not only in one country.

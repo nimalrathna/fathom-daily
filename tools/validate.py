@@ -17,6 +17,7 @@ BATCH_ROUNDS = 28  # the free Endless batch: 4 dives of 7
 TIERS = ["shallows", "schooler", "rare", "redHerring"]
 COUNTS = {"shallows": (5, 5), "schooler": (15, 25), "rare": (30, 150), "redHerring": (1, 3)}
 MIN_DEEP_CUTS = 25
+MIN_TOTAL = 200  # answers per prompt across all lists
 
 
 def key(s):
@@ -128,6 +129,11 @@ def validate(path):
         else:
             for e in deep:
                 claim(check_entry(e, f"{where} deepCuts", problems), "deepCuts")
+        total = sum(len(a.get(t) or []) for t in TIERS) + 1 + (len(deep) if isinstance(deep, list) else 0)
+        # A complete closed set (all 118 elements, all 88 constellations) can't reach the minimum.
+        if total < MIN_TOTAL and r.get("closedSet") is not True:
+            problems.append(f"{where}: only {total} answers; list at least {MIN_TOTAL} (more real answers, "
+                            f"including look-alikes of listed ones)")
 
     return [f"{path}: {p}" for p in problems]
 
