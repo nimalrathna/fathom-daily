@@ -1,0 +1,9587 @@
+{
+  "date": "2026-12-13",
+  "number": 10,
+  "rounds": [
+    {
+      "prompt": "Name a soup or stew",
+      "category": "Food",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Chicken Noodle Soup",
+            "aliases": [
+              "Chicken Soup"
+            ]
+          },
+          {
+            "name": "Tomato Soup",
+            "aliases": []
+          },
+          {
+            "name": "Minestrone",
+            "aliases": []
+          },
+          {
+            "name": "French Onion Soup",
+            "aliases": [
+              "Onion Soup"
+            ]
+          },
+          {
+            "name": "Beef Stew",
+            "aliases": [
+              "Stew"
+            ]
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Clam Chowder",
+            "aliases": [
+              "New England Clam Chowder",
+              "Chowder"
+            ]
+          },
+          {
+            "name": "Pho",
+            "aliases": [
+              "Phở"
+            ]
+          },
+          {
+            "name": "Ramen",
+            "aliases": []
+          },
+          {
+            "name": "Miso Soup",
+            "aliases": [
+              "Miso"
+            ]
+          },
+          {
+            "name": "Goulash",
+            "aliases": [
+              "Gulyás"
+            ]
+          },
+          {
+            "name": "Borscht",
+            "aliases": [
+              "Borsch",
+              "Borshch"
+            ]
+          },
+          {
+            "name": "Gazpacho",
+            "aliases": []
+          },
+          {
+            "name": "Lentil Soup",
+            "aliases": []
+          },
+          {
+            "name": "Pea Soup",
+            "aliases": [
+              "Split Pea Soup"
+            ]
+          },
+          {
+            "name": "Mushroom Soup",
+            "aliases": [
+              "Cream of Mushroom Soup"
+            ]
+          },
+          {
+            "name": "Pumpkin Soup",
+            "aliases": []
+          },
+          {
+            "name": "Potato Soup",
+            "aliases": []
+          },
+          {
+            "name": "Broccoli Cheddar Soup",
+            "aliases": []
+          },
+          {
+            "name": "Hot and Sour Soup",
+            "aliases": []
+          },
+          {
+            "name": "Wonton Soup",
+            "aliases": []
+          },
+          {
+            "name": "Tom Yum",
+            "aliases": [
+              "Tom Yum Goong"
+            ]
+          },
+          {
+            "name": "Laksa",
+            "aliases": []
+          },
+          {
+            "name": "Bouillabaisse",
+            "aliases": []
+          },
+          {
+            "name": "Irish Stew",
+            "aliases": []
+          },
+          {
+            "name": "Chili",
+            "aliases": [
+              "Chilli",
+              "Chili con Carne",
+              "Chilli con Carne"
+            ]
+          },
+          {
+            "name": "Cock-a-Leekie",
+            "aliases": [
+              "Cock a Leekie Soup"
+            ]
+          }
+        ],
+        "rare": [
+          {
+            "name": "Scotch Broth",
+            "aliases": []
+          },
+          {
+            "name": "Mulligatawny",
+            "aliases": []
+          },
+          {
+            "name": "Vichyssoise",
+            "aliases": []
+          },
+          {
+            "name": "Cawl",
+            "aliases": []
+          },
+          {
+            "name": "Pot-au-Feu",
+            "aliases": [
+              "Pot au Feu"
+            ]
+          },
+          {
+            "name": "Cassoulet",
+            "aliases": []
+          },
+          {
+            "name": "Coq au Vin",
+            "aliases": []
+          },
+          {
+            "name": "Boeuf Bourguignon",
+            "aliases": [
+              "Beef Bourguignon",
+              "Bourguignon"
+            ]
+          },
+          {
+            "name": "Navarin",
+            "aliases": []
+          },
+          {
+            "name": "Blanquette de Veau",
+            "aliases": [
+              "Blanquette"
+            ]
+          },
+          {
+            "name": "Daube",
+            "aliases": []
+          },
+          {
+            "name": "Garbure",
+            "aliases": []
+          },
+          {
+            "name": "Soupe au Pistou",
+            "aliases": [
+              "Pistou"
+            ]
+          },
+          {
+            "name": "Ribollita",
+            "aliases": []
+          },
+          {
+            "name": "Pasta e Fagioli",
+            "aliases": [
+              "Pasta Fazool"
+            ]
+          },
+          {
+            "name": "Stracciatella",
+            "aliases": []
+          },
+          {
+            "name": "Cacciucco",
+            "aliases": []
+          },
+          {
+            "name": "Zuppa Toscana",
+            "aliases": []
+          },
+          {
+            "name": "Acquacotta",
+            "aliases": []
+          },
+          {
+            "name": "Caldo Verde",
+            "aliases": []
+          },
+          {
+            "name": "Sopa de Lima",
+            "aliases": [
+              "Lime Soup"
+            ]
+          },
+          {
+            "name": "Pozole",
+            "aliases": [
+              "Posole"
+            ]
+          },
+          {
+            "name": "Menudo",
+            "aliases": []
+          },
+          {
+            "name": "Tortilla Soup",
+            "aliases": [
+              "Sopa de Tortilla"
+            ]
+          },
+          {
+            "name": "Caldo de Pollo",
+            "aliases": []
+          },
+          {
+            "name": "Sancocho",
+            "aliases": []
+          },
+          {
+            "name": "Ajiaco",
+            "aliases": []
+          },
+          {
+            "name": "Locro",
+            "aliases": []
+          },
+          {
+            "name": "Feijoada",
+            "aliases": []
+          },
+          {
+            "name": "Moqueca",
+            "aliases": []
+          },
+          {
+            "name": "Callaloo",
+            "aliases": [
+              "Callaloo Soup"
+            ]
+          },
+          {
+            "name": "Pepperpot",
+            "aliases": [
+              "Pepper Pot"
+            ]
+          },
+          {
+            "name": "Egusi Soup",
+            "aliases": [
+              "Egusi"
+            ]
+          },
+          {
+            "name": "Groundnut Stew",
+            "aliases": [
+              "Maafe",
+              "Mafe"
+            ]
+          },
+          {
+            "name": "Harira",
+            "aliases": []
+          },
+          {
+            "name": "Chorba",
+            "aliases": []
+          },
+          {
+            "name": "Tagine",
+            "aliases": [
+              "Tajine"
+            ]
+          },
+          {
+            "name": "Shorba",
+            "aliases": []
+          },
+          {
+            "name": "Dal",
+            "aliases": [
+              "Dhal",
+              "Daal",
+              "Dahl"
+            ]
+          },
+          {
+            "name": "Sambar",
+            "aliases": [
+              "Sambhar"
+            ]
+          },
+          {
+            "name": "Rasam",
+            "aliases": []
+          },
+          {
+            "name": "Kadhi",
+            "aliases": []
+          },
+          {
+            "name": "Tom Kha Gai",
+            "aliases": [
+              "Tom Kha"
+            ]
+          },
+          {
+            "name": "Sinigang",
+            "aliases": []
+          },
+          {
+            "name": "Tinola",
+            "aliases": []
+          },
+          {
+            "name": "Bulalo",
+            "aliases": []
+          },
+          {
+            "name": "Kimchi Jjigae",
+            "aliases": [
+              "Kimchi Stew",
+              "Kimchi Soup"
+            ]
+          },
+          {
+            "name": "Sundubu Jjigae",
+            "aliases": [
+              "Soondubu"
+            ]
+          },
+          {
+            "name": "Doenjang Jjigae",
+            "aliases": []
+          },
+          {
+            "name": "Samgyetang",
+            "aliases": []
+          },
+          {
+            "name": "Seolleongtang",
+            "aliases": []
+          },
+          {
+            "name": "Oxtail Soup",
+            "aliases": []
+          },
+          {
+            "name": "Shchi",
+            "aliases": [
+              "Schi"
+            ]
+          },
+          {
+            "name": "Solyanka",
+            "aliases": [
+              "Soljanka"
+            ]
+          },
+          {
+            "name": "Ukha",
+            "aliases": []
+          },
+          {
+            "name": "Avgolemono",
+            "aliases": []
+          },
+          {
+            "name": "Shark Fin Soup",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Brunswick Stew",
+            "aliases": []
+          },
+          {
+            "name": "Bird's Nest Soup",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Cullen Skink",
+          "aliases": []
+        },
+        "pearlBlurb": "Cullen Skink is a thick Scottish soup of smoked haddock, potato and onion from the town of Cullen.",
+        "validityRule": "Any named soup, stew or broth dish."
+      },
+      "deepCuts": [
+        {
+          "name": "Okroshka",
+          "aliases": []
+        },
+        {
+          "name": "Rassolnik",
+          "aliases": []
+        },
+        {
+          "name": "Kharcho",
+          "aliases": []
+        },
+        {
+          "name": "Fasolada",
+          "aliases": [
+            "Fasolatha"
+          ]
+        },
+        {
+          "name": "Tarator",
+          "aliases": []
+        },
+        {
+          "name": "Bak Kut Teh",
+          "aliases": []
+        },
+        {
+          "name": "Cream of Chicken Soup",
+          "aliases": []
+        },
+        {
+          "name": "Cream of Tomato Soup",
+          "aliases": []
+        },
+        {
+          "name": "Cream of Celery Soup",
+          "aliases": []
+        },
+        {
+          "name": "Cream of Asparagus Soup",
+          "aliases": []
+        },
+        {
+          "name": "Carrot Soup",
+          "aliases": []
+        },
+        {
+          "name": "Carrot and Coriander Soup",
+          "aliases": []
+        },
+        {
+          "name": "Leek and Potato Soup",
+          "aliases": [
+            "Potato and Leek Soup"
+          ]
+        },
+        {
+          "name": "Parsnip Soup",
+          "aliases": []
+        },
+        {
+          "name": "Butternut Squash Soup",
+          "aliases": [
+            "Butternut Soup"
+          ]
+        },
+        {
+          "name": "Sweet Potato Soup",
+          "aliases": []
+        },
+        {
+          "name": "Cauliflower Soup",
+          "aliases": []
+        },
+        {
+          "name": "Broccoli Soup",
+          "aliases": []
+        },
+        {
+          "name": "Spinach Soup",
+          "aliases": []
+        },
+        {
+          "name": "Watercress Soup",
+          "aliases": []
+        },
+        {
+          "name": "Nettle Soup",
+          "aliases": []
+        },
+        {
+          "name": "Sorrel Soup",
+          "aliases": []
+        },
+        {
+          "name": "Asparagus Soup",
+          "aliases": []
+        },
+        {
+          "name": "Celery Soup",
+          "aliases": []
+        },
+        {
+          "name": "Beetroot Soup",
+          "aliases": [
+            "Beet Soup"
+          ]
+        },
+        {
+          "name": "Cabbage Soup",
+          "aliases": []
+        },
+        {
+          "name": "Bean Soup",
+          "aliases": []
+        },
+        {
+          "name": "Black Bean Soup",
+          "aliases": []
+        },
+        {
+          "name": "Navy Bean Soup",
+          "aliases": []
+        },
+        {
+          "name": "White Bean Soup",
+          "aliases": []
+        },
+        {
+          "name": "Ham and Bean Soup",
+          "aliases": []
+        },
+        {
+          "name": "Chickpea Soup",
+          "aliases": []
+        },
+        {
+          "name": "Barley Soup",
+          "aliases": [
+            "Beef Barley Soup"
+          ]
+        },
+        {
+          "name": "Lamb Stew",
+          "aliases": []
+        },
+        {
+          "name": "Pork Stew",
+          "aliases": []
+        },
+        {
+          "name": "Chicken Stew",
+          "aliases": []
+        },
+        {
+          "name": "Fish Stew",
+          "aliases": []
+        },
+        {
+          "name": "Seafood Stew",
+          "aliases": []
+        },
+        {
+          "name": "Seafood Chowder",
+          "aliases": [
+            "Fish Chowder"
+          ]
+        },
+        {
+          "name": "Corn Chowder",
+          "aliases": []
+        },
+        {
+          "name": "Manhattan Clam Chowder",
+          "aliases": []
+        },
+        {
+          "name": "Cioppino",
+          "aliases": []
+        },
+        {
+          "name": "Lobster Bisque",
+          "aliases": [
+            "Bisque"
+          ]
+        },
+        {
+          "name": "Crab Bisque",
+          "aliases": []
+        },
+        {
+          "name": "Shrimp Bisque",
+          "aliases": []
+        },
+        {
+          "name": "She-Crab Soup",
+          "aliases": []
+        },
+        {
+          "name": "Gumbo",
+          "aliases": []
+        },
+        {
+          "name": "Etouffee",
+          "aliases": [
+            "Étouffée"
+          ]
+        },
+        {
+          "name": "Burgoo",
+          "aliases": []
+        },
+        {
+          "name": "Booyah",
+          "aliases": []
+        },
+        {
+          "name": "Mulligan Stew",
+          "aliases": []
+        },
+        {
+          "name": "Cincinnati Chili",
+          "aliases": []
+        },
+        {
+          "name": "Chicken and Dumplings",
+          "aliases": []
+        },
+        {
+          "name": "Matzo Ball Soup",
+          "aliases": [
+            "Matzah Ball Soup"
+          ]
+        },
+        {
+          "name": "Cholent",
+          "aliases": []
+        },
+        {
+          "name": "Mercimek Çorbası",
+          "aliases": [
+            "Mercimek Corbasi",
+            "Turkish Lentil Soup"
+          ]
+        },
+        {
+          "name": "Ezogelin Soup",
+          "aliases": [
+            "Ezogelin Corbasi"
+          ]
+        },
+        {
+          "name": "Tarhana Soup",
+          "aliases": [
+            "Tarhana"
+          ]
+        },
+        {
+          "name": "Işkembe Çorbası",
+          "aliases": [
+            "Iskembe Corbasi",
+            "Tripe Soup"
+          ]
+        },
+        {
+          "name": "Khoresh",
+          "aliases": [
+            "Khoresht"
+          ]
+        },
+        {
+          "name": "Ghormeh Sabzi",
+          "aliases": [
+            "Qormeh Sabzi"
+          ]
+        },
+        {
+          "name": "Fesenjan",
+          "aliases": [
+            "Fesenjoon"
+          ]
+        },
+        {
+          "name": "Ash Reshteh",
+          "aliases": [
+            "Ash-e Reshteh"
+          ]
+        },
+        {
+          "name": "Abgoosht",
+          "aliases": [
+            "Dizi"
+          ]
+        },
+        {
+          "name": "Chakhokhbili",
+          "aliases": []
+        },
+        {
+          "name": "Lagman",
+          "aliases": []
+        },
+        {
+          "name": "Shurpa",
+          "aliases": []
+        },
+        {
+          "name": "Kapusniak",
+          "aliases": []
+        },
+        {
+          "name": "Zurek",
+          "aliases": [
+            "Żurek"
+          ]
+        },
+        {
+          "name": "Barszcz",
+          "aliases": []
+        },
+        {
+          "name": "Flaki",
+          "aliases": [
+            "Flaczki"
+          ]
+        },
+        {
+          "name": "Rosol",
+          "aliases": [
+            "Rosół"
+          ]
+        },
+        {
+          "name": "Krupnik",
+          "aliases": []
+        },
+        {
+          "name": "Kulajda",
+          "aliases": []
+        },
+        {
+          "name": "Gulaschsuppe",
+          "aliases": []
+        },
+        {
+          "name": "Kartoffelsuppe",
+          "aliases": []
+        },
+        {
+          "name": "Linsensuppe",
+          "aliases": []
+        },
+        {
+          "name": "Erbsensuppe",
+          "aliases": []
+        },
+        {
+          "name": "Eintopf",
+          "aliases": []
+        },
+        {
+          "name": "Pichelsteiner",
+          "aliases": []
+        },
+        {
+          "name": "Leberknödelsuppe",
+          "aliases": [
+            "Leberknoedelsuppe"
+          ]
+        },
+        {
+          "name": "Frittatensuppe",
+          "aliases": []
+        },
+        {
+          "name": "Halászlé",
+          "aliases": [
+            "Halaszle"
+          ]
+        },
+        {
+          "name": "Bableves",
+          "aliases": []
+        },
+        {
+          "name": "Ciorbă de Burtă",
+          "aliases": [
+            "Ciorba de Burta"
+          ]
+        },
+        {
+          "name": "Ciorbă de Perișoare",
+          "aliases": [
+            "Ciorba de Perisoare"
+          ]
+        },
+        {
+          "name": "Ciorbă",
+          "aliases": [
+            "Ciorba"
+          ]
+        },
+        {
+          "name": "Minestra",
+          "aliases": []
+        },
+        {
+          "name": "Zuppa di Pesce",
+          "aliases": []
+        },
+        {
+          "name": "Zuppa Pavese",
+          "aliases": [
+            "Pavese Soup"
+          ]
+        },
+        {
+          "name": "Zuppa di Cozze",
+          "aliases": []
+        },
+        {
+          "name": "Tortellini in Brodo",
+          "aliases": []
+        },
+        {
+          "name": "Canja",
+          "aliases": [
+            "Canja de Galinha"
+          ]
+        },
+        {
+          "name": "Açorda",
+          "aliases": [
+            "Acorda"
+          ]
+        },
+        {
+          "name": "Sopa da Pedra",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Ajo",
+          "aliases": [
+            "Garlic Soup"
+          ]
+        },
+        {
+          "name": "Cocido",
+          "aliases": [
+            "Cocido Madrileño"
+          ]
+        },
+        {
+          "name": "Fabada",
+          "aliases": [
+            "Fabada Asturiana"
+          ]
+        },
+        {
+          "name": "Salmorejo",
+          "aliases": []
+        },
+        {
+          "name": "Ajoblanco",
+          "aliases": []
+        },
+        {
+          "name": "Escudella",
+          "aliases": []
+        },
+        {
+          "name": "Caldereta",
+          "aliases": []
+        },
+        {
+          "name": "Caldo Gallego",
+          "aliases": []
+        },
+        {
+          "name": "Marmitako",
+          "aliases": []
+        },
+        {
+          "name": "Zarzuela",
+          "aliases": []
+        },
+        {
+          "name": "Bourride",
+          "aliases": []
+        },
+        {
+          "name": "Soupe de Poisson",
+          "aliases": [
+            "Fish Soup"
+          ]
+        },
+        {
+          "name": "Potage Parmentier",
+          "aliases": []
+        },
+        {
+          "name": "Velouté",
+          "aliases": [
+            "Veloute"
+          ]
+        },
+        {
+          "name": "Consommé",
+          "aliases": [
+            "Consomme"
+          ]
+        },
+        {
+          "name": "Waterzooi",
+          "aliases": []
+        },
+        {
+          "name": "Hutspot",
+          "aliases": []
+        },
+        {
+          "name": "Erwtensoep",
+          "aliases": [
+            "Snert"
+          ]
+        },
+        {
+          "name": "Stamppot",
+          "aliases": []
+        },
+        {
+          "name": "Carbonnade",
+          "aliases": [
+            "Carbonade Flamande"
+          ]
+        },
+        {
+          "name": "Kale Soup",
+          "aliases": []
+        },
+        {
+          "name": "Brown Windsor Soup",
+          "aliases": []
+        },
+        {
+          "name": "Mock Turtle Soup",
+          "aliases": []
+        },
+        {
+          "name": "Scouse",
+          "aliases": [
+            "Lobscouse"
+          ]
+        },
+        {
+          "name": "Lancashire Hotpot",
+          "aliases": [
+            "Hotpot"
+          ]
+        },
+        {
+          "name": "Stovies",
+          "aliases": []
+        },
+        {
+          "name": "Partan Bree",
+          "aliases": []
+        },
+        {
+          "name": "Cream of Leek Soup",
+          "aliases": []
+        },
+        {
+          "name": "Bean and Bacon Soup",
+          "aliases": []
+        },
+        {
+          "name": "Oxtail Stew",
+          "aliases": []
+        },
+        {
+          "name": "Chicken Soup with Rice",
+          "aliases": []
+        },
+        {
+          "name": "Egg Drop Soup",
+          "aliases": []
+        },
+        {
+          "name": "Corn Soup",
+          "aliases": []
+        },
+        {
+          "name": "Crab and Corn Soup",
+          "aliases": []
+        },
+        {
+          "name": "Sweet Corn Soup",
+          "aliases": []
+        },
+        {
+          "name": "Winter Melon Soup",
+          "aliases": []
+        },
+        {
+          "name": "Watercress and Pork Soup",
+          "aliases": []
+        },
+        {
+          "name": "Lotus Root Soup",
+          "aliases": []
+        },
+        {
+          "name": "Fish Maw Soup",
+          "aliases": []
+        },
+        {
+          "name": "Beef Noodle Soup",
+          "aliases": []
+        },
+        {
+          "name": "Lanzhou Beef Noodle Soup",
+          "aliases": [
+            "Lanzhou Lamian"
+          ]
+        },
+        {
+          "name": "Bun Bo Hue",
+          "aliases": [
+            "Bún Bò Huế"
+          ]
+        },
+        {
+          "name": "Bun Rieu",
+          "aliases": [
+            "Bún Riêu"
+          ]
+        },
+        {
+          "name": "Canh Chua",
+          "aliases": []
+        },
+        {
+          "name": "Hu Tieu",
+          "aliases": [
+            "Hủ Tiếu"
+          ]
+        },
+        {
+          "name": "Mi Quang",
+          "aliases": [
+            "Mì Quảng"
+          ]
+        },
+        {
+          "name": "Cao Lau",
+          "aliases": []
+        },
+        {
+          "name": "Khao Soi",
+          "aliases": []
+        },
+        {
+          "name": "Tom Saep",
+          "aliases": []
+        },
+        {
+          "name": "Gaeng Som",
+          "aliases": []
+        },
+        {
+          "name": "Gaeng Jued",
+          "aliases": []
+        },
+        {
+          "name": "Gaeng Liang",
+          "aliases": []
+        },
+        {
+          "name": "Kaeng Pa",
+          "aliases": []
+        },
+        {
+          "name": "Sayur Asem",
+          "aliases": []
+        },
+        {
+          "name": "Soto Ayam",
+          "aliases": [
+            "Soto"
+          ]
+        },
+        {
+          "name": "Rawon",
+          "aliases": []
+        },
+        {
+          "name": "Bakso",
+          "aliases": []
+        },
+        {
+          "name": "Sop Buntut",
+          "aliases": []
+        },
+        {
+          "name": "Sop Kambing",
+          "aliases": []
+        },
+        {
+          "name": "Laksa Lemak",
+          "aliases": []
+        },
+        {
+          "name": "Curry Laksa",
+          "aliases": []
+        },
+        {
+          "name": "Asam Laksa",
+          "aliases": []
+        },
+        {
+          "name": "Mohinga",
+          "aliases": []
+        },
+        {
+          "name": "Ohn No Khao Swe",
+          "aliases": []
+        },
+        {
+          "name": "Shan Noodle Soup",
+          "aliases": []
+        },
+        {
+          "name": "Thukpa",
+          "aliases": []
+        },
+        {
+          "name": "Thenthuk",
+          "aliases": []
+        },
+        {
+          "name": "Momo Soup",
+          "aliases": []
+        },
+        {
+          "name": "Jhol Momo",
+          "aliases": []
+        },
+        {
+          "name": "Maharashtrian Varan",
+          "aliases": []
+        },
+        {
+          "name": "Mulligatawny Soup",
+          "aliases": []
+        },
+        {
+          "name": "Chicken Shorba",
+          "aliases": []
+        },
+        {
+          "name": "Tomato Shorba",
+          "aliases": []
+        },
+        {
+          "name": "Palak Shorba",
+          "aliases": []
+        },
+        {
+          "name": "Sweet Corn Chicken Soup",
+          "aliases": []
+        },
+        {
+          "name": "Paya Soup",
+          "aliases": [
+            "Paya"
+          ]
+        },
+        {
+          "name": "Nihari",
+          "aliases": []
+        },
+        {
+          "name": "Haleem",
+          "aliases": []
+        },
+        {
+          "name": "Dalcha",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Pollo",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Albondigas",
+          "aliases": [
+            "Albondigas"
+          ]
+        },
+        {
+          "name": "Caldo de Res",
+          "aliases": []
+        },
+        {
+          "name": "Caldo Tlalpeño",
+          "aliases": [
+            "Caldo Tlalpeno"
+          ]
+        },
+        {
+          "name": "Birria",
+          "aliases": []
+        },
+        {
+          "name": "Pancita",
+          "aliases": []
+        },
+        {
+          "name": "Chilpachole",
+          "aliases": []
+        },
+        {
+          "name": "Sopa Azteca",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Frijol",
+          "aliases": []
+        },
+        {
+          "name": "Cazuela",
+          "aliases": []
+        },
+        {
+          "name": "Cazuela de Ave",
+          "aliases": []
+        },
+        {
+          "name": "Charquicán",
+          "aliases": [
+            "Charquican"
+          ]
+        },
+        {
+          "name": "Valdiviano",
+          "aliases": []
+        },
+        {
+          "name": "Curanto",
+          "aliases": []
+        },
+        {
+          "name": "Chupe de Camarones",
+          "aliases": []
+        },
+        {
+          "name": "Chupe",
+          "aliases": []
+        },
+        {
+          "name": "Parihuela",
+          "aliases": []
+        },
+        {
+          "name": "Caldo de Gallina",
+          "aliases": []
+        },
+        {
+          "name": "Aguadito",
+          "aliases": [
+            "Aguadito de Pollo"
+          ]
+        },
+        {
+          "name": "Sopa a la Criolla",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Mani",
+          "aliases": []
+        },
+        {
+          "name": "Fanesca",
+          "aliases": []
+        },
+        {
+          "name": "Encebollado",
+          "aliases": []
+        },
+        {
+          "name": "Locro de Papa",
+          "aliases": []
+        },
+        {
+          "name": "Mondongo",
+          "aliases": []
+        },
+        {
+          "name": "Cuchuco",
+          "aliases": []
+        },
+        {
+          "name": "Changua",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Plátano",
+          "aliases": []
+        },
+        {
+          "name": "Rondón",
+          "aliases": [
+            "Rundown"
+          ]
+        },
+        {
+          "name": "Asopao",
+          "aliases": []
+        },
+        {
+          "name": "Callaloo Crab Soup",
+          "aliases": []
+        },
+        {
+          "name": "Fish Tea",
+          "aliases": []
+        },
+        {
+          "name": "Mannish Water",
+          "aliases": []
+        },
+        {
+          "name": "Red Pea Soup",
+          "aliases": []
+        },
+        {
+          "name": "Conch Chowder",
+          "aliases": []
+        },
+        {
+          "name": "Bouyon",
+          "aliases": []
+        },
+        {
+          "name": "Soupe Joumou",
+          "aliases": [
+            "Joumou"
+          ]
+        },
+        {
+          "name": "Supu Kandia",
+          "aliases": []
+        },
+        {
+          "name": "Thieboudienne",
+          "aliases": [
+            "Thieboudienne Stew"
+          ]
+        },
+        {
+          "name": "Yassa",
+          "aliases": []
+        },
+        {
+          "name": "Soupe Kandja",
+          "aliases": []
+        },
+        {
+          "name": "Okra Soup",
+          "aliases": []
+        },
+        {
+          "name": "Ogbono Soup",
+          "aliases": []
+        },
+        {
+          "name": "Efo Riro",
+          "aliases": []
+        },
+        {
+          "name": "Banga Soup",
+          "aliases": []
+        },
+        {
+          "name": "Pepper Soup",
+          "aliases": []
+        },
+        {
+          "name": "Ewedu",
+          "aliases": []
+        },
+        {
+          "name": "Afang Soup",
+          "aliases": []
+        },
+        {
+          "name": "Edikang Ikong",
+          "aliases": []
+        },
+        {
+          "name": "Oha Soup",
+          "aliases": []
+        },
+        {
+          "name": "Nsala Soup",
+          "aliases": []
+        },
+        {
+          "name": "Light Soup",
+          "aliases": []
+        },
+        {
+          "name": "Palm Nut Soup",
+          "aliases": []
+        },
+        {
+          "name": "Berbere Stew",
+          "aliases": [
+            "Doro Wat",
+            "Doro Wot"
+          ]
+        },
+        {
+          "name": "Misir Wot",
+          "aliases": [
+            "Misir Wat"
+          ]
+        },
+        {
+          "name": "Shiro Wat",
+          "aliases": [
+            "Shiro"
+          ]
+        },
+        {
+          "name": "Bobó de Camarão",
+          "aliases": [
+            "Bobo de Camarao"
+          ]
+        },
+        {
+          "name": "Vatapá",
+          "aliases": [
+            "Vatapa"
+          ]
+        },
+        {
+          "name": "Caruru",
+          "aliases": []
+        },
+        {
+          "name": "Caldo de Mocotó",
+          "aliases": []
+        },
+        {
+          "name": "Caldo de Feijão",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Legumes",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Peixe",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Marisco",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Tomate",
+          "aliases": []
+        },
+        {
+          "name": "Sopa de Cebola",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a city in Europe",
+      "category": "Geography",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Paris",
+            "aliases": []
+          },
+          {
+            "name": "London",
+            "aliases": []
+          },
+          {
+            "name": "Rome",
+            "aliases": []
+          },
+          {
+            "name": "Madrid",
+            "aliases": []
+          },
+          {
+            "name": "Berlin",
+            "aliases": []
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Barcelona",
+            "aliases": []
+          },
+          {
+            "name": "Amsterdam",
+            "aliases": []
+          },
+          {
+            "name": "Vienna",
+            "aliases": [
+              "Wien"
+            ]
+          },
+          {
+            "name": "Prague",
+            "aliases": [
+              "Praha"
+            ]
+          },
+          {
+            "name": "Budapest",
+            "aliases": []
+          },
+          {
+            "name": "Lisbon",
+            "aliases": [
+              "Lisboa"
+            ]
+          },
+          {
+            "name": "Athens",
+            "aliases": [
+              "Athína"
+            ]
+          },
+          {
+            "name": "Dublin",
+            "aliases": []
+          },
+          {
+            "name": "Venice",
+            "aliases": [
+              "Venezia"
+            ]
+          },
+          {
+            "name": "Milan",
+            "aliases": [
+              "Milano"
+            ]
+          },
+          {
+            "name": "Munich",
+            "aliases": [
+              "München",
+              "Munchen"
+            ]
+          },
+          {
+            "name": "Florence",
+            "aliases": [
+              "Firenze"
+            ]
+          },
+          {
+            "name": "Brussels",
+            "aliases": [
+              "Bruxelles"
+            ]
+          },
+          {
+            "name": "Copenhagen",
+            "aliases": [
+              "København"
+            ]
+          },
+          {
+            "name": "Stockholm",
+            "aliases": []
+          },
+          {
+            "name": "Oslo",
+            "aliases": []
+          },
+          {
+            "name": "Warsaw",
+            "aliases": [
+              "Warszawa"
+            ]
+          },
+          {
+            "name": "Edinburgh",
+            "aliases": []
+          }
+        ],
+        "rare": [
+          {
+            "name": "Naples",
+            "aliases": [
+              "Napoli"
+            ]
+          },
+          {
+            "name": "Seville",
+            "aliases": [
+              "Sevilla"
+            ]
+          },
+          {
+            "name": "Valencia",
+            "aliases": []
+          },
+          {
+            "name": "Porto",
+            "aliases": []
+          },
+          {
+            "name": "Hamburg",
+            "aliases": []
+          },
+          {
+            "name": "Cologne",
+            "aliases": [
+              "Köln",
+              "Koln"
+            ]
+          },
+          {
+            "name": "Frankfurt",
+            "aliases": []
+          },
+          {
+            "name": "Lyon",
+            "aliases": []
+          },
+          {
+            "name": "Marseille",
+            "aliases": []
+          },
+          {
+            "name": "Nice",
+            "aliases": []
+          },
+          {
+            "name": "Bordeaux",
+            "aliases": []
+          },
+          {
+            "name": "Toulouse",
+            "aliases": []
+          },
+          {
+            "name": "Strasbourg",
+            "aliases": []
+          },
+          {
+            "name": "Geneva",
+            "aliases": [
+              "Genève",
+              "Genf"
+            ]
+          },
+          {
+            "name": "Zurich",
+            "aliases": [
+              "Zürich"
+            ]
+          },
+          {
+            "name": "Bern",
+            "aliases": [
+              "Berne"
+            ]
+          },
+          {
+            "name": "Helsinki",
+            "aliases": []
+          },
+          {
+            "name": "Reykjavik",
+            "aliases": [
+              "Reykjavík"
+            ]
+          },
+          {
+            "name": "Krakow",
+            "aliases": [
+              "Kraków",
+              "Cracow"
+            ]
+          },
+          {
+            "name": "Gdansk",
+            "aliases": [
+              "Gdańsk"
+            ]
+          },
+          {
+            "name": "Bucharest",
+            "aliases": [
+              "București",
+              "Bucuresti"
+            ]
+          },
+          {
+            "name": "Sofia",
+            "aliases": []
+          },
+          {
+            "name": "Belgrade",
+            "aliases": [
+              "Beograd"
+            ]
+          },
+          {
+            "name": "Zagreb",
+            "aliases": []
+          },
+          {
+            "name": "Ljubljana",
+            "aliases": []
+          },
+          {
+            "name": "Sarajevo",
+            "aliases": []
+          },
+          {
+            "name": "Tallinn",
+            "aliases": []
+          },
+          {
+            "name": "Riga",
+            "aliases": []
+          },
+          {
+            "name": "Vilnius",
+            "aliases": []
+          },
+          {
+            "name": "Minsk",
+            "aliases": []
+          },
+          {
+            "name": "Kyiv",
+            "aliases": [
+              "Kiev"
+            ]
+          },
+          {
+            "name": "Moscow",
+            "aliases": [
+              "Moskva"
+            ]
+          },
+          {
+            "name": "Saint Petersburg",
+            "aliases": [
+              "St Petersburg",
+              "St. Petersburg",
+              "Sankt-Peterburg"
+            ]
+          },
+          {
+            "name": "Istanbul",
+            "aliases": []
+          },
+          {
+            "name": "Thessaloniki",
+            "aliases": [
+              "Salonica"
+            ]
+          },
+          {
+            "name": "Dubrovnik",
+            "aliases": []
+          },
+          {
+            "name": "Split",
+            "aliases": []
+          },
+          {
+            "name": "Turin",
+            "aliases": [
+              "Torino"
+            ]
+          },
+          {
+            "name": "Genoa",
+            "aliases": [
+              "Genova"
+            ]
+          },
+          {
+            "name": "Bologna",
+            "aliases": []
+          },
+          {
+            "name": "Verona",
+            "aliases": []
+          },
+          {
+            "name": "Pisa",
+            "aliases": []
+          },
+          {
+            "name": "Palermo",
+            "aliases": []
+          },
+          {
+            "name": "Bruges",
+            "aliases": [
+              "Brugge"
+            ]
+          },
+          {
+            "name": "Antwerp",
+            "aliases": [
+              "Antwerpen"
+            ]
+          },
+          {
+            "name": "Rotterdam",
+            "aliases": []
+          },
+          {
+            "name": "The Hague",
+            "aliases": [
+              "Den Haag"
+            ]
+          },
+          {
+            "name": "Utrecht",
+            "aliases": []
+          },
+          {
+            "name": "Manchester",
+            "aliases": []
+          },
+          {
+            "name": "Liverpool",
+            "aliases": []
+          },
+          {
+            "name": "Birmingham",
+            "aliases": []
+          },
+          {
+            "name": "Glasgow",
+            "aliases": []
+          },
+          {
+            "name": "Cardiff",
+            "aliases": []
+          },
+          {
+            "name": "Belfast",
+            "aliases": []
+          },
+          {
+            "name": "Bristol",
+            "aliases": []
+          },
+          {
+            "name": "Leeds",
+            "aliases": []
+          },
+          {
+            "name": "Oxford",
+            "aliases": []
+          },
+          {
+            "name": "Cambridge",
+            "aliases": []
+          },
+          {
+            "name": "Gothenburg",
+            "aliases": [
+              "Göteborg"
+            ]
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Bratislava",
+            "aliases": []
+          },
+          {
+            "name": "Valletta",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Kotor",
+          "aliases": []
+        },
+        "pearlBlurb": "Kotor is a walled Adriatic port in Montenegro tucked into one of Europe's southernmost fjord-like bays.",
+        "validityRule": "Any city or large town in a European country."
+      },
+      "deepCuts": [
+        {
+          "name": "Malmö",
+          "aliases": [
+            "Malmo"
+          ]
+        },
+        {
+          "name": "Bergen",
+          "aliases": []
+        },
+        {
+          "name": "Trondheim",
+          "aliases": []
+        },
+        {
+          "name": "Stavanger",
+          "aliases": []
+        },
+        {
+          "name": "Tromsø",
+          "aliases": [
+            "Tromso"
+          ]
+        },
+        {
+          "name": "Aarhus",
+          "aliases": [
+            "Århus"
+          ]
+        },
+        {
+          "name": "Odense",
+          "aliases": []
+        },
+        {
+          "name": "Aalborg",
+          "aliases": []
+        },
+        {
+          "name": "Uppsala",
+          "aliases": []
+        },
+        {
+          "name": "Tampere",
+          "aliases": []
+        },
+        {
+          "name": "Turku",
+          "aliases": []
+        },
+        {
+          "name": "Espoo",
+          "aliases": []
+        },
+        {
+          "name": "Oulu",
+          "aliases": []
+        },
+        {
+          "name": "Rovaniemi",
+          "aliases": []
+        },
+        {
+          "name": "Kaunas",
+          "aliases": []
+        },
+        {
+          "name": "Klaipėda",
+          "aliases": [
+            "Klaipeda"
+          ]
+        },
+        {
+          "name": "Tartu",
+          "aliases": []
+        },
+        {
+          "name": "Daugavpils",
+          "aliases": []
+        },
+        {
+          "name": "Lviv",
+          "aliases": [
+            "Lvov",
+            "Lemberg"
+          ]
+        },
+        {
+          "name": "Odesa",
+          "aliases": [
+            "Odessa"
+          ]
+        },
+        {
+          "name": "Kharkiv",
+          "aliases": [
+            "Kharkov"
+          ]
+        },
+        {
+          "name": "Dnipro",
+          "aliases": []
+        },
+        {
+          "name": "Kazan",
+          "aliases": []
+        },
+        {
+          "name": "Nizhny Novgorod",
+          "aliases": [
+            "Novgorod"
+          ]
+        },
+        {
+          "name": "Yekaterinburg",
+          "aliases": []
+        },
+        {
+          "name": "Sochi",
+          "aliases": []
+        },
+        {
+          "name": "Volgograd",
+          "aliases": []
+        },
+        {
+          "name": "Brest",
+          "aliases": []
+        },
+        {
+          "name": "Grodno",
+          "aliases": [
+            "Hrodna"
+          ]
+        },
+        {
+          "name": "Gomel",
+          "aliases": [
+            "Homyel"
+          ]
+        },
+        {
+          "name": "Vitebsk",
+          "aliases": []
+        },
+        {
+          "name": "Chisinau",
+          "aliases": [
+            "Chișinău"
+          ]
+        },
+        {
+          "name": "Cluj-Napoca",
+          "aliases": [
+            "Cluj"
+          ]
+        },
+        {
+          "name": "Timisoara",
+          "aliases": [
+            "Timișoara"
+          ]
+        },
+        {
+          "name": "Brasov",
+          "aliases": [
+            "Brașov"
+          ]
+        },
+        {
+          "name": "Iasi",
+          "aliases": [
+            "Iași"
+          ]
+        },
+        {
+          "name": "Constanta",
+          "aliases": [
+            "Constanța"
+          ]
+        },
+        {
+          "name": "Sibiu",
+          "aliases": []
+        },
+        {
+          "name": "Plovdiv",
+          "aliases": []
+        },
+        {
+          "name": "Varna",
+          "aliases": []
+        },
+        {
+          "name": "Burgas",
+          "aliases": []
+        },
+        {
+          "name": "Ruse",
+          "aliases": []
+        },
+        {
+          "name": "Novi Sad",
+          "aliases": []
+        },
+        {
+          "name": "Nis",
+          "aliases": [
+            "Niš"
+          ]
+        },
+        {
+          "name": "Kragujevac",
+          "aliases": []
+        },
+        {
+          "name": "Podgorica",
+          "aliases": []
+        },
+        {
+          "name": "Skopje",
+          "aliases": []
+        },
+        {
+          "name": "Ohrid",
+          "aliases": []
+        },
+        {
+          "name": "Tirana",
+          "aliases": [
+            "Tiranë"
+          ]
+        },
+        {
+          "name": "Durres",
+          "aliases": [
+            "Durrës"
+          ]
+        },
+        {
+          "name": "Pristina",
+          "aliases": [
+            "Prishtina"
+          ]
+        },
+        {
+          "name": "Mostar",
+          "aliases": []
+        },
+        {
+          "name": "Banja Luka",
+          "aliases": []
+        },
+        {
+          "name": "Osijek",
+          "aliases": []
+        },
+        {
+          "name": "Rijeka",
+          "aliases": []
+        },
+        {
+          "name": "Zadar",
+          "aliases": []
+        },
+        {
+          "name": "Pula",
+          "aliases": []
+        },
+        {
+          "name": "Maribor",
+          "aliases": []
+        },
+        {
+          "name": "Bled",
+          "aliases": []
+        },
+        {
+          "name": "Graz",
+          "aliases": []
+        },
+        {
+          "name": "Linz",
+          "aliases": []
+        },
+        {
+          "name": "Salzburg",
+          "aliases": []
+        },
+        {
+          "name": "Innsbruck",
+          "aliases": []
+        },
+        {
+          "name": "Klagenfurt",
+          "aliases": []
+        },
+        {
+          "name": "Basel",
+          "aliases": [
+            "Basle",
+            "Bâle"
+          ]
+        },
+        {
+          "name": "Lausanne",
+          "aliases": []
+        },
+        {
+          "name": "Lucerne",
+          "aliases": [
+            "Luzern"
+          ]
+        },
+        {
+          "name": "Lugano",
+          "aliases": []
+        },
+        {
+          "name": "Vaduz",
+          "aliases": []
+        },
+        {
+          "name": "Luxembourg",
+          "aliases": [
+            "Luxembourg City"
+          ]
+        },
+        {
+          "name": "Monaco",
+          "aliases": []
+        },
+        {
+          "name": "Andorra la Vella",
+          "aliases": []
+        },
+        {
+          "name": "San Marino",
+          "aliases": []
+        },
+        {
+          "name": "Brno",
+          "aliases": []
+        },
+        {
+          "name": "Ostrava",
+          "aliases": []
+        },
+        {
+          "name": "Plzen",
+          "aliases": [
+            "Plzeň",
+            "Pilsen"
+          ]
+        },
+        {
+          "name": "Kosice",
+          "aliases": [
+            "Košice"
+          ]
+        },
+        {
+          "name": "Debrecen",
+          "aliases": []
+        },
+        {
+          "name": "Szeged",
+          "aliases": []
+        },
+        {
+          "name": "Pecs",
+          "aliases": [
+            "Pécs"
+          ]
+        },
+        {
+          "name": "Győr",
+          "aliases": [
+            "Gyor"
+          ]
+        },
+        {
+          "name": "Poznan",
+          "aliases": [
+            "Poznań"
+          ]
+        },
+        {
+          "name": "Wroclaw",
+          "aliases": [
+            "Wrocław",
+            "Breslau"
+          ]
+        },
+        {
+          "name": "Lodz",
+          "aliases": [
+            "Łódź"
+          ]
+        },
+        {
+          "name": "Katowice",
+          "aliases": []
+        },
+        {
+          "name": "Lublin",
+          "aliases": []
+        },
+        {
+          "name": "Szczecin",
+          "aliases": [
+            "Stettin"
+          ]
+        },
+        {
+          "name": "Torun",
+          "aliases": [
+            "Toruń"
+          ]
+        },
+        {
+          "name": "Dresden",
+          "aliases": []
+        },
+        {
+          "name": "Leipzig",
+          "aliases": []
+        },
+        {
+          "name": "Stuttgart",
+          "aliases": []
+        },
+        {
+          "name": "Dusseldorf",
+          "aliases": [
+            "Düsseldorf"
+          ]
+        },
+        {
+          "name": "Dortmund",
+          "aliases": []
+        },
+        {
+          "name": "Essen",
+          "aliases": []
+        },
+        {
+          "name": "Bremen",
+          "aliases": []
+        },
+        {
+          "name": "Hanover",
+          "aliases": [
+            "Hannover"
+          ]
+        },
+        {
+          "name": "Nuremberg",
+          "aliases": [
+            "Nürnberg",
+            "Nurnberg"
+          ]
+        },
+        {
+          "name": "Heidelberg",
+          "aliases": []
+        },
+        {
+          "name": "Freiburg",
+          "aliases": []
+        },
+        {
+          "name": "Bonn",
+          "aliases": []
+        },
+        {
+          "name": "Aachen",
+          "aliases": [
+            "Aix-la-Chapelle"
+          ]
+        },
+        {
+          "name": "Mainz",
+          "aliases": []
+        },
+        {
+          "name": "Weimar",
+          "aliases": []
+        },
+        {
+          "name": "Potsdam",
+          "aliases": []
+        },
+        {
+          "name": "Rostock",
+          "aliases": []
+        },
+        {
+          "name": "Lübeck",
+          "aliases": [
+            "Lubeck"
+          ]
+        },
+        {
+          "name": "Kiel",
+          "aliases": []
+        },
+        {
+          "name": "Munster",
+          "aliases": [
+            "Münster"
+          ]
+        },
+        {
+          "name": "Augsburg",
+          "aliases": []
+        },
+        {
+          "name": "Regensburg",
+          "aliases": []
+        },
+        {
+          "name": "Würzburg",
+          "aliases": [
+            "Wurzburg"
+          ]
+        },
+        {
+          "name": "Trier",
+          "aliases": []
+        },
+        {
+          "name": "Karlsruhe",
+          "aliases": []
+        },
+        {
+          "name": "Mannheim",
+          "aliases": []
+        },
+        {
+          "name": "Wiesbaden",
+          "aliases": []
+        },
+        {
+          "name": "Magdeburg",
+          "aliases": []
+        },
+        {
+          "name": "Erfurt",
+          "aliases": []
+        },
+        {
+          "name": "Jena",
+          "aliases": []
+        },
+        {
+          "name": "Kassel",
+          "aliases": []
+        },
+        {
+          "name": "Bielefeld",
+          "aliases": []
+        },
+        {
+          "name": "Wuppertal",
+          "aliases": []
+        },
+        {
+          "name": "Bochum",
+          "aliases": []
+        },
+        {
+          "name": "Duisburg",
+          "aliases": []
+        },
+        {
+          "name": "Gelsenkirchen",
+          "aliases": []
+        },
+        {
+          "name": "Lille",
+          "aliases": []
+        },
+        {
+          "name": "Nantes",
+          "aliases": []
+        },
+        {
+          "name": "Rennes",
+          "aliases": []
+        },
+        {
+          "name": "Le Havre",
+          "aliases": []
+        },
+        {
+          "name": "Rouen",
+          "aliases": []
+        },
+        {
+          "name": "Reims",
+          "aliases": []
+        },
+        {
+          "name": "Dijon",
+          "aliases": []
+        },
+        {
+          "name": "Grenoble",
+          "aliases": []
+        },
+        {
+          "name": "Montpellier",
+          "aliases": []
+        },
+        {
+          "name": "Nimes",
+          "aliases": [
+            "Nîmes"
+          ]
+        },
+        {
+          "name": "Avignon",
+          "aliases": []
+        },
+        {
+          "name": "Cannes",
+          "aliases": []
+        },
+        {
+          "name": "Toulon",
+          "aliases": []
+        },
+        {
+          "name": "Perpignan",
+          "aliases": []
+        },
+        {
+          "name": "Biarritz",
+          "aliases": []
+        },
+        {
+          "name": "Bayonne",
+          "aliases": []
+        },
+        {
+          "name": "Pau",
+          "aliases": []
+        },
+        {
+          "name": "Limoges",
+          "aliases": []
+        },
+        {
+          "name": "Clermont-Ferrand",
+          "aliases": []
+        },
+        {
+          "name": "Saint-Étienne",
+          "aliases": [
+            "Saint-Etienne"
+          ]
+        },
+        {
+          "name": "Orléans",
+          "aliases": [
+            "Orleans"
+          ]
+        },
+        {
+          "name": "Tours",
+          "aliases": []
+        },
+        {
+          "name": "Poitiers",
+          "aliases": []
+        },
+        {
+          "name": "Caen",
+          "aliases": []
+        },
+        {
+          "name": "Amiens",
+          "aliases": []
+        },
+        {
+          "name": "Metz",
+          "aliases": []
+        },
+        {
+          "name": "Nancy",
+          "aliases": []
+        },
+        {
+          "name": "Mulhouse",
+          "aliases": []
+        },
+        {
+          "name": "Colmar",
+          "aliases": []
+        },
+        {
+          "name": "Ajaccio",
+          "aliases": []
+        },
+        {
+          "name": "Bastia",
+          "aliases": []
+        },
+        {
+          "name": "Zaragoza",
+          "aliases": [
+            "Saragossa"
+          ]
+        },
+        {
+          "name": "Bilbao",
+          "aliases": []
+        },
+        {
+          "name": "Malaga",
+          "aliases": [
+            "Málaga"
+          ]
+        },
+        {
+          "name": "Granada",
+          "aliases": []
+        },
+        {
+          "name": "Cordoba",
+          "aliases": [
+            "Córdoba"
+          ]
+        },
+        {
+          "name": "Alicante",
+          "aliases": [
+            "Alacant"
+          ]
+        },
+        {
+          "name": "Murcia",
+          "aliases": []
+        },
+        {
+          "name": "Palma",
+          "aliases": []
+        },
+        {
+          "name": "Las Palmas",
+          "aliases": []
+        },
+        {
+          "name": "Santa Cruz de Tenerife",
+          "aliases": []
+        },
+        {
+          "name": "Valladolid",
+          "aliases": []
+        },
+        {
+          "name": "Salamanca",
+          "aliases": []
+        },
+        {
+          "name": "Toledo",
+          "aliases": []
+        },
+        {
+          "name": "Santander",
+          "aliases": []
+        },
+        {
+          "name": "San Sebastian",
+          "aliases": [
+            "San Sebastián",
+            "Donostia"
+          ]
+        },
+        {
+          "name": "Pamplona",
+          "aliases": [
+            "Iruña"
+          ]
+        },
+        {
+          "name": "Vigo",
+          "aliases": []
+        },
+        {
+          "name": "A Coruña",
+          "aliases": [
+            "La Coruña",
+            "Corunna"
+          ]
+        },
+        {
+          "name": "Santiago de Compostela",
+          "aliases": []
+        },
+        {
+          "name": "Gijón",
+          "aliases": [
+            "Gijon"
+          ]
+        },
+        {
+          "name": "Oviedo",
+          "aliases": []
+        },
+        {
+          "name": "Cadiz",
+          "aliases": [
+            "Cádiz"
+          ]
+        },
+        {
+          "name": "Almería",
+          "aliases": [
+            "Almeria"
+          ]
+        },
+        {
+          "name": "Girona",
+          "aliases": [
+            "Gerona"
+          ]
+        },
+        {
+          "name": "Tarragona",
+          "aliases": []
+        },
+        {
+          "name": "Lleida",
+          "aliases": [
+            "Lerida"
+          ]
+        },
+        {
+          "name": "Braga",
+          "aliases": []
+        },
+        {
+          "name": "Coimbra",
+          "aliases": []
+        },
+        {
+          "name": "Faro",
+          "aliases": []
+        },
+        {
+          "name": "Funchal",
+          "aliases": []
+        },
+        {
+          "name": "Évora",
+          "aliases": [
+            "Evora"
+          ]
+        },
+        {
+          "name": "Setubal",
+          "aliases": [
+            "Setúbal"
+          ]
+        },
+        {
+          "name": "Aveiro",
+          "aliases": []
+        },
+        {
+          "name": "Guimarães",
+          "aliases": [
+            "Guimaraes"
+          ]
+        },
+        {
+          "name": "Ponta Delgada",
+          "aliases": []
+        },
+        {
+          "name": "Bari",
+          "aliases": []
+        },
+        {
+          "name": "Catania",
+          "aliases": []
+        },
+        {
+          "name": "Messina",
+          "aliases": []
+        },
+        {
+          "name": "Syracuse",
+          "aliases": [
+            "Siracusa"
+          ]
+        },
+        {
+          "name": "Cagliari",
+          "aliases": []
+        },
+        {
+          "name": "Sassari",
+          "aliases": []
+        },
+        {
+          "name": "Padua",
+          "aliases": [
+            "Padova"
+          ]
+        },
+        {
+          "name": "Trieste",
+          "aliases": []
+        },
+        {
+          "name": "Parma",
+          "aliases": []
+        },
+        {
+          "name": "Modena",
+          "aliases": []
+        },
+        {
+          "name": "Ravenna",
+          "aliases": []
+        },
+        {
+          "name": "Rimini",
+          "aliases": []
+        },
+        {
+          "name": "Perugia",
+          "aliases": []
+        },
+        {
+          "name": "Assisi",
+          "aliases": []
+        },
+        {
+          "name": "Siena",
+          "aliases": []
+        },
+        {
+          "name": "Lucca",
+          "aliases": []
+        },
+        {
+          "name": "Livorno",
+          "aliases": [
+            "Leghorn"
+          ]
+        },
+        {
+          "name": "Ancona",
+          "aliases": []
+        },
+        {
+          "name": "Pescara",
+          "aliases": []
+        },
+        {
+          "name": "Brindisi",
+          "aliases": []
+        },
+        {
+          "name": "Taranto",
+          "aliases": []
+        },
+        {
+          "name": "Lecce",
+          "aliases": []
+        },
+        {
+          "name": "Reggio Calabria",
+          "aliases": []
+        },
+        {
+          "name": "Bergamo",
+          "aliases": []
+        },
+        {
+          "name": "Brescia",
+          "aliases": []
+        },
+        {
+          "name": "Como",
+          "aliases": []
+        },
+        {
+          "name": "Trento",
+          "aliases": []
+        },
+        {
+          "name": "Bolzano",
+          "aliases": [
+            "Bozen"
+          ]
+        },
+        {
+          "name": "Udine",
+          "aliases": []
+        },
+        {
+          "name": "Vicenza",
+          "aliases": []
+        },
+        {
+          "name": "Treviso",
+          "aliases": []
+        },
+        {
+          "name": "Piacenza",
+          "aliases": []
+        },
+        {
+          "name": "Cremona",
+          "aliases": []
+        },
+        {
+          "name": "Mantua",
+          "aliases": [
+            "Mantova"
+          ]
+        },
+        {
+          "name": "Ferrara",
+          "aliases": []
+        },
+        {
+          "name": "Matera",
+          "aliases": []
+        },
+        {
+          "name": "Amalfi",
+          "aliases": []
+        },
+        {
+          "name": "Sorrento",
+          "aliases": []
+        },
+        {
+          "name": "Heraklion",
+          "aliases": [
+            "Iraklion"
+          ]
+        },
+        {
+          "name": "Patras",
+          "aliases": [
+            "Patra"
+          ]
+        },
+        {
+          "name": "Larissa",
+          "aliases": []
+        },
+        {
+          "name": "Volos",
+          "aliases": []
+        },
+        {
+          "name": "Ioannina",
+          "aliases": []
+        },
+        {
+          "name": "Corfu",
+          "aliases": [
+            "Kerkyra"
+          ]
+        },
+        {
+          "name": "Rhodes",
+          "aliases": [
+            "Rodos"
+          ]
+        },
+        {
+          "name": "Chania",
+          "aliases": [
+            "Hania"
+          ]
+        },
+        {
+          "name": "Kalamata",
+          "aliases": []
+        },
+        {
+          "name": "Corinth",
+          "aliases": [
+            "Korinthos"
+          ]
+        },
+        {
+          "name": "Sparta",
+          "aliases": [
+            "Sparti"
+          ]
+        },
+        {
+          "name": "Nafplio",
+          "aliases": []
+        },
+        {
+          "name": "Katerini",
+          "aliases": []
+        },
+        {
+          "name": "Nicosia",
+          "aliases": [
+            "Lefkosia"
+          ]
+        },
+        {
+          "name": "Limassol",
+          "aliases": []
+        },
+        {
+          "name": "Larnaca",
+          "aliases": []
+        },
+        {
+          "name": "Paphos",
+          "aliases": []
+        },
+        {
+          "name": "Ankara",
+          "aliases": []
+        },
+        {
+          "name": "Izmir",
+          "aliases": [
+            "İzmir"
+          ]
+        },
+        {
+          "name": "Bursa",
+          "aliases": []
+        },
+        {
+          "name": "Antalya",
+          "aliases": []
+        },
+        {
+          "name": "Edirne",
+          "aliases": []
+        },
+        {
+          "name": "Swansea",
+          "aliases": []
+        },
+        {
+          "name": "Newcastle",
+          "aliases": [
+            "Newcastle upon Tyne"
+          ]
+        },
+        {
+          "name": "Sheffield",
+          "aliases": []
+        },
+        {
+          "name": "Nottingham",
+          "aliases": []
+        },
+        {
+          "name": "Leicester",
+          "aliases": []
+        },
+        {
+          "name": "Coventry",
+          "aliases": []
+        },
+        {
+          "name": "Southampton",
+          "aliases": []
+        },
+        {
+          "name": "Portsmouth",
+          "aliases": []
+        },
+        {
+          "name": "Plymouth",
+          "aliases": []
+        },
+        {
+          "name": "Brighton",
+          "aliases": []
+        },
+        {
+          "name": "Bath",
+          "aliases": []
+        },
+        {
+          "name": "York",
+          "aliases": []
+        },
+        {
+          "name": "Norwich",
+          "aliases": []
+        },
+        {
+          "name": "Exeter",
+          "aliases": []
+        },
+        {
+          "name": "Canterbury",
+          "aliases": []
+        },
+        {
+          "name": "Durham",
+          "aliases": []
+        },
+        {
+          "name": "Lincoln",
+          "aliases": []
+        },
+        {
+          "name": "Chester",
+          "aliases": []
+        },
+        {
+          "name": "Winchester",
+          "aliases": []
+        },
+        {
+          "name": "Aberdeen",
+          "aliases": []
+        },
+        {
+          "name": "Dundee",
+          "aliases": []
+        },
+        {
+          "name": "Inverness",
+          "aliases": []
+        },
+        {
+          "name": "Stirling",
+          "aliases": []
+        },
+        {
+          "name": "Perth",
+          "aliases": []
+        },
+        {
+          "name": "Derry",
+          "aliases": [
+            "Londonderry"
+          ]
+        },
+        {
+          "name": "Galway",
+          "aliases": []
+        },
+        {
+          "name": "Cork",
+          "aliases": []
+        },
+        {
+          "name": "Limerick",
+          "aliases": []
+        },
+        {
+          "name": "Waterford",
+          "aliases": []
+        },
+        {
+          "name": "Kilkenny",
+          "aliases": []
+        },
+        {
+          "name": "Sligo",
+          "aliases": []
+        },
+        {
+          "name": "Killarney",
+          "aliases": []
+        },
+        {
+          "name": "Tralee",
+          "aliases": []
+        },
+        {
+          "name": "Dundalk",
+          "aliases": []
+        },
+        {
+          "name": "Drogheda",
+          "aliases": []
+        },
+        {
+          "name": "Eindhoven",
+          "aliases": []
+        },
+        {
+          "name": "Groningen",
+          "aliases": []
+        },
+        {
+          "name": "Maastricht",
+          "aliases": []
+        },
+        {
+          "name": "Leiden",
+          "aliases": []
+        },
+        {
+          "name": "Delft",
+          "aliases": []
+        },
+        {
+          "name": "Haarlem",
+          "aliases": []
+        },
+        {
+          "name": "Arnhem",
+          "aliases": []
+        },
+        {
+          "name": "Nijmegen",
+          "aliases": []
+        },
+        {
+          "name": "Breda",
+          "aliases": []
+        },
+        {
+          "name": "Ghent",
+          "aliases": [
+            "Gent",
+            "Gand"
+          ]
+        },
+        {
+          "name": "Liège",
+          "aliases": [
+            "Liege",
+            "Luik"
+          ]
+        },
+        {
+          "name": "Charleroi",
+          "aliases": []
+        },
+        {
+          "name": "Namur",
+          "aliases": [
+            "Namen"
+          ]
+        },
+        {
+          "name": "Leuven",
+          "aliases": [
+            "Louvain"
+          ]
+        },
+        {
+          "name": "Mechelen",
+          "aliases": [
+            "Malines"
+          ]
+        },
+        {
+          "name": "Ostend",
+          "aliases": [
+            "Oostende"
+          ]
+        },
+        {
+          "name": "Mons",
+          "aliases": []
+        },
+        {
+          "name": "Ypres",
+          "aliases": [
+            "Ieper"
+          ]
+        },
+        {
+          "name": "Kortrijk",
+          "aliases": [
+            "Courtrai"
+          ]
+        },
+        {
+          "name": "Tournai",
+          "aliases": [
+            "Doornik"
+          ]
+        }
+      ]
+    },
+    {
+      "prompt": "Name a mammal",
+      "category": "Animals",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Dog",
+            "aliases": []
+          },
+          {
+            "name": "Cat",
+            "aliases": []
+          },
+          {
+            "name": "Elephant",
+            "aliases": []
+          },
+          {
+            "name": "Lion",
+            "aliases": []
+          },
+          {
+            "name": "Horse",
+            "aliases": []
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Tiger",
+            "aliases": []
+          },
+          {
+            "name": "Bear",
+            "aliases": []
+          },
+          {
+            "name": "Monkey",
+            "aliases": []
+          },
+          {
+            "name": "Cow",
+            "aliases": []
+          },
+          {
+            "name": "Pig",
+            "aliases": []
+          },
+          {
+            "name": "Sheep",
+            "aliases": []
+          },
+          {
+            "name": "Giraffe",
+            "aliases": []
+          },
+          {
+            "name": "Dolphin",
+            "aliases": []
+          },
+          {
+            "name": "Whale",
+            "aliases": []
+          },
+          {
+            "name": "Kangaroo",
+            "aliases": []
+          },
+          {
+            "name": "Rabbit",
+            "aliases": []
+          },
+          {
+            "name": "Wolf",
+            "aliases": []
+          },
+          {
+            "name": "Fox",
+            "aliases": []
+          },
+          {
+            "name": "Deer",
+            "aliases": []
+          },
+          {
+            "name": "Zebra",
+            "aliases": []
+          },
+          {
+            "name": "Gorilla",
+            "aliases": []
+          },
+          {
+            "name": "Rhinoceros",
+            "aliases": [
+              "Rhino"
+            ]
+          },
+          {
+            "name": "Hippopotamus",
+            "aliases": [
+              "Hippo"
+            ]
+          },
+          {
+            "name": "Squirrel",
+            "aliases": []
+          }
+        ],
+        "rare": [
+          {
+            "name": "Platypus",
+            "aliases": []
+          },
+          {
+            "name": "Echidna",
+            "aliases": []
+          },
+          {
+            "name": "Koala",
+            "aliases": []
+          },
+          {
+            "name": "Wombat",
+            "aliases": []
+          },
+          {
+            "name": "Tasmanian Devil",
+            "aliases": []
+          },
+          {
+            "name": "Quokka",
+            "aliases": []
+          },
+          {
+            "name": "Wallaby",
+            "aliases": []
+          },
+          {
+            "name": "Possum",
+            "aliases": [
+              "Opossum"
+            ]
+          },
+          {
+            "name": "Sloth",
+            "aliases": []
+          },
+          {
+            "name": "Armadillo",
+            "aliases": []
+          },
+          {
+            "name": "Anteater",
+            "aliases": []
+          },
+          {
+            "name": "Aardvark",
+            "aliases": []
+          },
+          {
+            "name": "Meerkat",
+            "aliases": []
+          },
+          {
+            "name": "Mongoose",
+            "aliases": []
+          },
+          {
+            "name": "Hyena",
+            "aliases": []
+          },
+          {
+            "name": "Cheetah",
+            "aliases": []
+          },
+          {
+            "name": "Leopard",
+            "aliases": []
+          },
+          {
+            "name": "Jaguar",
+            "aliases": []
+          },
+          {
+            "name": "Cougar",
+            "aliases": [
+              "Puma",
+              "Mountain Lion"
+            ]
+          },
+          {
+            "name": "Lynx",
+            "aliases": []
+          },
+          {
+            "name": "Bobcat",
+            "aliases": []
+          },
+          {
+            "name": "Ocelot",
+            "aliases": []
+          },
+          {
+            "name": "Serval",
+            "aliases": []
+          },
+          {
+            "name": "Caracal",
+            "aliases": []
+          },
+          {
+            "name": "Okapi",
+            "aliases": []
+          },
+          {
+            "name": "Tapir",
+            "aliases": []
+          },
+          {
+            "name": "Capybara",
+            "aliases": []
+          },
+          {
+            "name": "Chinchilla",
+            "aliases": []
+          },
+          {
+            "name": "Beaver",
+            "aliases": []
+          },
+          {
+            "name": "Otter",
+            "aliases": []
+          },
+          {
+            "name": "Badger",
+            "aliases": []
+          },
+          {
+            "name": "Weasel",
+            "aliases": []
+          },
+          {
+            "name": "Stoat",
+            "aliases": []
+          },
+          {
+            "name": "Ferret",
+            "aliases": []
+          },
+          {
+            "name": "Mink",
+            "aliases": []
+          },
+          {
+            "name": "Skunk",
+            "aliases": []
+          },
+          {
+            "name": "Raccoon",
+            "aliases": []
+          },
+          {
+            "name": "Hedgehog",
+            "aliases": []
+          },
+          {
+            "name": "Mole",
+            "aliases": []
+          },
+          {
+            "name": "Shrew",
+            "aliases": []
+          },
+          {
+            "name": "Bat",
+            "aliases": []
+          },
+          {
+            "name": "Lemur",
+            "aliases": []
+          },
+          {
+            "name": "Orangutan",
+            "aliases": []
+          },
+          {
+            "name": "Chimpanzee",
+            "aliases": []
+          },
+          {
+            "name": "Baboon",
+            "aliases": []
+          },
+          {
+            "name": "Mandrill",
+            "aliases": []
+          },
+          {
+            "name": "Gibbon",
+            "aliases": []
+          },
+          {
+            "name": "Camel",
+            "aliases": []
+          },
+          {
+            "name": "Llama",
+            "aliases": []
+          },
+          {
+            "name": "Alpaca",
+            "aliases": []
+          },
+          {
+            "name": "Yak",
+            "aliases": []
+          },
+          {
+            "name": "Bison",
+            "aliases": []
+          },
+          {
+            "name": "Moose",
+            "aliases": []
+          },
+          {
+            "name": "Reindeer",
+            "aliases": [
+              "Caribou"
+            ]
+          },
+          {
+            "name": "Walrus",
+            "aliases": []
+          },
+          {
+            "name": "Manatee",
+            "aliases": []
+          },
+          {
+            "name": "Narwhal",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Aye-Aye",
+            "aliases": []
+          },
+          {
+            "name": "Pangolin",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Saola",
+          "aliases": []
+        },
+        "pearlBlurb": "The pangolin is the only mammal covered in true scales, which it curls into a ball when threatened.",
+        "validityRule": "Any mammal, wild or domestic, including extinct species."
+      },
+      "deepCuts": [
+        {
+          "name": "Dugong",
+          "aliases": [
+            "Sea Cow"
+          ]
+        },
+        {
+          "name": "Seal",
+          "aliases": []
+        },
+        {
+          "name": "Sea Lion",
+          "aliases": []
+        },
+        {
+          "name": "Elephant Seal",
+          "aliases": []
+        },
+        {
+          "name": "Leopard Seal",
+          "aliases": []
+        },
+        {
+          "name": "Orca",
+          "aliases": [
+            "Killer Whale"
+          ]
+        },
+        {
+          "name": "Beluga",
+          "aliases": []
+        },
+        {
+          "name": "Humpback Whale",
+          "aliases": []
+        },
+        {
+          "name": "Blue Whale",
+          "aliases": []
+        },
+        {
+          "name": "Sperm Whale",
+          "aliases": []
+        },
+        {
+          "name": "Minke Whale",
+          "aliases": []
+        },
+        {
+          "name": "Porpoise",
+          "aliases": []
+        },
+        {
+          "name": "Vaquita",
+          "aliases": []
+        },
+        {
+          "name": "Bottlenose Dolphin",
+          "aliases": []
+        },
+        {
+          "name": "Pilot Whale",
+          "aliases": []
+        },
+        {
+          "name": "Polar Bear",
+          "aliases": []
+        },
+        {
+          "name": "Grizzly Bear",
+          "aliases": [
+            "Grizzly"
+          ]
+        },
+        {
+          "name": "Black Bear",
+          "aliases": []
+        },
+        {
+          "name": "Brown Bear",
+          "aliases": []
+        },
+        {
+          "name": "Panda",
+          "aliases": [
+            "Giant Panda"
+          ]
+        },
+        {
+          "name": "Red Panda",
+          "aliases": []
+        },
+        {
+          "name": "Sun Bear",
+          "aliases": []
+        },
+        {
+          "name": "Sloth Bear",
+          "aliases": []
+        },
+        {
+          "name": "Spectacled Bear",
+          "aliases": []
+        },
+        {
+          "name": "Wolverine",
+          "aliases": []
+        },
+        {
+          "name": "Marten",
+          "aliases": []
+        },
+        {
+          "name": "Pine Marten",
+          "aliases": []
+        },
+        {
+          "name": "Fisher",
+          "aliases": []
+        },
+        {
+          "name": "Polecat",
+          "aliases": []
+        },
+        {
+          "name": "Ermine",
+          "aliases": []
+        },
+        {
+          "name": "Sable",
+          "aliases": []
+        },
+        {
+          "name": "Honey Badger",
+          "aliases": [
+            "Ratel"
+          ]
+        },
+        {
+          "name": "Coati",
+          "aliases": []
+        },
+        {
+          "name": "Kinkajou",
+          "aliases": []
+        },
+        {
+          "name": "Binturong",
+          "aliases": []
+        },
+        {
+          "name": "Civet",
+          "aliases": []
+        },
+        {
+          "name": "Genet",
+          "aliases": []
+        },
+        {
+          "name": "Fossa",
+          "aliases": []
+        },
+        {
+          "name": "Dingo",
+          "aliases": []
+        },
+        {
+          "name": "Coyote",
+          "aliases": []
+        },
+        {
+          "name": "Jackal",
+          "aliases": []
+        },
+        {
+          "name": "Dhole",
+          "aliases": []
+        },
+        {
+          "name": "African Wild Dog",
+          "aliases": [
+            "Painted Dog"
+          ]
+        },
+        {
+          "name": "Maned Wolf",
+          "aliases": []
+        },
+        {
+          "name": "Fennec Fox",
+          "aliases": []
+        },
+        {
+          "name": "Arctic Fox",
+          "aliases": []
+        },
+        {
+          "name": "Red Fox",
+          "aliases": []
+        },
+        {
+          "name": "Grey Fox",
+          "aliases": [
+            "Gray Fox"
+          ]
+        },
+        {
+          "name": "Raccoon Dog",
+          "aliases": []
+        },
+        {
+          "name": "Snow Leopard",
+          "aliases": []
+        },
+        {
+          "name": "Clouded Leopard",
+          "aliases": []
+        },
+        {
+          "name": "Black Panther",
+          "aliases": []
+        },
+        {
+          "name": "Liger",
+          "aliases": []
+        },
+        {
+          "name": "Margay",
+          "aliases": []
+        },
+        {
+          "name": "Jaguarundi",
+          "aliases": []
+        },
+        {
+          "name": "Sand Cat",
+          "aliases": []
+        },
+        {
+          "name": "Pallas's Cat",
+          "aliases": [
+            "Manul"
+          ]
+        },
+        {
+          "name": "Fishing Cat",
+          "aliases": []
+        },
+        {
+          "name": "Wildcat",
+          "aliases": []
+        },
+        {
+          "name": "Elk",
+          "aliases": [
+            "Wapiti"
+          ]
+        },
+        {
+          "name": "Red Deer",
+          "aliases": []
+        },
+        {
+          "name": "Roe Deer",
+          "aliases": []
+        },
+        {
+          "name": "Fallow Deer",
+          "aliases": []
+        },
+        {
+          "name": "Muntjac",
+          "aliases": []
+        },
+        {
+          "name": "Sika Deer",
+          "aliases": []
+        },
+        {
+          "name": "Chital",
+          "aliases": []
+        },
+        {
+          "name": "Sambar Deer",
+          "aliases": []
+        },
+        {
+          "name": "Pudu",
+          "aliases": []
+        },
+        {
+          "name": "Gazelle",
+          "aliases": []
+        },
+        {
+          "name": "Impala",
+          "aliases": []
+        },
+        {
+          "name": "Springbok",
+          "aliases": []
+        },
+        {
+          "name": "Eland",
+          "aliases": []
+        },
+        {
+          "name": "Kudu",
+          "aliases": []
+        },
+        {
+          "name": "Gemsbok",
+          "aliases": [
+            "Oryx"
+          ]
+        },
+        {
+          "name": "Wildebeest",
+          "aliases": [
+            "Gnu"
+          ]
+        },
+        {
+          "name": "Hartebeest",
+          "aliases": []
+        },
+        {
+          "name": "Topi",
+          "aliases": []
+        },
+        {
+          "name": "Waterbuck",
+          "aliases": []
+        },
+        {
+          "name": "Duiker",
+          "aliases": []
+        },
+        {
+          "name": "Dik-Dik",
+          "aliases": []
+        },
+        {
+          "name": "Klipspringer",
+          "aliases": []
+        },
+        {
+          "name": "Nyala",
+          "aliases": []
+        },
+        {
+          "name": "Bongo",
+          "aliases": []
+        },
+        {
+          "name": "Sable Antelope",
+          "aliases": []
+        },
+        {
+          "name": "Roan Antelope",
+          "aliases": []
+        },
+        {
+          "name": "Saiga",
+          "aliases": []
+        },
+        {
+          "name": "Pronghorn",
+          "aliases": []
+        },
+        {
+          "name": "Ibex",
+          "aliases": []
+        },
+        {
+          "name": "Chamois",
+          "aliases": []
+        },
+        {
+          "name": "Mouflon",
+          "aliases": []
+        },
+        {
+          "name": "Bighorn Sheep",
+          "aliases": []
+        },
+        {
+          "name": "Dall Sheep",
+          "aliases": []
+        },
+        {
+          "name": "Markhor",
+          "aliases": []
+        },
+        {
+          "name": "Tahr",
+          "aliases": []
+        },
+        {
+          "name": "Goat",
+          "aliases": []
+        },
+        {
+          "name": "Mountain Goat",
+          "aliases": []
+        },
+        {
+          "name": "Musk Ox",
+          "aliases": []
+        },
+        {
+          "name": "Takin",
+          "aliases": []
+        },
+        {
+          "name": "Water Buffalo",
+          "aliases": [
+            "Buffalo"
+          ]
+        },
+        {
+          "name": "Cape Buffalo",
+          "aliases": []
+        },
+        {
+          "name": "Gaur",
+          "aliases": []
+        },
+        {
+          "name": "Banteng",
+          "aliases": []
+        },
+        {
+          "name": "Javan Rhino",
+          "aliases": []
+        },
+        {
+          "name": "Zebu",
+          "aliases": []
+        },
+        {
+          "name": "Aurochs",
+          "aliases": []
+        },
+        {
+          "name": "Donkey",
+          "aliases": []
+        },
+        {
+          "name": "Mule",
+          "aliases": []
+        },
+        {
+          "name": "Wild Ass",
+          "aliases": [
+            "Onager"
+          ]
+        },
+        {
+          "name": "Przewalski's Horse",
+          "aliases": []
+        },
+        {
+          "name": "Pony",
+          "aliases": []
+        },
+        {
+          "name": "Warthog",
+          "aliases": []
+        },
+        {
+          "name": "Wild Boar",
+          "aliases": []
+        },
+        {
+          "name": "Peccary",
+          "aliases": []
+        },
+        {
+          "name": "Babirusa",
+          "aliases": []
+        },
+        {
+          "name": "Bushpig",
+          "aliases": []
+        },
+        {
+          "name": "Mouse",
+          "aliases": []
+        },
+        {
+          "name": "Rat",
+          "aliases": []
+        },
+        {
+          "name": "Hamster",
+          "aliases": []
+        },
+        {
+          "name": "Gerbil",
+          "aliases": []
+        },
+        {
+          "name": "Guinea Pig",
+          "aliases": [
+            "Cavy"
+          ]
+        },
+        {
+          "name": "Porcupine",
+          "aliases": []
+        },
+        {
+          "name": "Hare",
+          "aliases": []
+        },
+        {
+          "name": "Pika",
+          "aliases": []
+        },
+        {
+          "name": "Chipmunk",
+          "aliases": []
+        },
+        {
+          "name": "Marmot",
+          "aliases": []
+        },
+        {
+          "name": "Groundhog",
+          "aliases": [
+            "Woodchuck"
+          ]
+        },
+        {
+          "name": "Prairie Dog",
+          "aliases": []
+        },
+        {
+          "name": "Gopher",
+          "aliases": []
+        },
+        {
+          "name": "Dormouse",
+          "aliases": []
+        },
+        {
+          "name": "Vole",
+          "aliases": []
+        },
+        {
+          "name": "Lemming",
+          "aliases": []
+        },
+        {
+          "name": "Muskrat",
+          "aliases": []
+        },
+        {
+          "name": "Nutria",
+          "aliases": [
+            "Coypu"
+          ]
+        },
+        {
+          "name": "Mara",
+          "aliases": []
+        },
+        {
+          "name": "Agouti",
+          "aliases": []
+        },
+        {
+          "name": "Paca",
+          "aliases": []
+        },
+        {
+          "name": "Hyrax",
+          "aliases": [
+            "Dassie"
+          ]
+        },
+        {
+          "name": "Elephant Shrew",
+          "aliases": []
+        },
+        {
+          "name": "Tenrec",
+          "aliases": []
+        },
+        {
+          "name": "Colugo",
+          "aliases": []
+        },
+        {
+          "name": "Tarsier",
+          "aliases": []
+        },
+        {
+          "name": "Loris",
+          "aliases": []
+        },
+        {
+          "name": "Slow Loris",
+          "aliases": []
+        },
+        {
+          "name": "Galago",
+          "aliases": [
+            "Bushbaby"
+          ]
+        },
+        {
+          "name": "Potto",
+          "aliases": []
+        },
+        {
+          "name": "Marmoset",
+          "aliases": []
+        },
+        {
+          "name": "Tamarin",
+          "aliases": []
+        },
+        {
+          "name": "Capuchin",
+          "aliases": []
+        },
+        {
+          "name": "Howler Monkey",
+          "aliases": []
+        },
+        {
+          "name": "Spider Monkey",
+          "aliases": []
+        },
+        {
+          "name": "Squirrel Monkey",
+          "aliases": []
+        },
+        {
+          "name": "Macaque",
+          "aliases": []
+        },
+        {
+          "name": "Rhesus Monkey",
+          "aliases": []
+        },
+        {
+          "name": "Langur",
+          "aliases": []
+        },
+        {
+          "name": "Proboscis Monkey",
+          "aliases": []
+        },
+        {
+          "name": "Colobus",
+          "aliases": []
+        },
+        {
+          "name": "Vervet",
+          "aliases": []
+        },
+        {
+          "name": "Guenon",
+          "aliases": []
+        },
+        {
+          "name": "Gelada",
+          "aliases": []
+        },
+        {
+          "name": "Bonobo",
+          "aliases": []
+        },
+        {
+          "name": "Siamang",
+          "aliases": []
+        },
+        {
+          "name": "Bandicoot",
+          "aliases": []
+        },
+        {
+          "name": "Bilby",
+          "aliases": []
+        },
+        {
+          "name": "Numbat",
+          "aliases": []
+        },
+        {
+          "name": "Quoll",
+          "aliases": []
+        },
+        {
+          "name": "Sugar Glider",
+          "aliases": []
+        },
+        {
+          "name": "Potoroo",
+          "aliases": []
+        },
+        {
+          "name": "Kangaroo Rat",
+          "aliases": []
+        },
+        {
+          "name": "Wallaroo",
+          "aliases": []
+        },
+        {
+          "name": "Tree Kangaroo",
+          "aliases": []
+        },
+        {
+          "name": "Cuscus",
+          "aliases": []
+        },
+        {
+          "name": "Thylacine",
+          "aliases": [
+            "Tasmanian Tiger"
+          ]
+        },
+        {
+          "name": "Mammoth",
+          "aliases": [
+            "Woolly Mammoth"
+          ]
+        },
+        {
+          "name": "Mastodon",
+          "aliases": []
+        },
+        {
+          "name": "Sabre-Toothed Cat",
+          "aliases": [
+            "Saber-Toothed Tiger",
+            "Smilodon"
+          ]
+        },
+        {
+          "name": "Giant Ground Sloth",
+          "aliases": []
+        },
+        {
+          "name": "Megatherium",
+          "aliases": []
+        },
+        {
+          "name": "Glyptodon",
+          "aliases": []
+        },
+        {
+          "name": "Pipistrelle",
+          "aliases": []
+        },
+        {
+          "name": "Flying Fox",
+          "aliases": [
+            "Fruit Bat"
+          ]
+        },
+        {
+          "name": "Vampire Bat",
+          "aliases": []
+        },
+        {
+          "name": "Horseshoe Bat",
+          "aliases": []
+        },
+        {
+          "name": "Moonrat",
+          "aliases": []
+        },
+        {
+          "name": "Desman",
+          "aliases": []
+        },
+        {
+          "name": "Solenodon",
+          "aliases": []
+        },
+        {
+          "name": "Golden Mole",
+          "aliases": []
+        },
+        {
+          "name": "Naked Mole-Rat",
+          "aliases": []
+        },
+        {
+          "name": "Water Vole",
+          "aliases": []
+        },
+        {
+          "name": "Red Squirrel",
+          "aliases": []
+        },
+        {
+          "name": "Grey Squirrel",
+          "aliases": [
+            "Gray Squirrel"
+          ]
+        },
+        {
+          "name": "Flying Squirrel",
+          "aliases": []
+        },
+        {
+          "name": "Ground Squirrel",
+          "aliases": []
+        },
+        {
+          "name": "Tree Shrew",
+          "aliases": []
+        },
+        {
+          "name": "Sea Otter",
+          "aliases": []
+        },
+        {
+          "name": "River Otter",
+          "aliases": []
+        },
+        {
+          "name": "Giant Otter",
+          "aliases": []
+        },
+        {
+          "name": "Harbour Seal",
+          "aliases": [
+            "Harbor Seal"
+          ]
+        },
+        {
+          "name": "Grey Seal",
+          "aliases": [
+            "Gray Seal"
+          ]
+        },
+        {
+          "name": "Harp Seal",
+          "aliases": []
+        },
+        {
+          "name": "Fur Seal",
+          "aliases": []
+        },
+        {
+          "name": "Steller Sea Lion",
+          "aliases": []
+        },
+        {
+          "name": "Black Rhino",
+          "aliases": []
+        },
+        {
+          "name": "White Rhino",
+          "aliases": []
+        },
+        {
+          "name": "Indian Rhino",
+          "aliases": []
+        },
+        {
+          "name": "Sumatran Rhino",
+          "aliases": []
+        },
+        {
+          "name": "African Elephant",
+          "aliases": []
+        },
+        {
+          "name": "Asian Elephant",
+          "aliases": []
+        },
+        {
+          "name": "Pygmy Hippo",
+          "aliases": []
+        },
+        {
+          "name": "Bactrian Camel",
+          "aliases": []
+        },
+        {
+          "name": "Dromedary",
+          "aliases": []
+        },
+        {
+          "name": "Vicuña",
+          "aliases": [
+            "Vicuna"
+          ]
+        },
+        {
+          "name": "Guanaco",
+          "aliases": []
+        },
+        {
+          "name": "Gerenuk",
+          "aliases": []
+        },
+        {
+          "name": "Aardwolf",
+          "aliases": []
+        },
+        {
+          "name": "Spotted Hyena",
+          "aliases": []
+        },
+        {
+          "name": "Striped Hyena",
+          "aliases": []
+        },
+        {
+          "name": "Brown Hyena",
+          "aliases": []
+        },
+        {
+          "name": "Cape Fox",
+          "aliases": []
+        },
+        {
+          "name": "Giant Anteater",
+          "aliases": []
+        },
+        {
+          "name": "Tamandua",
+          "aliases": []
+        },
+        {
+          "name": "Pink Fairy Armadillo",
+          "aliases": [
+            "Pichi"
+          ]
+        },
+        {
+          "name": "Three-Banded Armadillo",
+          "aliases": []
+        },
+        {
+          "name": "Cacomistle",
+          "aliases": []
+        },
+        {
+          "name": "Ringtail",
+          "aliases": []
+        },
+        {
+          "name": "Olingo",
+          "aliases": []
+        },
+        {
+          "name": "Tayra",
+          "aliases": []
+        },
+        {
+          "name": "Grison",
+          "aliases": []
+        },
+        {
+          "name": "Zorilla",
+          "aliases": []
+        },
+        {
+          "name": "Hog-Nosed Skunk",
+          "aliases": []
+        },
+        {
+          "name": "Honey Possum",
+          "aliases": []
+        },
+        {
+          "name": "Ringtail Possum",
+          "aliases": []
+        },
+        {
+          "name": "Brushtail Possum",
+          "aliases": []
+        },
+        {
+          "name": "Spotted Cuscus",
+          "aliases": []
+        },
+        {
+          "name": "Mountain Pygmy Possum",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a king, queen or emperor from history",
+      "category": "History",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Henry VIII",
+            "aliases": [
+              "Henry the Eighth"
+            ]
+          },
+          {
+            "name": "Queen Victoria",
+            "aliases": [
+              "Victoria"
+            ]
+          },
+          {
+            "name": "Elizabeth I",
+            "aliases": [
+              "Queen Elizabeth I",
+              "Elizabeth the First"
+            ]
+          },
+          {
+            "name": "Napoleon",
+            "aliases": [
+              "Napoleon Bonaparte",
+              "Napoleon I"
+            ]
+          },
+          {
+            "name": "Julius Caesar",
+            "aliases": [
+              "Caesar"
+            ]
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Cleopatra",
+            "aliases": []
+          },
+          {
+            "name": "Louis XIV",
+            "aliases": [
+              "Sun King",
+              "Louis the Fourteenth"
+            ]
+          },
+          {
+            "name": "Alexander the Great",
+            "aliases": [
+              "Alexander III of Macedon"
+            ]
+          },
+          {
+            "name": "Genghis Khan",
+            "aliases": [
+              "Chinggis Khan"
+            ]
+          },
+          {
+            "name": "Charlemagne",
+            "aliases": [
+              "Charles the Great"
+            ]
+          },
+          {
+            "name": "Augustus",
+            "aliases": [
+              "Octavian",
+              "Caesar Augustus"
+            ]
+          },
+          {
+            "name": "Nero",
+            "aliases": []
+          },
+          {
+            "name": "Caligula",
+            "aliases": []
+          },
+          {
+            "name": "Tutankhamun",
+            "aliases": [
+              "King Tut"
+            ]
+          },
+          {
+            "name": "Ramesses II",
+            "aliases": [
+              "Ramses II",
+              "Ramses the Great"
+            ]
+          },
+          {
+            "name": "Peter the Great",
+            "aliases": [
+              "Peter I of Russia"
+            ]
+          },
+          {
+            "name": "Catherine the Great",
+            "aliases": [
+              "Catherine II of Russia"
+            ]
+          },
+          {
+            "name": "Richard the Lionheart",
+            "aliases": [
+              "Richard I",
+              "Richard the Lion-Heart"
+            ]
+          },
+          {
+            "name": "Alfred the Great",
+            "aliases": []
+          },
+          {
+            "name": "William the Conqueror",
+            "aliases": [
+              "William I"
+            ]
+          },
+          {
+            "name": "Charles I",
+            "aliases": []
+          },
+          {
+            "name": "Edward I",
+            "aliases": [
+              "Longshanks"
+            ]
+          },
+          {
+            "name": "Henry V",
+            "aliases": []
+          },
+          {
+            "name": "King Arthur",
+            "aliases": [
+              "Arthur"
+            ]
+          },
+          {
+            "name": "Marie Antoinette",
+            "aliases": []
+          },
+          {
+            "name": "Attila the Hun",
+            "aliases": [
+              "Attila"
+            ]
+          }
+        ],
+        "rare": [
+          {
+            "name": "Elizabeth II",
+            "aliases": [
+              "Queen Elizabeth II",
+              "Elizabeth the Second"
+            ]
+          },
+          {
+            "name": "George III",
+            "aliases": []
+          },
+          {
+            "name": "George V",
+            "aliases": []
+          },
+          {
+            "name": "George VI",
+            "aliases": []
+          },
+          {
+            "name": "Edward VII",
+            "aliases": []
+          },
+          {
+            "name": "Edward VIII",
+            "aliases": []
+          },
+          {
+            "name": "Charles II",
+            "aliases": []
+          },
+          {
+            "name": "Charles III",
+            "aliases": []
+          },
+          {
+            "name": "Richard III",
+            "aliases": []
+          },
+          {
+            "name": "Henry VII",
+            "aliases": []
+          },
+          {
+            "name": "Henry II",
+            "aliases": []
+          },
+          {
+            "name": "Henry IV",
+            "aliases": []
+          },
+          {
+            "name": "Henry VI",
+            "aliases": []
+          },
+          {
+            "name": "Henry I",
+            "aliases": []
+          },
+          {
+            "name": "John",
+            "aliases": [
+              "King John",
+              "John Lackland"
+            ]
+          },
+          {
+            "name": "Stephen",
+            "aliases": [
+              "King Stephen"
+            ]
+          },
+          {
+            "name": "Edward III",
+            "aliases": []
+          },
+          {
+            "name": "Edward II",
+            "aliases": []
+          },
+          {
+            "name": "Edward IV",
+            "aliases": []
+          },
+          {
+            "name": "Edward VI",
+            "aliases": []
+          },
+          {
+            "name": "Mary I",
+            "aliases": [
+              "Bloody Mary",
+              "Queen Mary I"
+            ]
+          },
+          {
+            "name": "Mary II",
+            "aliases": []
+          },
+          {
+            "name": "Anne",
+            "aliases": [
+              "Queen Anne"
+            ]
+          },
+          {
+            "name": "William III",
+            "aliases": [
+              "William of Orange"
+            ]
+          },
+          {
+            "name": "William IV",
+            "aliases": []
+          },
+          {
+            "name": "Canute",
+            "aliases": [
+              "Cnut",
+              "Knut the Great"
+            ]
+          },
+          {
+            "name": "Harold Godwinson",
+            "aliases": [
+              "Harold II"
+            ]
+          },
+          {
+            "name": "Ethelred the Unready",
+            "aliases": [
+              "Æthelred",
+              "Aethelred"
+            ]
+          },
+          {
+            "name": "Louis XVI",
+            "aliases": []
+          },
+          {
+            "name": "Louis XV",
+            "aliases": []
+          },
+          {
+            "name": "Louis IX",
+            "aliases": [
+              "Saint Louis"
+            ]
+          },
+          {
+            "name": "Francis I",
+            "aliases": [
+              "Francis the First"
+            ]
+          },
+          {
+            "name": "Henry IV of France",
+            "aliases": [
+              "Henri IV"
+            ]
+          },
+          {
+            "name": "Philip II of Spain",
+            "aliases": []
+          },
+          {
+            "name": "Isabella I",
+            "aliases": [
+              "Isabella of Castile"
+            ]
+          },
+          {
+            "name": "Ferdinand II of Aragon",
+            "aliases": [
+              "Ferdinand of Aragon"
+            ]
+          },
+          {
+            "name": "Charles V",
+            "aliases": [
+              "Charles the Fifth"
+            ]
+          },
+          {
+            "name": "Frederick the Great",
+            "aliases": [
+              "Frederick II of Prussia"
+            ]
+          },
+          {
+            "name": "Kaiser Wilhelm II",
+            "aliases": [
+              "Wilhelm II"
+            ]
+          },
+          {
+            "name": "Franz Joseph",
+            "aliases": [
+              "Franz Joseph I"
+            ]
+          },
+          {
+            "name": "Maria Theresa",
+            "aliases": []
+          },
+          {
+            "name": "Ivan the Terrible",
+            "aliases": [
+              "Ivan IV"
+            ]
+          },
+          {
+            "name": "Nicholas II",
+            "aliases": [
+              "Tsar Nicholas II"
+            ]
+          },
+          {
+            "name": "Alexander II",
+            "aliases": []
+          },
+          {
+            "name": "Alexander I of Russia",
+            "aliases": []
+          },
+          {
+            "name": "Qin Shi Huang",
+            "aliases": [
+              "Shi Huangdi"
+            ]
+          },
+          {
+            "name": "Kublai Khan",
+            "aliases": [
+              "Khubilai Khan"
+            ]
+          },
+          {
+            "name": "Hammurabi",
+            "aliases": []
+          },
+          {
+            "name": "Nebuchadnezzar II",
+            "aliases": [
+              "Nebuchadnezzar"
+            ]
+          },
+          {
+            "name": "Cyrus the Great",
+            "aliases": [
+              "Cyrus II"
+            ]
+          },
+          {
+            "name": "Darius the Great",
+            "aliases": [
+              "Darius I"
+            ]
+          },
+          {
+            "name": "Xerxes",
+            "aliases": [
+              "Xerxes I"
+            ]
+          },
+          {
+            "name": "Ashurbanipal",
+            "aliases": [
+              "Assurbanipal"
+            ]
+          },
+          {
+            "name": "Sargon of Akkad",
+            "aliases": [
+              "Sargon the Great"
+            ]
+          },
+          {
+            "name": "Akhenaten",
+            "aliases": [
+              "Akhenaton",
+              "Amenhotep IV"
+            ]
+          },
+          {
+            "name": "Hatshepsut",
+            "aliases": []
+          },
+          {
+            "name": "Thutmose III",
+            "aliases": [
+              "Tuthmosis III"
+            ]
+          },
+          {
+            "name": "Suleiman the Magnificent",
+            "aliases": [
+              "Suleiman I",
+              "Suleyman the Magnificent"
+            ]
+          },
+          {
+            "name": "Mehmed the Conqueror",
+            "aliases": [
+              "Mehmed II"
+            ]
+          },
+          {
+            "name": "Akbar",
+            "aliases": [
+              "Akbar the Great"
+            ]
+          },
+          {
+            "name": "Ashoka",
+            "aliases": [
+              "Asoka"
+            ]
+          },
+          {
+            "name": "Shah Jahan",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Vlad the Impaler",
+            "aliases": [
+              "Vlad III",
+              "Vlad Tepes"
+            ]
+          },
+          {
+            "name": "Nefertiti",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Pachacuti",
+          "aliases": [
+            "Pachacutec"
+          ]
+        },
+        "pearlBlurb": "Pachacuti, ninth Sapa Inca, turned the small city-state of Cusco into the vast Inca Empire in under 30 years.",
+        "validityRule": "Any historical monarch or emperor from any country or era."
+      },
+      "deepCuts": [
+        {
+          "name": "Constantine the Great",
+          "aliases": [
+            "Constantine I"
+          ]
+        },
+        {
+          "name": "Justinian",
+          "aliases": [
+            "Justinian I"
+          ]
+        },
+        {
+          "name": "Theodosius I",
+          "aliases": [
+            "Theodosius the Great"
+          ]
+        },
+        {
+          "name": "Diocletian",
+          "aliases": []
+        },
+        {
+          "name": "Hadrian",
+          "aliases": []
+        },
+        {
+          "name": "Trajan",
+          "aliases": []
+        },
+        {
+          "name": "Marcus Aurelius",
+          "aliases": []
+        },
+        {
+          "name": "Tiberius",
+          "aliases": []
+        },
+        {
+          "name": "Claudius",
+          "aliases": []
+        },
+        {
+          "name": "Vespasian",
+          "aliases": []
+        },
+        {
+          "name": "Titus",
+          "aliases": []
+        },
+        {
+          "name": "Domitian",
+          "aliases": []
+        },
+        {
+          "name": "Commodus",
+          "aliases": []
+        },
+        {
+          "name": "Septimius Severus",
+          "aliases": []
+        },
+        {
+          "name": "Aurelian",
+          "aliases": []
+        },
+        {
+          "name": "Romulus Augustulus",
+          "aliases": []
+        },
+        {
+          "name": "Charles Martel",
+          "aliases": []
+        },
+        {
+          "name": "Pepin the Short",
+          "aliases": [
+            "Pippin the Short"
+          ]
+        },
+        {
+          "name": "Clovis I",
+          "aliases": [
+            "Clovis"
+          ]
+        },
+        {
+          "name": "Otto the Great",
+          "aliases": [
+            "Otto I"
+          ]
+        },
+        {
+          "name": "Frederick Barbarossa",
+          "aliases": [
+            "Frederick I Barbarossa"
+          ]
+        },
+        {
+          "name": "Frederick II Holy Roman Emperor",
+          "aliases": [
+            "Stupor Mundi"
+          ]
+        },
+        {
+          "name": "Maximilian I",
+          "aliases": []
+        },
+        {
+          "name": "Rudolf II",
+          "aliases": []
+        },
+        {
+          "name": "Charles IV",
+          "aliases": []
+        },
+        {
+          "name": "Sigismund",
+          "aliases": []
+        },
+        {
+          "name": "Leopold I",
+          "aliases": []
+        },
+        {
+          "name": "Joseph II",
+          "aliases": []
+        },
+        {
+          "name": "Philip IV the Fair",
+          "aliases": [
+            "Philip the Fair"
+          ]
+        },
+        {
+          "name": "Philip II Augustus",
+          "aliases": []
+        },
+        {
+          "name": "Louis VII",
+          "aliases": []
+        },
+        {
+          "name": "Louis XVIII",
+          "aliases": []
+        },
+        {
+          "name": "Charles X",
+          "aliases": []
+        },
+        {
+          "name": "Louis-Philippe",
+          "aliases": [
+            "Louis Philippe"
+          ]
+        },
+        {
+          "name": "Napoleon III",
+          "aliases": []
+        },
+        {
+          "name": "Charles the Bold",
+          "aliases": []
+        },
+        {
+          "name": "Philip the Good",
+          "aliases": []
+        },
+        {
+          "name": "Philip the Bold",
+          "aliases": []
+        },
+        {
+          "name": "Charles VII",
+          "aliases": []
+        },
+        {
+          "name": "Henry III of France",
+          "aliases": []
+        },
+        {
+          "name": "Charles IX",
+          "aliases": []
+        },
+        {
+          "name": "Francis II",
+          "aliases": []
+        },
+        {
+          "name": "Hugh Capet",
+          "aliases": []
+        },
+        {
+          "name": "Eleanor of Aquitaine",
+          "aliases": []
+        },
+        {
+          "name": "Catherine de Medici",
+          "aliases": []
+        },
+        {
+          "name": "Mary Queen of Scots",
+          "aliases": [
+            "Mary Stuart"
+          ]
+        },
+        {
+          "name": "James I",
+          "aliases": [
+            "James VI"
+          ]
+        },
+        {
+          "name": "James IV",
+          "aliases": []
+        },
+        {
+          "name": "James V",
+          "aliases": []
+        },
+        {
+          "name": "Robert the Bruce",
+          "aliases": [
+            "Robert I of Scotland"
+          ]
+        },
+        {
+          "name": "Macbeth",
+          "aliases": []
+        },
+        {
+          "name": "Duncan I",
+          "aliases": []
+        },
+        {
+          "name": "Malcolm III",
+          "aliases": [
+            "Malcolm Canmore"
+          ]
+        },
+        {
+          "name": "David I",
+          "aliases": []
+        },
+        {
+          "name": "Alexander III of Scotland",
+          "aliases": []
+        },
+        {
+          "name": "Edgar the Peaceful",
+          "aliases": []
+        },
+        {
+          "name": "Edmund Ironside",
+          "aliases": []
+        },
+        {
+          "name": "Athelstan",
+          "aliases": [
+            "Æthelstan"
+          ]
+        },
+        {
+          "name": "Edward the Confessor",
+          "aliases": []
+        },
+        {
+          "name": "Edward the Elder",
+          "aliases": []
+        },
+        {
+          "name": "Egbert",
+          "aliases": []
+        },
+        {
+          "name": "Offa of Mercia",
+          "aliases": [
+            "Offa"
+          ]
+        },
+        {
+          "name": "Penda",
+          "aliases": []
+        },
+        {
+          "name": "Boudicca",
+          "aliases": [
+            "Boadicea"
+          ]
+        },
+        {
+          "name": "Caratacus",
+          "aliases": []
+        },
+        {
+          "name": "Vortigern",
+          "aliases": []
+        },
+        {
+          "name": "Lady Jane Grey",
+          "aliases": [
+            "Jane Grey"
+          ]
+        },
+        {
+          "name": "Matilda",
+          "aliases": [
+            "Empress Matilda"
+          ]
+        },
+        {
+          "name": "Margaret I of Denmark",
+          "aliases": []
+        },
+        {
+          "name": "Gustav II Adolf",
+          "aliases": [
+            "Gustavus Adolphus"
+          ]
+        },
+        {
+          "name": "Charles XII",
+          "aliases": []
+        },
+        {
+          "name": "Christina of Sweden",
+          "aliases": []
+        },
+        {
+          "name": "Gustav Vasa",
+          "aliases": []
+        },
+        {
+          "name": "Harald Hardrada",
+          "aliases": []
+        },
+        {
+          "name": "Harald Fairhair",
+          "aliases": []
+        },
+        {
+          "name": "Olaf Tryggvason",
+          "aliases": []
+        },
+        {
+          "name": "Cnut the Great",
+          "aliases": []
+        },
+        {
+          "name": "Sweyn Forkbeard",
+          "aliases": [
+            "Sweyn"
+          ]
+        },
+        {
+          "name": "Valdemar the Great",
+          "aliases": []
+        },
+        {
+          "name": "Christian IV",
+          "aliases": []
+        },
+        {
+          "name": "Frederick III of Denmark",
+          "aliases": []
+        },
+        {
+          "name": "Casimir III the Great",
+          "aliases": [
+            "Casimir the Great"
+          ]
+        },
+        {
+          "name": "Jadwiga",
+          "aliases": []
+        },
+        {
+          "name": "Jogaila",
+          "aliases": [
+            "Władysław II Jagiełło",
+            "Jagiello"
+          ]
+        },
+        {
+          "name": "Stephen Bathory",
+          "aliases": [
+            "Stefan Batory"
+          ]
+        },
+        {
+          "name": "John III Sobieski",
+          "aliases": [
+            "Jan Sobieski"
+          ]
+        },
+        {
+          "name": "Stephen I of Hungary",
+          "aliases": [
+            "Saint Stephen"
+          ]
+        },
+        {
+          "name": "Matthias Corvinus",
+          "aliases": []
+        },
+        {
+          "name": "Stephen the Great",
+          "aliases": []
+        },
+        {
+          "name": "Michael the Brave",
+          "aliases": []
+        },
+        {
+          "name": "Tsar Simeon",
+          "aliases": []
+        },
+        {
+          "name": "Boris III",
+          "aliases": []
+        },
+        {
+          "name": "Dusan the Mighty",
+          "aliases": [
+            "Stefan Dušan"
+          ]
+        },
+        {
+          "name": "Tomislav",
+          "aliases": []
+        },
+        {
+          "name": "Peter I of Serbia",
+          "aliases": []
+        },
+        {
+          "name": "Skanderbeg",
+          "aliases": []
+        },
+        {
+          "name": "Basil II",
+          "aliases": [
+            "Basil the Bulgar Slayer"
+          ]
+        },
+        {
+          "name": "Alexios I Komnenos",
+          "aliases": [
+            "Alexios I"
+          ]
+        },
+        {
+          "name": "Michael VIII Palaiologos",
+          "aliases": []
+        },
+        {
+          "name": "Constantine XI",
+          "aliases": []
+        },
+        {
+          "name": "Heraclius",
+          "aliases": []
+        },
+        {
+          "name": "Theodora",
+          "aliases": []
+        },
+        {
+          "name": "Leo III the Isaurian",
+          "aliases": []
+        },
+        {
+          "name": "Irene of Athens",
+          "aliases": []
+        },
+        {
+          "name": "Mehmed III",
+          "aliases": []
+        },
+        {
+          "name": "Selim I",
+          "aliases": [
+            "Selim the Grim"
+          ]
+        },
+        {
+          "name": "Murad IV",
+          "aliases": []
+        },
+        {
+          "name": "Osman I",
+          "aliases": []
+        },
+        {
+          "name": "Bayezid I",
+          "aliases": [
+            "Bayezid the Thunderbolt"
+          ]
+        },
+        {
+          "name": "Abdul Hamid II",
+          "aliases": []
+        },
+        {
+          "name": "Saladin",
+          "aliases": [
+            "Salah ad-Din"
+          ]
+        },
+        {
+          "name": "Harun al-Rashid",
+          "aliases": []
+        },
+        {
+          "name": "Abd al-Rahman III",
+          "aliases": []
+        },
+        {
+          "name": "Mansa Musa",
+          "aliases": [
+            "Musa I of Mali"
+          ]
+        },
+        {
+          "name": "Sundiata Keita",
+          "aliases": [
+            "Sundiata"
+          ]
+        },
+        {
+          "name": "Shaka Zulu",
+          "aliases": [
+            "Shaka"
+          ]
+        },
+        {
+          "name": "Menelik II",
+          "aliases": []
+        },
+        {
+          "name": "Haile Selassie",
+          "aliases": []
+        },
+        {
+          "name": "Piye",
+          "aliases": []
+        },
+        {
+          "name": "Taharqa",
+          "aliases": []
+        },
+        {
+          "name": "Ramses III",
+          "aliases": []
+        },
+        {
+          "name": "Seti I",
+          "aliases": []
+        },
+        {
+          "name": "Khufu",
+          "aliases": [
+            "Cheops"
+          ]
+        },
+        {
+          "name": "Khafre",
+          "aliases": [
+            "Chephren"
+          ]
+        },
+        {
+          "name": "Menkaure",
+          "aliases": [
+            "Mycerinus"
+          ]
+        },
+        {
+          "name": "Djoser",
+          "aliases": [
+            "Zoser"
+          ]
+        },
+        {
+          "name": "Narmer",
+          "aliases": [
+            "Menes"
+          ]
+        },
+        {
+          "name": "Amenhotep III",
+          "aliases": []
+        },
+        {
+          "name": "Thutmose I",
+          "aliases": []
+        },
+        {
+          "name": "Ptolemy I Soter",
+          "aliases": [
+            "Ptolemy I"
+          ]
+        },
+        {
+          "name": "Ptolemy II",
+          "aliases": []
+        },
+        {
+          "name": "Cleopatra Selene",
+          "aliases": []
+        },
+        {
+          "name": "Mithridates VI",
+          "aliases": [
+            "Mithridates the Great"
+          ]
+        },
+        {
+          "name": "Tigranes the Great",
+          "aliases": []
+        },
+        {
+          "name": "Antiochus III",
+          "aliases": []
+        },
+        {
+          "name": "Seleucus I Nicator",
+          "aliases": []
+        },
+        {
+          "name": "Philip II of Macedon",
+          "aliases": []
+        },
+        {
+          "name": "Pyrrhus of Epirus",
+          "aliases": [
+            "Pyrrhus"
+          ]
+        },
+        {
+          "name": "Leonidas I",
+          "aliases": [
+            "Leonidas"
+          ]
+        },
+        {
+          "name": "Croesus",
+          "aliases": []
+        },
+        {
+          "name": "Midas",
+          "aliases": []
+        },
+        {
+          "name": "Minos",
+          "aliases": []
+        },
+        {
+          "name": "Priam",
+          "aliases": []
+        },
+        {
+          "name": "Agamemnon",
+          "aliases": []
+        },
+        {
+          "name": "Shapur I",
+          "aliases": []
+        },
+        {
+          "name": "Ardashir I",
+          "aliases": []
+        },
+        {
+          "name": "Khosrow I",
+          "aliases": [
+            "Chosroes I"
+          ]
+        },
+        {
+          "name": "Darius III",
+          "aliases": []
+        },
+        {
+          "name": "Artaxerxes I",
+          "aliases": []
+        },
+        {
+          "name": "Cambyses II",
+          "aliases": []
+        },
+        {
+          "name": "Gilgamesh",
+          "aliases": []
+        },
+        {
+          "name": "Nebuchadnezzar I",
+          "aliases": []
+        },
+        {
+          "name": "Tiglath-Pileser III",
+          "aliases": []
+        },
+        {
+          "name": "Sennacherib",
+          "aliases": []
+        },
+        {
+          "name": "Shamshi-Adad I",
+          "aliases": []
+        },
+        {
+          "name": "Ashurnasirpal II",
+          "aliases": []
+        },
+        {
+          "name": "Solomon",
+          "aliases": [
+            "King Solomon"
+          ]
+        },
+        {
+          "name": "David",
+          "aliases": [
+            "King David"
+          ]
+        },
+        {
+          "name": "Saul",
+          "aliases": [
+            "King Saul"
+          ]
+        },
+        {
+          "name": "Herod the Great",
+          "aliases": [
+            "Herod"
+          ]
+        },
+        {
+          "name": "Qin Er Shi",
+          "aliases": []
+        },
+        {
+          "name": "Liu Bang",
+          "aliases": [
+            "Emperor Gaozu of Han",
+            "Gaozu"
+          ]
+        },
+        {
+          "name": "Emperor Wu of Han",
+          "aliases": [
+            "Wudi",
+            "Han Wudi"
+          ]
+        },
+        {
+          "name": "Wu Zetian",
+          "aliases": [
+            "Empress Wu"
+          ]
+        },
+        {
+          "name": "Taizong of Tang",
+          "aliases": [
+            "Emperor Taizong",
+            "Li Shimin"
+          ]
+        },
+        {
+          "name": "Kangxi Emperor",
+          "aliases": [
+            "Kangxi"
+          ]
+        },
+        {
+          "name": "Qianlong Emperor",
+          "aliases": [
+            "Qianlong"
+          ]
+        },
+        {
+          "name": "Yongle Emperor",
+          "aliases": [
+            "Yongle"
+          ]
+        },
+        {
+          "name": "Hongwu Emperor",
+          "aliases": [
+            "Hongwu",
+            "Zhu Yuanzhang"
+          ]
+        },
+        {
+          "name": "Puyi",
+          "aliases": [
+            "Last Emperor"
+          ]
+        },
+        {
+          "name": "Empress Dowager Cixi",
+          "aliases": [
+            "Cixi"
+          ]
+        },
+        {
+          "name": "Taizu of Song",
+          "aliases": [
+            "Emperor Taizu"
+          ]
+        },
+        {
+          "name": "Tokugawa Ieyasu",
+          "aliases": [
+            "Ieyasu"
+          ]
+        },
+        {
+          "name": "Meiji Emperor",
+          "aliases": [
+            "Emperor Meiji",
+            "Meiji"
+          ]
+        },
+        {
+          "name": "Hirohito",
+          "aliases": [
+            "Emperor Showa"
+          ]
+        },
+        {
+          "name": "Jimmu",
+          "aliases": [
+            "Emperor Jimmu"
+          ]
+        },
+        {
+          "name": "Himiko",
+          "aliases": [
+            "Queen Himiko"
+          ]
+        },
+        {
+          "name": "Sejong the Great",
+          "aliases": [
+            "King Sejong",
+            "Sejong"
+          ]
+        },
+        {
+          "name": "Gojong",
+          "aliases": [
+            "Emperor Gojong"
+          ]
+        },
+        {
+          "name": "Seondeok of Silla",
+          "aliases": [
+            "Queen Seondeok"
+          ]
+        },
+        {
+          "name": "Gwanggaeto the Great",
+          "aliases": [
+            "Gwanggaeto"
+          ]
+        },
+        {
+          "name": "Gaozong of Tang",
+          "aliases": []
+        },
+        {
+          "name": "Tamerlane",
+          "aliases": [
+            "Timur",
+            "Tamurlane"
+          ]
+        },
+        {
+          "name": "Babur",
+          "aliases": []
+        },
+        {
+          "name": "Humayun",
+          "aliases": []
+        },
+        {
+          "name": "Jahangir",
+          "aliases": []
+        },
+        {
+          "name": "Aurangzeb",
+          "aliases": []
+        },
+        {
+          "name": "Tipu Sultan",
+          "aliases": []
+        },
+        {
+          "name": "Chandragupta Maurya",
+          "aliases": [
+            "Chandragupta"
+          ]
+        },
+        {
+          "name": "Samudragupta",
+          "aliases": []
+        },
+        {
+          "name": "Harsha",
+          "aliases": []
+        },
+        {
+          "name": "Rajendra Chola",
+          "aliases": []
+        },
+        {
+          "name": "Raja Raja Chola",
+          "aliases": [
+            "Rajaraja Chola"
+          ]
+        },
+        {
+          "name": "Krishnadevaraya",
+          "aliases": []
+        },
+        {
+          "name": "Shivaji",
+          "aliases": [
+            "Chhatrapati Shivaji"
+          ]
+        },
+        {
+          "name": "Ranjit Singh",
+          "aliases": [
+            "Maharaja Ranjit Singh"
+          ]
+        },
+        {
+          "name": "Anawrahta",
+          "aliases": []
+        },
+        {
+          "name": "Bayinnaung",
+          "aliases": []
+        },
+        {
+          "name": "Suryavarman II",
+          "aliases": []
+        },
+        {
+          "name": "Jayavarman VII",
+          "aliases": []
+        },
+        {
+          "name": "Rama V",
+          "aliases": [
+            "Chulalongkorn"
+          ]
+        },
+        {
+          "name": "Rama IV",
+          "aliases": [
+            "Mongkut"
+          ]
+        },
+        {
+          "name": "Ramkhamhaeng",
+          "aliases": []
+        },
+        {
+          "name": "Trung Sisters",
+          "aliases": [
+            "Trung Trac"
+          ]
+        },
+        {
+          "name": "Gia Long",
+          "aliases": []
+        },
+        {
+          "name": "Kamehameha I",
+          "aliases": [
+            "Kamehameha the Great"
+          ]
+        },
+        {
+          "name": "Liliuokalani",
+          "aliases": [
+            "Queen Liliʻuokalani"
+          ]
+        },
+        {
+          "name": "Pomare V",
+          "aliases": []
+        },
+        {
+          "name": "Cakobau",
+          "aliases": []
+        },
+        {
+          "name": "Atahualpa",
+          "aliases": []
+        },
+        {
+          "name": "Montezuma II",
+          "aliases": [
+            "Moctezuma II",
+            "Montezuma"
+          ]
+        },
+        {
+          "name": "Nezahualcoyotl",
+          "aliases": [
+            "Nezahualcóyotl"
+          ]
+        },
+        {
+          "name": "Huayna Capac",
+          "aliases": []
+        },
+        {
+          "name": "Manco Capac",
+          "aliases": []
+        },
+        {
+          "name": "Tupac Amaru",
+          "aliases": []
+        },
+        {
+          "name": "Pedro I of Brazil",
+          "aliases": [
+            "Pedro I"
+          ]
+        },
+        {
+          "name": "Pedro II of Brazil",
+          "aliases": [
+            "Pedro II"
+          ]
+        },
+        {
+          "name": "Maximilian I of Mexico",
+          "aliases": []
+        },
+        {
+          "name": "Agustin I of Mexico",
+          "aliases": [
+            "Agustín de Iturbide"
+          ]
+        },
+        {
+          "name": "Faustin I",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a piece of sports equipment",
+      "category": "Sport",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Football",
+            "aliases": [
+              "Soccer Ball"
+            ]
+          },
+          {
+            "name": "Basketball",
+            "aliases": []
+          },
+          {
+            "name": "Tennis Racket",
+            "aliases": [
+              "Tennis Racquet"
+            ]
+          },
+          {
+            "name": "Baseball Bat",
+            "aliases": []
+          },
+          {
+            "name": "Golf Club",
+            "aliases": []
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Cricket Bat",
+            "aliases": []
+          },
+          {
+            "name": "Hockey Stick",
+            "aliases": []
+          },
+          {
+            "name": "Helmet",
+            "aliases": []
+          },
+          {
+            "name": "Goal Post",
+            "aliases": [
+              "Goalpost"
+            ]
+          },
+          {
+            "name": "Net",
+            "aliases": []
+          },
+          {
+            "name": "Tennis Ball",
+            "aliases": []
+          },
+          {
+            "name": "Golf Ball",
+            "aliases": []
+          },
+          {
+            "name": "Baseball Glove",
+            "aliases": [
+              "Baseball Mitt"
+            ]
+          },
+          {
+            "name": "Skateboard",
+            "aliases": []
+          },
+          {
+            "name": "Bicycle",
+            "aliases": [
+              "Bike"
+            ]
+          },
+          {
+            "name": "Skis",
+            "aliases": [
+              "Ski"
+            ]
+          },
+          {
+            "name": "Snowboard",
+            "aliases": []
+          },
+          {
+            "name": "Boxing Gloves",
+            "aliases": []
+          },
+          {
+            "name": "Dumbbell",
+            "aliases": [
+              "Dumbbells"
+            ]
+          },
+          {
+            "name": "Swimming Goggles",
+            "aliases": [
+              "Goggles"
+            ]
+          },
+          {
+            "name": "Shin Guards",
+            "aliases": [
+              "Shin Pads"
+            ]
+          },
+          {
+            "name": "Rugby Ball",
+            "aliases": []
+          },
+          {
+            "name": "Volleyball",
+            "aliases": []
+          },
+          {
+            "name": "Badminton Racket",
+            "aliases": [
+              "Badminton Racquet"
+            ]
+          },
+          {
+            "name": "Ice Skates",
+            "aliases": []
+          }
+        ],
+        "rare": [
+          {
+            "name": "Shuttlecock",
+            "aliases": [
+              "Birdie"
+            ]
+          },
+          {
+            "name": "Puck",
+            "aliases": []
+          },
+          {
+            "name": "Cricket Ball",
+            "aliases": []
+          },
+          {
+            "name": "Wicket",
+            "aliases": [
+              "Stumps"
+            ]
+          },
+          {
+            "name": "Bails",
+            "aliases": []
+          },
+          {
+            "name": "Pads",
+            "aliases": [
+              "Batting Pads"
+            ]
+          },
+          {
+            "name": "Gum Shield",
+            "aliases": [
+              "Mouthguard",
+              "Mouth Guard"
+            ]
+          },
+          {
+            "name": "Hurdle",
+            "aliases": []
+          },
+          {
+            "name": "Javelin",
+            "aliases": []
+          },
+          {
+            "name": "Discus",
+            "aliases": []
+          },
+          {
+            "name": "Shot Put",
+            "aliases": [
+              "Shot"
+            ]
+          },
+          {
+            "name": "Hammer",
+            "aliases": []
+          },
+          {
+            "name": "Pole Vault Pole",
+            "aliases": [
+              "Vaulting Pole"
+            ]
+          },
+          {
+            "name": "Starting Blocks",
+            "aliases": []
+          },
+          {
+            "name": "Baton",
+            "aliases": [
+              "Relay Baton"
+            ]
+          },
+          {
+            "name": "Rowing Oar",
+            "aliases": [
+              "Oar"
+            ]
+          },
+          {
+            "name": "Kayak Paddle",
+            "aliases": [
+              "Paddle"
+            ]
+          },
+          {
+            "name": "Surfboard",
+            "aliases": []
+          },
+          {
+            "name": "Wetsuit",
+            "aliases": []
+          },
+          {
+            "name": "Swim Cap",
+            "aliases": []
+          },
+          {
+            "name": "Kickboard",
+            "aliases": []
+          },
+          {
+            "name": "Pull Buoy",
+            "aliases": []
+          },
+          {
+            "name": "Trampoline",
+            "aliases": []
+          },
+          {
+            "name": "Balance Beam",
+            "aliases": []
+          },
+          {
+            "name": "Pommel Horse",
+            "aliases": []
+          },
+          {
+            "name": "Parallel Bars",
+            "aliases": []
+          },
+          {
+            "name": "Vaulting Horse",
+            "aliases": []
+          },
+          {
+            "name": "Uneven Bars",
+            "aliases": []
+          },
+          {
+            "name": "Rings",
+            "aliases": [
+              "Gymnastic Rings"
+            ]
+          },
+          {
+            "name": "Horizontal Bar",
+            "aliases": [
+              "High Bar"
+            ]
+          },
+          {
+            "name": "Punch Bag",
+            "aliases": [
+              "Punching Bag",
+              "Heavy Bag"
+            ]
+          },
+          {
+            "name": "Speed Bag",
+            "aliases": []
+          },
+          {
+            "name": "Boxing Ring",
+            "aliases": []
+          },
+          {
+            "name": "Skipping Rope",
+            "aliases": [
+              "Jump Rope"
+            ]
+          },
+          {
+            "name": "Kettlebell",
+            "aliases": []
+          },
+          {
+            "name": "Barbell",
+            "aliases": []
+          },
+          {
+            "name": "Weight Plate",
+            "aliases": []
+          },
+          {
+            "name": "Medicine Ball",
+            "aliases": []
+          },
+          {
+            "name": "Yoga Mat",
+            "aliases": []
+          },
+          {
+            "name": "Exercise Ball",
+            "aliases": [
+              "Swiss Ball"
+            ]
+          },
+          {
+            "name": "Treadmill",
+            "aliases": []
+          },
+          {
+            "name": "Rowing Machine",
+            "aliases": []
+          },
+          {
+            "name": "Archery Bow",
+            "aliases": [
+              "Bow"
+            ]
+          },
+          {
+            "name": "Arrow",
+            "aliases": []
+          },
+          {
+            "name": "Target",
+            "aliases": []
+          },
+          {
+            "name": "Fencing Foil",
+            "aliases": [
+              "Foil"
+            ]
+          },
+          {
+            "name": "Epee",
+            "aliases": [
+              "Épée"
+            ]
+          },
+          {
+            "name": "Sabre",
+            "aliases": [
+              "Saber"
+            ]
+          },
+          {
+            "name": "Fencing Mask",
+            "aliases": []
+          },
+          {
+            "name": "Billiard Cue",
+            "aliases": [
+              "Pool Cue",
+              "Snooker Cue"
+            ]
+          },
+          {
+            "name": "Dartboard",
+            "aliases": []
+          },
+          {
+            "name": "Dart",
+            "aliases": []
+          },
+          {
+            "name": "Bowling Ball",
+            "aliases": []
+          },
+          {
+            "name": "Bowling Pin",
+            "aliases": []
+          },
+          {
+            "name": "Curling Stone",
+            "aliases": []
+          },
+          {
+            "name": "Curling Broom",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Hula Hoop",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Shinai",
+          "aliases": []
+        },
+        "pearlBlurb": "A kendo shinai is a bamboo practice sword made of four slats bound together.",
+        "validityRule": "Any item of equipment or gear used in a sport."
+      },
+      "deepCuts": [
+        {
+          "name": "Squash Racket",
+          "aliases": [
+            "Squash Racquet"
+          ]
+        },
+        {
+          "name": "Squash Ball",
+          "aliases": []
+        },
+        {
+          "name": "Table Tennis Bat",
+          "aliases": [
+            "Ping Pong Paddle",
+            "Table Tennis Paddle"
+          ]
+        },
+        {
+          "name": "Ping Pong Ball",
+          "aliases": [
+            "Table Tennis Ball"
+          ]
+        },
+        {
+          "name": "Racquetball Racket",
+          "aliases": []
+        },
+        {
+          "name": "Padel Racket",
+          "aliases": []
+        },
+        {
+          "name": "Pickleball Paddle",
+          "aliases": []
+        },
+        {
+          "name": "Lacrosse Stick",
+          "aliases": [
+            "Crosse"
+          ]
+        },
+        {
+          "name": "Lacrosse Ball",
+          "aliases": []
+        },
+        {
+          "name": "Field Hockey Stick",
+          "aliases": []
+        },
+        {
+          "name": "Hockey Ball",
+          "aliases": []
+        },
+        {
+          "name": "Ice Hockey Stick",
+          "aliases": []
+        },
+        {
+          "name": "Hockey Skates",
+          "aliases": []
+        },
+        {
+          "name": "Hockey Mask",
+          "aliases": [
+            "Goalie Mask"
+          ]
+        },
+        {
+          "name": "Shoulder Pads",
+          "aliases": []
+        },
+        {
+          "name": "Chest Protector",
+          "aliases": []
+        },
+        {
+          "name": "Elbow Pads",
+          "aliases": []
+        },
+        {
+          "name": "Knee Pads",
+          "aliases": []
+        },
+        {
+          "name": "Wrist Guards",
+          "aliases": []
+        },
+        {
+          "name": "Cleats",
+          "aliases": [
+            "Football Boots",
+            "Soccer Cleats",
+            "Studs"
+          ]
+        },
+        {
+          "name": "Running Shoes",
+          "aliases": [
+            "Trainers",
+            "Sneakers"
+          ]
+        },
+        {
+          "name": "Spikes",
+          "aliases": [
+            "Track Spikes"
+          ]
+        },
+        {
+          "name": "Sweatband",
+          "aliases": []
+        },
+        {
+          "name": "Headband",
+          "aliases": []
+        },
+        {
+          "name": "Rugby Posts",
+          "aliases": []
+        },
+        {
+          "name": "Scrum Machine",
+          "aliases": []
+        },
+        {
+          "name": "Tackle Bag",
+          "aliases": []
+        },
+        {
+          "name": "Tackling Dummy",
+          "aliases": []
+        },
+        {
+          "name": "American Football",
+          "aliases": [
+            "Gridiron Ball"
+          ]
+        },
+        {
+          "name": "Football Helmet",
+          "aliases": []
+        },
+        {
+          "name": "Goalkeeper Gloves",
+          "aliases": []
+        },
+        {
+          "name": "Baseball",
+          "aliases": []
+        },
+        {
+          "name": "Baseball Cap",
+          "aliases": []
+        },
+        {
+          "name": "Catcher's Mask",
+          "aliases": []
+        },
+        {
+          "name": "Batting Helmet",
+          "aliases": []
+        },
+        {
+          "name": "Home Plate",
+          "aliases": [
+            "Base"
+          ]
+        },
+        {
+          "name": "Pitching Machine",
+          "aliases": []
+        },
+        {
+          "name": "Softball",
+          "aliases": []
+        },
+        {
+          "name": "Cricket Stumps",
+          "aliases": []
+        },
+        {
+          "name": "Cricket Helmet",
+          "aliases": []
+        },
+        {
+          "name": "Box",
+          "aliases": [
+            "Abdominal Guard"
+          ]
+        },
+        {
+          "name": "Golf Bag",
+          "aliases": []
+        },
+        {
+          "name": "Golf Tee",
+          "aliases": [
+            "Tee"
+          ]
+        },
+        {
+          "name": "Putter",
+          "aliases": []
+        },
+        {
+          "name": "Driver",
+          "aliases": []
+        },
+        {
+          "name": "Wedge",
+          "aliases": []
+        },
+        {
+          "name": "Iron",
+          "aliases": []
+        },
+        {
+          "name": "Flagstick",
+          "aliases": [
+            "Pin"
+          ]
+        },
+        {
+          "name": "Croquet Mallet",
+          "aliases": []
+        },
+        {
+          "name": "Croquet Hoop",
+          "aliases": []
+        },
+        {
+          "name": "Polo Mallet",
+          "aliases": []
+        },
+        {
+          "name": "Saddle",
+          "aliases": []
+        },
+        {
+          "name": "Stirrups",
+          "aliases": []
+        },
+        {
+          "name": "Bridle",
+          "aliases": []
+        },
+        {
+          "name": "Riding Helmet",
+          "aliases": []
+        },
+        {
+          "name": "Horse Whip",
+          "aliases": [
+            "Riding Crop"
+          ]
+        },
+        {
+          "name": "Bike Helmet",
+          "aliases": []
+        },
+        {
+          "name": "Pedals",
+          "aliases": []
+        },
+        {
+          "name": "Handlebars",
+          "aliases": []
+        },
+        {
+          "name": "Road Bike",
+          "aliases": []
+        },
+        {
+          "name": "Mountain Bike",
+          "aliases": []
+        },
+        {
+          "name": "BMX",
+          "aliases": []
+        },
+        {
+          "name": "Unicycle",
+          "aliases": []
+        },
+        {
+          "name": "Roller Skates",
+          "aliases": []
+        },
+        {
+          "name": "Inline Skates",
+          "aliases": [
+            "Rollerblades"
+          ]
+        },
+        {
+          "name": "Scooter",
+          "aliases": []
+        },
+        {
+          "name": "Longboard",
+          "aliases": []
+        },
+        {
+          "name": "Snowshoes",
+          "aliases": []
+        },
+        {
+          "name": "Ski Poles",
+          "aliases": []
+        },
+        {
+          "name": "Ski Boots",
+          "aliases": []
+        },
+        {
+          "name": "Ski Goggles",
+          "aliases": []
+        },
+        {
+          "name": "Bindings",
+          "aliases": []
+        },
+        {
+          "name": "Sled",
+          "aliases": [
+            "Sledge",
+            "Toboggan"
+          ]
+        },
+        {
+          "name": "Luge",
+          "aliases": []
+        },
+        {
+          "name": "Skeleton Sled",
+          "aliases": []
+        },
+        {
+          "name": "Ice Axe",
+          "aliases": []
+        },
+        {
+          "name": "Crampons",
+          "aliases": []
+        },
+        {
+          "name": "Carabiner",
+          "aliases": []
+        },
+        {
+          "name": "Climbing Rope",
+          "aliases": []
+        },
+        {
+          "name": "Climbing Harness",
+          "aliases": [
+            "Harness"
+          ]
+        },
+        {
+          "name": "Chalk Bag",
+          "aliases": []
+        },
+        {
+          "name": "Belay Device",
+          "aliases": []
+        },
+        {
+          "name": "Quickdraw",
+          "aliases": []
+        },
+        {
+          "name": "Piton",
+          "aliases": []
+        },
+        {
+          "name": "Rock Shoes",
+          "aliases": [
+            "Climbing Shoes"
+          ]
+        },
+        {
+          "name": "Oxygen Mask",
+          "aliases": []
+        },
+        {
+          "name": "Snorkel",
+          "aliases": []
+        },
+        {
+          "name": "Diving Mask",
+          "aliases": [
+            "Dive Mask"
+          ]
+        },
+        {
+          "name": "Flippers",
+          "aliases": [
+            "Fins"
+          ]
+        },
+        {
+          "name": "Scuba Tank",
+          "aliases": [
+            "Aqualung"
+          ]
+        },
+        {
+          "name": "Buoyancy Vest",
+          "aliases": [
+            "Life Jacket"
+          ]
+        },
+        {
+          "name": "Wakeboard",
+          "aliases": []
+        },
+        {
+          "name": "Water Skis",
+          "aliases": []
+        },
+        {
+          "name": "Sail",
+          "aliases": []
+        },
+        {
+          "name": "Windsurfer",
+          "aliases": [
+            "Sailboard"
+          ]
+        },
+        {
+          "name": "Paddleboard",
+          "aliases": [
+            "Stand Up Paddleboard"
+          ]
+        },
+        {
+          "name": "Canoe",
+          "aliases": []
+        },
+        {
+          "name": "Kayak",
+          "aliases": []
+        },
+        {
+          "name": "Rowing Boat",
+          "aliases": [
+            "Scull"
+          ]
+        },
+        {
+          "name": "Cox Box",
+          "aliases": []
+        },
+        {
+          "name": "Punching Mitts",
+          "aliases": [
+            "Focus Mitts"
+          ]
+        },
+        {
+          "name": "Boxing Headgear",
+          "aliases": []
+        },
+        {
+          "name": "Judo Gi",
+          "aliases": [
+            "Gi"
+          ]
+        },
+        {
+          "name": "Karate Belt",
+          "aliases": [
+            "Belt"
+          ]
+        },
+        {
+          "name": "Bokken",
+          "aliases": []
+        },
+        {
+          "name": "Taekwondo Pads",
+          "aliases": []
+        },
+        {
+          "name": "Nunchaku",
+          "aliases": [
+            "Nunchucks"
+          ]
+        },
+        {
+          "name": "Bo Staff",
+          "aliases": []
+        },
+        {
+          "name": "Sparring Pads",
+          "aliases": []
+        },
+        {
+          "name": "Wrestling Mat",
+          "aliases": []
+        },
+        {
+          "name": "Wrestling Singlet",
+          "aliases": [
+            "Singlet"
+          ]
+        },
+        {
+          "name": "Fencing Jacket",
+          "aliases": []
+        },
+        {
+          "name": "Fencing Glove",
+          "aliases": []
+        },
+        {
+          "name": "Lamé",
+          "aliases": [
+            "Lame"
+          ]
+        },
+        {
+          "name": "Foil Mask",
+          "aliases": []
+        },
+        {
+          "name": "Pistol",
+          "aliases": []
+        },
+        {
+          "name": "Rifle",
+          "aliases": []
+        },
+        {
+          "name": "Clay Pigeon",
+          "aliases": [
+            "Clay Target"
+          ]
+        },
+        {
+          "name": "Shotgun",
+          "aliases": []
+        },
+        {
+          "name": "Crossbow",
+          "aliases": []
+        },
+        {
+          "name": "Quiver",
+          "aliases": []
+        },
+        {
+          "name": "Bowstring",
+          "aliases": []
+        },
+        {
+          "name": "Arm Guard",
+          "aliases": []
+        },
+        {
+          "name": "Finger Tab",
+          "aliases": []
+        },
+        {
+          "name": "Compound Bow",
+          "aliases": []
+        },
+        {
+          "name": "Recurve Bow",
+          "aliases": []
+        },
+        {
+          "name": "Longbow",
+          "aliases": []
+        },
+        {
+          "name": "Cue Ball",
+          "aliases": []
+        },
+        {
+          "name": "Snooker Table",
+          "aliases": [
+            "Pool Table"
+          ]
+        },
+        {
+          "name": "Dart Flights",
+          "aliases": []
+        },
+        {
+          "name": "Bowling Shoes",
+          "aliases": []
+        },
+        {
+          "name": "Bocce Ball",
+          "aliases": [
+            "Boules",
+            "Petanque Ball"
+          ]
+        },
+        {
+          "name": "Cochonnet",
+          "aliases": [
+            "Jack"
+          ]
+        },
+        {
+          "name": "Shuffleboard Cue",
+          "aliases": []
+        },
+        {
+          "name": "Quoit",
+          "aliases": []
+        },
+        {
+          "name": "Horseshoe",
+          "aliases": []
+        },
+        {
+          "name": "Cornhole Bag",
+          "aliases": [
+            "Bean Bag"
+          ]
+        },
+        {
+          "name": "Tetherball",
+          "aliases": []
+        },
+        {
+          "name": "Basketball Hoop",
+          "aliases": [
+            "Hoop",
+            "Basket"
+          ]
+        },
+        {
+          "name": "Backboard",
+          "aliases": []
+        },
+        {
+          "name": "Rim",
+          "aliases": []
+        },
+        {
+          "name": "Shot Clock",
+          "aliases": []
+        },
+        {
+          "name": "Whistle",
+          "aliases": []
+        },
+        {
+          "name": "Stopwatch",
+          "aliases": []
+        },
+        {
+          "name": "Scoreboard",
+          "aliases": []
+        },
+        {
+          "name": "Starting Pistol",
+          "aliases": []
+        },
+        {
+          "name": "Finish Line Tape",
+          "aliases": []
+        },
+        {
+          "name": "Lane Rope",
+          "aliases": []
+        },
+        {
+          "name": "Diving Board",
+          "aliases": []
+        },
+        {
+          "name": "Springboard",
+          "aliases": []
+        },
+        {
+          "name": "Swimming Float",
+          "aliases": []
+        },
+        {
+          "name": "Water Polo Ball",
+          "aliases": []
+        },
+        {
+          "name": "Water Polo Cap",
+          "aliases": []
+        },
+        {
+          "name": "Arm Bands",
+          "aliases": [
+            "Armbands"
+          ]
+        },
+        {
+          "name": "High Jump Bar",
+          "aliases": [
+            "Crossbar"
+          ]
+        },
+        {
+          "name": "Landing Mat",
+          "aliases": [
+            "Crash Mat"
+          ]
+        },
+        {
+          "name": "Sand Pit",
+          "aliases": []
+        },
+        {
+          "name": "Long Jump Board",
+          "aliases": []
+        },
+        {
+          "name": "Triple Jump Board",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a type of shop or store",
+      "category": "Everyday",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Supermarket",
+            "aliases": []
+          },
+          {
+            "name": "Bakery",
+            "aliases": []
+          },
+          {
+            "name": "Pharmacy",
+            "aliases": [
+              "Chemist",
+              "Drugstore"
+            ]
+          },
+          {
+            "name": "Butcher",
+            "aliases": [
+              "Butcher Shop"
+            ]
+          },
+          {
+            "name": "Bookshop",
+            "aliases": [
+              "Bookstore"
+            ]
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Grocery Store",
+            "aliases": [
+              "Grocer",
+              "Greengrocer"
+            ]
+          },
+          {
+            "name": "Clothing Store",
+            "aliases": [
+              "Clothes Shop"
+            ]
+          },
+          {
+            "name": "Shoe Shop",
+            "aliases": [
+              "Shoe Store"
+            ]
+          },
+          {
+            "name": "Pet Shop",
+            "aliases": [
+              "Pet Store"
+            ]
+          },
+          {
+            "name": "Florist",
+            "aliases": [
+              "Flower Shop"
+            ]
+          },
+          {
+            "name": "Hardware Store",
+            "aliases": [
+              "Ironmonger"
+            ]
+          },
+          {
+            "name": "Toy Store",
+            "aliases": [
+              "Toy Shop"
+            ]
+          },
+          {
+            "name": "Jewellery Store",
+            "aliases": [
+              "Jeweller",
+              "Jewelry Store"
+            ]
+          },
+          {
+            "name": "Electronics Store",
+            "aliases": []
+          },
+          {
+            "name": "Department Store",
+            "aliases": []
+          },
+          {
+            "name": "Convenience Store",
+            "aliases": [
+              "Corner Shop"
+            ]
+          },
+          {
+            "name": "Newsagent",
+            "aliases": [
+              "Newsstand"
+            ]
+          },
+          {
+            "name": "Fishmonger",
+            "aliases": [
+              "Fish Market"
+            ]
+          },
+          {
+            "name": "Off-Licence",
+            "aliases": [
+              "Liquor Store",
+              "Bottle Shop"
+            ]
+          },
+          {
+            "name": "Barber Shop",
+            "aliases": [
+              "Barbershop"
+            ]
+          },
+          {
+            "name": "Furniture Store",
+            "aliases": []
+          },
+          {
+            "name": "Garden Centre",
+            "aliases": [
+              "Garden Center"
+            ]
+          },
+          {
+            "name": "Sports Shop",
+            "aliases": [
+              "Sporting Goods Store"
+            ]
+          }
+        ],
+        "rare": [
+          {
+            "name": "Stationery Shop",
+            "aliases": [
+              "Stationer"
+            ]
+          },
+          {
+            "name": "Delicatessen",
+            "aliases": [
+              "Deli"
+            ]
+          },
+          {
+            "name": "Patisserie",
+            "aliases": [
+              "Pastry Shop",
+              "Pâtisserie"
+            ]
+          },
+          {
+            "name": "Boulangerie",
+            "aliases": []
+          },
+          {
+            "name": "Charcuterie",
+            "aliases": []
+          },
+          {
+            "name": "Chocolatier",
+            "aliases": [
+              "Chocolate Shop"
+            ]
+          },
+          {
+            "name": "Sweet Shop",
+            "aliases": [
+              "Candy Store",
+              "Confectioner"
+            ]
+          },
+          {
+            "name": "Tobacconist",
+            "aliases": [
+              "Cigar Shop"
+            ]
+          },
+          {
+            "name": "Optician",
+            "aliases": [
+              "Optometrist"
+            ]
+          },
+          {
+            "name": "Antique Shop",
+            "aliases": [
+              "Antiques Store"
+            ]
+          },
+          {
+            "name": "Pawnbroker",
+            "aliases": [
+              "Pawn Shop"
+            ]
+          },
+          {
+            "name": "Thrift Store",
+            "aliases": [
+              "Charity Shop",
+              "Op Shop"
+            ]
+          },
+          {
+            "name": "Second-Hand Shop",
+            "aliases": [
+              "Secondhand Store"
+            ]
+          },
+          {
+            "name": "Record Shop",
+            "aliases": [
+              "Record Store"
+            ]
+          },
+          {
+            "name": "Comic Book Store",
+            "aliases": [
+              "Comic Shop"
+            ]
+          },
+          {
+            "name": "Video Game Store",
+            "aliases": []
+          },
+          {
+            "name": "Camera Shop",
+            "aliases": []
+          },
+          {
+            "name": "Music Shop",
+            "aliases": [
+              "Music Store"
+            ]
+          },
+          {
+            "name": "Art Supply Store",
+            "aliases": []
+          },
+          {
+            "name": "Craft Shop",
+            "aliases": [
+              "Craft Store"
+            ]
+          },
+          {
+            "name": "Fabric Shop",
+            "aliases": [
+              "Fabric Store"
+            ]
+          },
+          {
+            "name": "Wool Shop",
+            "aliases": [
+              "Yarn Shop"
+            ]
+          },
+          {
+            "name": "Gift Shop",
+            "aliases": [
+              "Souvenir Shop"
+            ]
+          },
+          {
+            "name": "Card Shop",
+            "aliases": [
+              "Greeting Card Store"
+            ]
+          },
+          {
+            "name": "Party Shop",
+            "aliases": [
+              "Party Store"
+            ]
+          },
+          {
+            "name": "Costume Shop",
+            "aliases": []
+          },
+          {
+            "name": "Bridal Shop",
+            "aliases": [
+              "Wedding Dress Shop"
+            ]
+          },
+          {
+            "name": "Lingerie Shop",
+            "aliases": []
+          },
+          {
+            "name": "Perfumery",
+            "aliases": [
+              "Perfume Shop"
+            ]
+          },
+          {
+            "name": "Cosmetics Store",
+            "aliases": [
+              "Makeup Store"
+            ]
+          },
+          {
+            "name": "Health Food Store",
+            "aliases": [
+              "Health Food Shop"
+            ]
+          },
+          {
+            "name": "Organic Shop",
+            "aliases": []
+          },
+          {
+            "name": "Wine Shop",
+            "aliases": [
+              "Wine Merchant"
+            ]
+          },
+          {
+            "name": "Cheese Shop",
+            "aliases": [
+              "Cheesemonger"
+            ]
+          },
+          {
+            "name": "Spice Shop",
+            "aliases": []
+          },
+          {
+            "name": "Farm Shop",
+            "aliases": [
+              "Farmers Market"
+            ]
+          },
+          {
+            "name": "Flea Market",
+            "aliases": []
+          },
+          {
+            "name": "Bazaar",
+            "aliases": [
+              "Souk",
+              "Souq"
+            ]
+          },
+          {
+            "name": "Night Market",
+            "aliases": []
+          },
+          {
+            "name": "Duty Free Shop",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Pound Shop",
+            "aliases": [
+              "Dollar Store"
+            ]
+          }
+        ],
+        "pearl": {
+          "name": "Haberdashery",
+          "aliases": [
+            "Haberdasher"
+          ]
+        },
+        "pearlBlurb": "A haberdashery sells sewing supplies such as buttons, ribbons and thread.",
+        "validityRule": "Any kind of shop, store or market where goods are sold."
+      },
+      "deepCuts": [
+        {
+          "name": "Kiosk",
+          "aliases": []
+        },
+        {
+          "name": "Market Stall",
+          "aliases": []
+        },
+        {
+          "name": "Street Market",
+          "aliases": []
+        },
+        {
+          "name": "Mall",
+          "aliases": [
+            "Shopping Centre",
+            "Shopping Mall"
+          ]
+        },
+        {
+          "name": "Arcade",
+          "aliases": []
+        },
+        {
+          "name": "Outlet Store",
+          "aliases": [
+            "Factory Outlet"
+          ]
+        },
+        {
+          "name": "Warehouse Store",
+          "aliases": [
+            "Cash and Carry"
+          ]
+        },
+        {
+          "name": "Hypermarket",
+          "aliases": []
+        },
+        {
+          "name": "Discount Store",
+          "aliases": []
+        },
+        {
+          "name": "Variety Store",
+          "aliases": [
+            "Five and Dime"
+          ]
+        },
+        {
+          "name": "General Store",
+          "aliases": [
+            "Village Shop"
+          ]
+        },
+        {
+          "name": "Trading Post",
+          "aliases": []
+        },
+        {
+          "name": "Tuck Shop",
+          "aliases": []
+        },
+        {
+          "name": "Bodega",
+          "aliases": []
+        },
+        {
+          "name": "Dairy",
+          "aliases": []
+        },
+        {
+          "name": "Milk Bar",
+          "aliases": []
+        },
+        {
+          "name": "Ice Cream Parlour",
+          "aliases": [
+            "Ice Cream Shop",
+            "Gelateria"
+          ]
+        },
+        {
+          "name": "Bubble Tea Shop",
+          "aliases": []
+        },
+        {
+          "name": "Donut Shop",
+          "aliases": [
+            "Doughnut Shop"
+          ]
+        },
+        {
+          "name": "Bagel Shop",
+          "aliases": []
+        },
+        {
+          "name": "Fish and Chip Shop",
+          "aliases": [
+            "Chippy",
+            "Chip Shop"
+          ]
+        },
+        {
+          "name": "Bookmaker",
+          "aliases": [
+            "Betting Shop"
+          ]
+        },
+        {
+          "name": "Lottery Kiosk",
+          "aliases": []
+        },
+        {
+          "name": "Clock Shop",
+          "aliases": []
+        },
+        {
+          "name": "Jeweller's",
+          "aliases": []
+        },
+        {
+          "name": "Goldsmith",
+          "aliases": []
+        },
+        {
+          "name": "Silversmith",
+          "aliases": []
+        },
+        {
+          "name": "Pottery Shop",
+          "aliases": [
+            "Ceramics Shop"
+          ]
+        },
+        {
+          "name": "Glassware Shop",
+          "aliases": []
+        },
+        {
+          "name": "Kitchen Shop",
+          "aliases": [
+            "Kitchenware Store"
+          ]
+        },
+        {
+          "name": "Homeware Store",
+          "aliases": [
+            "Home Store"
+          ]
+        },
+        {
+          "name": "Lighting Shop",
+          "aliases": [
+            "Lamp Store"
+          ]
+        },
+        {
+          "name": "Carpet Shop",
+          "aliases": [
+            "Rug Shop"
+          ]
+        },
+        {
+          "name": "Curtain Shop",
+          "aliases": []
+        },
+        {
+          "name": "Paint Shop",
+          "aliases": [
+            "Paint Store"
+          ]
+        },
+        {
+          "name": "Wallpaper Shop",
+          "aliases": []
+        },
+        {
+          "name": "DIY Store",
+          "aliases": [
+            "Home Improvement Store"
+          ]
+        },
+        {
+          "name": "Builders Merchant",
+          "aliases": [
+            "Lumberyard",
+            "Timber Merchant"
+          ]
+        },
+        {
+          "name": "Tile Shop",
+          "aliases": []
+        },
+        {
+          "name": "Bathroom Showroom",
+          "aliases": []
+        },
+        {
+          "name": "Bed Shop",
+          "aliases": [
+            "Mattress Store"
+          ]
+        },
+        {
+          "name": "Sofa Shop",
+          "aliases": []
+        },
+        {
+          "name": "Car Dealership",
+          "aliases": [
+            "Car Showroom"
+          ]
+        },
+        {
+          "name": "Motorbike Shop",
+          "aliases": [
+            "Motorcycle Dealer"
+          ]
+        },
+        {
+          "name": "Bike Shop",
+          "aliases": [
+            "Bicycle Shop"
+          ]
+        },
+        {
+          "name": "Tyre Shop",
+          "aliases": [
+            "Tire Shop"
+          ]
+        },
+        {
+          "name": "Auto Parts Store",
+          "aliases": [
+            "Car Parts Shop"
+          ]
+        },
+        {
+          "name": "Boat Shop",
+          "aliases": [
+            "Chandlery"
+          ]
+        },
+        {
+          "name": "Fishing Tackle Shop",
+          "aliases": [
+            "Tackle Shop"
+          ]
+        },
+        {
+          "name": "Gun Shop",
+          "aliases": []
+        },
+        {
+          "name": "Outdoor Shop",
+          "aliases": [
+            "Camping Store"
+          ]
+        },
+        {
+          "name": "Ski Shop",
+          "aliases": []
+        },
+        {
+          "name": "Surf Shop",
+          "aliases": []
+        },
+        {
+          "name": "Skate Shop",
+          "aliases": []
+        },
+        {
+          "name": "Running Shop",
+          "aliases": []
+        },
+        {
+          "name": "Golf Shop",
+          "aliases": [
+            "Pro Shop"
+          ]
+        },
+        {
+          "name": "Dance Shop",
+          "aliases": [
+            "Dancewear Store"
+          ]
+        },
+        {
+          "name": "Uniform Shop",
+          "aliases": []
+        },
+        {
+          "name": "Workwear Store",
+          "aliases": []
+        },
+        {
+          "name": "School Uniform Shop",
+          "aliases": []
+        },
+        {
+          "name": "Baby Shop",
+          "aliases": [
+            "Baby Store"
+          ]
+        },
+        {
+          "name": "Maternity Shop",
+          "aliases": []
+        },
+        {
+          "name": "Nursery Store",
+          "aliases": []
+        },
+        {
+          "name": "Model Shop",
+          "aliases": [
+            "Hobby Shop"
+          ]
+        },
+        {
+          "name": "Train Shop",
+          "aliases": []
+        },
+        {
+          "name": "Game Shop",
+          "aliases": [
+            "Board Game Store"
+          ]
+        },
+        {
+          "name": "Puzzle Shop",
+          "aliases": []
+        },
+        {
+          "name": "Magic Shop",
+          "aliases": [
+            "Magic Store"
+          ]
+        },
+        {
+          "name": "Joke Shop",
+          "aliases": [
+            "Novelty Shop"
+          ]
+        },
+        {
+          "name": "Telephone Shop",
+          "aliases": [
+            "Phone Shop",
+            "Mobile Phone Store"
+          ]
+        },
+        {
+          "name": "Computer Shop",
+          "aliases": [
+            "Computer Store"
+          ]
+        },
+        {
+          "name": "Copy Shop",
+          "aliases": [
+            "Photocopy Shop"
+          ]
+        },
+        {
+          "name": "Frame Shop",
+          "aliases": [
+            "Framing Shop"
+          ]
+        },
+        {
+          "name": "Museum Shop",
+          "aliases": []
+        },
+        {
+          "name": "Bookstall",
+          "aliases": [
+            "Book Stall"
+          ]
+        },
+        {
+          "name": "Second-Hand Bookshop",
+          "aliases": [
+            "Used Bookstore",
+            "Antiquarian Bookshop"
+          ]
+        },
+        {
+          "name": "Map Shop",
+          "aliases": []
+        },
+        {
+          "name": "Newspaper Stand",
+          "aliases": []
+        },
+        {
+          "name": "Magazine Shop",
+          "aliases": []
+        },
+        {
+          "name": "Vape Shop",
+          "aliases": []
+        },
+        {
+          "name": "Herbalist",
+          "aliases": [
+            "Herb Shop"
+          ]
+        },
+        {
+          "name": "Apothecary",
+          "aliases": []
+        },
+        {
+          "name": "Health Shop",
+          "aliases": []
+        },
+        {
+          "name": "Vitamin Store",
+          "aliases": []
+        },
+        {
+          "name": "Medical Supply Store",
+          "aliases": [
+            "Surgical Supplies Store"
+          ]
+        },
+        {
+          "name": "Orthopaedic Shop",
+          "aliases": [
+            "Orthopedic Shop"
+          ]
+        },
+        {
+          "name": "Wig Shop",
+          "aliases": []
+        },
+        {
+          "name": "Hat Shop",
+          "aliases": [
+            "Milliner",
+            "Milliner's"
+          ]
+        },
+        {
+          "name": "Glove Shop",
+          "aliases": []
+        },
+        {
+          "name": "Scarf Shop",
+          "aliases": []
+        },
+        {
+          "name": "Sock Shop",
+          "aliases": []
+        },
+        {
+          "name": "Leather Shop",
+          "aliases": [
+            "Leather Goods Store"
+          ]
+        },
+        {
+          "name": "Handbag Shop",
+          "aliases": []
+        },
+        {
+          "name": "Luggage Shop",
+          "aliases": [
+            "Luggage Store"
+          ]
+        },
+        {
+          "name": "Umbrella Shop",
+          "aliases": []
+        },
+        {
+          "name": "Watch Store",
+          "aliases": []
+        },
+        {
+          "name": "Menswear Shop",
+          "aliases": [
+            "Menswear Store"
+          ]
+        },
+        {
+          "name": "Womenswear Shop",
+          "aliases": []
+        },
+        {
+          "name": "Kidswear Shop",
+          "aliases": [
+            "Children's Clothing Store"
+          ]
+        },
+        {
+          "name": "Vintage Clothing Store",
+          "aliases": [
+            "Vintage Shop"
+          ]
+        },
+        {
+          "name": "Kimono Shop",
+          "aliases": []
+        },
+        {
+          "name": "Sari Shop",
+          "aliases": [
+            "Saree Shop"
+          ]
+        },
+        {
+          "name": "Fur Shop",
+          "aliases": []
+        },
+        {
+          "name": "Boutique",
+          "aliases": []
+        },
+        {
+          "name": "Concept Store",
+          "aliases": []
+        },
+        {
+          "name": "Pop-Up Shop",
+          "aliases": [
+            "Pop-Up Store"
+          ]
+        },
+        {
+          "name": "Online Shop",
+          "aliases": [
+            "Web Shop",
+            "E-Shop"
+          ]
+        },
+        {
+          "name": "Sunglasses Store",
+          "aliases": [
+            "Eyewear Shop"
+          ]
+        },
+        {
+          "name": "Cake Shop",
+          "aliases": [
+            "Cake Store"
+          ]
+        },
+        {
+          "name": "Cookie Shop",
+          "aliases": []
+        },
+        {
+          "name": "Fruit Shop",
+          "aliases": [
+            "Fruit Stand",
+            "Fruit Market"
+          ]
+        },
+        {
+          "name": "Vegetable Market",
+          "aliases": [
+            "Veg Shop"
+          ]
+        },
+        {
+          "name": "Honey Shop",
+          "aliases": []
+        },
+        {
+          "name": "Olive Oil Shop",
+          "aliases": []
+        },
+        {
+          "name": "Seafood Market",
+          "aliases": []
+        },
+        {
+          "name": "Poultry Shop",
+          "aliases": [
+            "Chicken Shop"
+          ]
+        },
+        {
+          "name": "Meat Market",
+          "aliases": []
+        },
+        {
+          "name": "Sausage Shop",
+          "aliases": []
+        },
+        {
+          "name": "Candle Shop",
+          "aliases": []
+        },
+        {
+          "name": "Soap Shop",
+          "aliases": []
+        },
+        {
+          "name": "Incense Shop",
+          "aliases": []
+        },
+        {
+          "name": "Crystal Shop",
+          "aliases": []
+        },
+        {
+          "name": "Bead Shop",
+          "aliases": []
+        },
+        {
+          "name": "Button Shop",
+          "aliases": []
+        },
+        {
+          "name": "Lace Shop",
+          "aliases": []
+        },
+        {
+          "name": "Flower Stall",
+          "aliases": []
+        },
+        {
+          "name": "Plant Nursery",
+          "aliases": [
+            "Nursery"
+          ]
+        },
+        {
+          "name": "Seed Shop",
+          "aliases": []
+        },
+        {
+          "name": "Aquarium Shop",
+          "aliases": [
+            "Fish Tank Store"
+          ]
+        },
+        {
+          "name": "Bird Shop",
+          "aliases": []
+        },
+        {
+          "name": "Saddlery",
+          "aliases": []
+        },
+        {
+          "name": "Feed Store",
+          "aliases": [
+            "Feed Shop"
+          ]
+        },
+        {
+          "name": "Farm Supply Store",
+          "aliases": []
+        },
+        {
+          "name": "Garden Supplies Store",
+          "aliases": []
+        },
+        {
+          "name": "Pet Supplies Store",
+          "aliases": []
+        },
+        {
+          "name": "Tea Merchant",
+          "aliases": []
+        },
+        {
+          "name": "Coffee Roaster",
+          "aliases": [
+            "Coffee Merchant"
+          ]
+        },
+        {
+          "name": "Spirits Shop",
+          "aliases": []
+        },
+        {
+          "name": "Beer Shop",
+          "aliases": [
+            "Bottle Store"
+          ]
+        },
+        {
+          "name": "Cigar Store",
+          "aliases": []
+        },
+        {
+          "name": "Pipe Shop",
+          "aliases": []
+        },
+        {
+          "name": "Knife Shop",
+          "aliases": [
+            "Cutlery Shop"
+          ]
+        },
+        {
+          "name": "Tool Shop",
+          "aliases": [
+            "Tool Store"
+          ]
+        },
+        {
+          "name": "Electrical Shop",
+          "aliases": [
+            "Electrical Store"
+          ]
+        },
+        {
+          "name": "Plumbing Supplies Store",
+          "aliases": [
+            "Plumber's Merchant"
+          ]
+        },
+        {
+          "name": "Stove Shop",
+          "aliases": [
+            "Fireplace Store"
+          ]
+        },
+        {
+          "name": "Piano Shop",
+          "aliases": [
+            "Piano Store"
+          ]
+        },
+        {
+          "name": "Guitar Shop",
+          "aliases": [
+            "Guitar Store"
+          ]
+        },
+        {
+          "name": "Violin Shop",
+          "aliases": [
+            "Luthier"
+          ]
+        },
+        {
+          "name": "Drum Shop",
+          "aliases": []
+        },
+        {
+          "name": "Sheet Music Shop",
+          "aliases": []
+        },
+        {
+          "name": "Stamp Shop",
+          "aliases": [
+            "Stamp Dealer"
+          ]
+        },
+        {
+          "name": "Coin Shop",
+          "aliases": [
+            "Coin Dealer"
+          ]
+        },
+        {
+          "name": "Trading Card Shop",
+          "aliases": []
+        },
+        {
+          "name": "Collectibles Store",
+          "aliases": [
+            "Collectables Shop"
+          ]
+        },
+        {
+          "name": "Memorabilia Shop",
+          "aliases": []
+        },
+        {
+          "name": "Poster Shop",
+          "aliases": []
+        },
+        {
+          "name": "Rare Book Dealer",
+          "aliases": []
+        },
+        {
+          "name": "Auction House",
+          "aliases": []
+        },
+        {
+          "name": "Pet Store Exotic",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a toy",
+      "category": "Games",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Teddy Bear",
+            "aliases": [
+              "Teddy"
+            ]
+          },
+          {
+            "name": "Lego",
+            "aliases": [
+              "LEGO",
+              "Lego Bricks"
+            ]
+          },
+          {
+            "name": "Doll",
+            "aliases": []
+          },
+          {
+            "name": "Jigsaw Puzzle",
+            "aliases": [
+              "Jigsaw",
+              "Puzzle"
+            ]
+          },
+          {
+            "name": "Toy Car",
+            "aliases": []
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Barbie",
+            "aliases": [
+              "Barbie Doll"
+            ]
+          },
+          {
+            "name": "Rubik's Cube",
+            "aliases": [
+              "Rubiks Cube",
+              "Rubik Cube"
+            ]
+          },
+          {
+            "name": "Yo-Yo",
+            "aliases": [
+              "Yoyo"
+            ]
+          },
+          {
+            "name": "Action Figure",
+            "aliases": []
+          },
+          {
+            "name": "Playdough",
+            "aliases": [
+              "Play-Doh",
+              "Play Doh",
+              "Plasticine"
+            ]
+          },
+          {
+            "name": "Building Blocks",
+            "aliases": [
+              "Blocks",
+              "Wooden Blocks"
+            ]
+          },
+          {
+            "name": "Train Set",
+            "aliases": [
+              "Toy Train",
+              "Model Train"
+            ]
+          },
+          {
+            "name": "Rocking Horse",
+            "aliases": []
+          },
+          {
+            "name": "Spinning Top",
+            "aliases": [
+              "Top"
+            ]
+          },
+          {
+            "name": "Marbles",
+            "aliases": []
+          },
+          {
+            "name": "Kite",
+            "aliases": []
+          },
+          {
+            "name": "Frisbee",
+            "aliases": []
+          },
+          {
+            "name": "Skipping Rope",
+            "aliases": [
+              "Jump Rope"
+            ]
+          },
+          {
+            "name": "Hula Hoop",
+            "aliases": []
+          },
+          {
+            "name": "Pogo Stick",
+            "aliases": []
+          },
+          {
+            "name": "Scooter",
+            "aliases": []
+          },
+          {
+            "name": "Trampoline",
+            "aliases": []
+          },
+          {
+            "name": "Slinky",
+            "aliases": []
+          },
+          {
+            "name": "Water Gun",
+            "aliases": [
+              "Super Soaker",
+              "Squirt Gun"
+            ]
+          },
+          {
+            "name": "Etch A Sketch",
+            "aliases": []
+          }
+        ],
+        "rare": [
+          {
+            "name": "Hot Wheels",
+            "aliases": []
+          },
+          {
+            "name": "Matchbox Car",
+            "aliases": [
+              "Matchbox"
+            ]
+          },
+          {
+            "name": "Hornby",
+            "aliases": []
+          },
+          {
+            "name": "Meccano",
+            "aliases": []
+          },
+          {
+            "name": "K'Nex",
+            "aliases": [
+              "Knex"
+            ]
+          },
+          {
+            "name": "Duplo",
+            "aliases": []
+          },
+          {
+            "name": "Playmobil",
+            "aliases": []
+          },
+          {
+            "name": "Sylvanian Families",
+            "aliases": [
+              "Calico Critters"
+            ]
+          },
+          {
+            "name": "My Little Pony",
+            "aliases": []
+          },
+          {
+            "name": "Transformers",
+            "aliases": []
+          },
+          {
+            "name": "Power Rangers",
+            "aliases": []
+          },
+          {
+            "name": "G.I. Joe",
+            "aliases": [
+              "GI Joe"
+            ]
+          },
+          {
+            "name": "He-Man",
+            "aliases": []
+          },
+          {
+            "name": "Pokemon Cards",
+            "aliases": [
+              "Pokémon Cards"
+            ]
+          },
+          {
+            "name": "Cabbage Patch Kid",
+            "aliases": [
+              "Cabbage Patch Doll"
+            ]
+          },
+          {
+            "name": "Tamagotchi",
+            "aliases": []
+          },
+          {
+            "name": "Furby",
+            "aliases": []
+          },
+          {
+            "name": "Beanie Baby",
+            "aliases": [
+              "Beanie Babies"
+            ]
+          },
+          {
+            "name": "Care Bear",
+            "aliases": [
+              "Care Bears"
+            ]
+          },
+          {
+            "name": "Rag Doll",
+            "aliases": [
+              "Raggedy Ann"
+            ]
+          },
+          {
+            "name": "Russian Doll",
+            "aliases": [
+              "Matryoshka",
+              "Nesting Doll"
+            ]
+          },
+          {
+            "name": "Kokeshi",
+            "aliases": []
+          },
+          {
+            "name": "Daruma",
+            "aliases": []
+          },
+          {
+            "name": "Voodoo Doll",
+            "aliases": []
+          },
+          {
+            "name": "Puppet",
+            "aliases": [
+              "Hand Puppet"
+            ]
+          },
+          {
+            "name": "Marionette",
+            "aliases": [
+              "String Puppet"
+            ]
+          },
+          {
+            "name": "Jack-in-the-Box",
+            "aliases": []
+          },
+          {
+            "name": "Music Box",
+            "aliases": []
+          },
+          {
+            "name": "Kaleidoscope",
+            "aliases": []
+          },
+          {
+            "name": "Magic 8 Ball",
+            "aliases": [
+              "Magic Eight Ball"
+            ]
+          },
+          {
+            "name": "Newton's Cradle",
+            "aliases": []
+          },
+          {
+            "name": "Lava Lamp",
+            "aliases": []
+          },
+          {
+            "name": "View-Master",
+            "aliases": [
+              "View Master"
+            ]
+          },
+          {
+            "name": "Spirograph",
+            "aliases": []
+          },
+          {
+            "name": "Lite-Brite",
+            "aliases": []
+          },
+          {
+            "name": "Stretch Armstrong",
+            "aliases": []
+          },
+          {
+            "name": "Silly Putty",
+            "aliases": []
+          },
+          {
+            "name": "Slime",
+            "aliases": []
+          },
+          {
+            "name": "Bubble Wand",
+            "aliases": [
+              "Bubbles"
+            ]
+          },
+          {
+            "name": "Clackers",
+            "aliases": []
+          },
+          {
+            "name": "Cup and Ball",
+            "aliases": [
+              "Bilboquet"
+            ]
+          },
+          {
+            "name": "Toy Soldier",
+            "aliases": [
+              "Tin Soldier"
+            ]
+          },
+          {
+            "name": "Cap Gun",
+            "aliases": []
+          },
+          {
+            "name": "Space Hopper",
+            "aliases": []
+          },
+          {
+            "name": "Rubber Duck",
+            "aliases": [
+              "Rubber Duckie"
+            ]
+          },
+          {
+            "name": "Rattle",
+            "aliases": [
+              "Baby Rattle"
+            ]
+          },
+          {
+            "name": "Pull-Along Toy",
+            "aliases": [
+              "Pull Toy"
+            ]
+          },
+          {
+            "name": "Push Along Toy",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Fidget Spinner",
+            "aliases": []
+          },
+          {
+            "name": "Pop It",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Kendama",
+          "aliases": []
+        },
+        "pearlBlurb": "A kendama is a Japanese wooden toy where you catch a ball on a spike or in cups.",
+        "validityRule": "Any toy, doll, plaything or children's game item."
+      },
+      "deepCuts": [
+        {
+          "name": "Teddy Ruxpin",
+          "aliases": []
+        },
+        {
+          "name": "Tickle Me Elmo",
+          "aliases": []
+        },
+        {
+          "name": "Buzz Lightyear",
+          "aliases": []
+        },
+        {
+          "name": "Woody Doll",
+          "aliases": []
+        },
+        {
+          "name": "Mr Potato Head",
+          "aliases": [
+            "Mr. Potato Head"
+          ]
+        },
+        {
+          "name": "Lincoln Logs",
+          "aliases": []
+        },
+        {
+          "name": "Tinkertoy",
+          "aliases": [
+            "Tinker Toys"
+          ]
+        },
+        {
+          "name": "Erector Set",
+          "aliases": []
+        },
+        {
+          "name": "Mega Bloks",
+          "aliases": []
+        },
+        {
+          "name": "Bionicle",
+          "aliases": []
+        },
+        {
+          "name": "Hero Factory",
+          "aliases": []
+        },
+        {
+          "name": "Gobots",
+          "aliases": []
+        },
+        {
+          "name": "Zoids",
+          "aliases": []
+        },
+        {
+          "name": "Evel Knievel Stunt Cycle",
+          "aliases": []
+        },
+        {
+          "name": "Big Wheel",
+          "aliases": []
+        },
+        {
+          "name": "Radio Flyer Wagon",
+          "aliases": [
+            "Red Wagon",
+            "Wagon"
+          ]
+        },
+        {
+          "name": "Tricycle",
+          "aliases": [
+            "Trike"
+          ]
+        },
+        {
+          "name": "Wind-Up Toy",
+          "aliases": [
+            "Clockwork Toy"
+          ]
+        },
+        {
+          "name": "Tin Toy",
+          "aliases": []
+        },
+        {
+          "name": "Dreidel",
+          "aliases": []
+        },
+        {
+          "name": "Gyroscope",
+          "aliases": []
+        },
+        {
+          "name": "Dolls House",
+          "aliases": [
+            "Dollhouse",
+            "Doll's House"
+          ]
+        },
+        {
+          "name": "Stuffed Animal",
+          "aliases": [
+            "Plush Toy",
+            "Soft Toy",
+            "Cuddly Toy"
+          ]
+        },
+        {
+          "name": "Paddington Bear",
+          "aliases": []
+        },
+        {
+          "name": "Baby Doll",
+          "aliases": []
+        },
+        {
+          "name": "Bratz Doll",
+          "aliases": [
+            "Bratz"
+          ]
+        },
+        {
+          "name": "Polly Pocket",
+          "aliases": []
+        },
+        {
+          "name": "Ken Doll",
+          "aliases": [
+            "Ken"
+          ]
+        },
+        {
+          "name": "Monster High",
+          "aliases": []
+        },
+        {
+          "name": "Cindy Doll",
+          "aliases": [
+            "Sindy Doll",
+            "Sindy"
+          ]
+        },
+        {
+          "name": "Action Man",
+          "aliases": []
+        },
+        {
+          "name": "Troll Doll",
+          "aliases": [
+            "Trolls",
+            "Good Luck Troll"
+          ]
+        },
+        {
+          "name": "Kewpie Doll",
+          "aliases": []
+        },
+        {
+          "name": "Porcelain Doll",
+          "aliases": []
+        },
+        {
+          "name": "Paper Doll",
+          "aliases": []
+        },
+        {
+          "name": "Fashion Doll",
+          "aliases": []
+        },
+        {
+          "name": "Lalaloopsy",
+          "aliases": []
+        },
+        {
+          "name": "Rainbow Brite",
+          "aliases": []
+        },
+        {
+          "name": "Strawberry Shortcake",
+          "aliases": []
+        },
+        {
+          "name": "Smurf Figure",
+          "aliases": []
+        },
+        {
+          "name": "Garbage Pail Kids",
+          "aliases": []
+        },
+        {
+          "name": "Pez Dispenser",
+          "aliases": [
+            "Pez"
+          ]
+        },
+        {
+          "name": "Foam Dart Gun",
+          "aliases": [
+            "Nerf Gun",
+            "Nerf"
+          ]
+        },
+        {
+          "name": "Jenga",
+          "aliases": []
+        },
+        {
+          "name": "Connect Four",
+          "aliases": [
+            "Connect 4"
+          ]
+        },
+        {
+          "name": "Kerplunk",
+          "aliases": [
+            "Ker-Plunk"
+          ]
+        },
+        {
+          "name": "Operation Game",
+          "aliases": []
+        },
+        {
+          "name": "Hungry Hippos",
+          "aliases": []
+        },
+        {
+          "name": "Buckaroo",
+          "aliases": []
+        },
+        {
+          "name": "Twister Game",
+          "aliases": []
+        },
+        {
+          "name": "Mousetrap Game",
+          "aliases": []
+        },
+        {
+          "name": "Simon Says Game",
+          "aliases": []
+        },
+        {
+          "name": "Tangram Puzzle",
+          "aliases": []
+        },
+        {
+          "name": "Soma Cube Puzzle",
+          "aliases": []
+        },
+        {
+          "name": "Boomerang Toy",
+          "aliases": []
+        },
+        {
+          "name": "Diabolo Juggling",
+          "aliases": []
+        },
+        {
+          "name": "Hobby Horse",
+          "aliases": []
+        },
+        {
+          "name": "Pea Shooter",
+          "aliases": []
+        },
+        {
+          "name": "Pop Gun",
+          "aliases": []
+        },
+        {
+          "name": "Catapult",
+          "aliases": []
+        },
+        {
+          "name": "Whoopee Cushion",
+          "aliases": []
+        },
+        {
+          "name": "Toy Drum",
+          "aliases": []
+        },
+        {
+          "name": "Toy Piano",
+          "aliases": []
+        },
+        {
+          "name": "Toy Robot",
+          "aliases": []
+        },
+        {
+          "name": "Toy Trumpet",
+          "aliases": []
+        },
+        {
+          "name": "Toy Boat",
+          "aliases": []
+        },
+        {
+          "name": "Toy Aeroplane",
+          "aliases": [
+            "Toy Plane"
+          ]
+        },
+        {
+          "name": "Toy Tractor",
+          "aliases": []
+        },
+        {
+          "name": "Toy Lorry",
+          "aliases": [
+            "Toy Truck"
+          ]
+        },
+        {
+          "name": "Toy Dinosaur",
+          "aliases": []
+        },
+        {
+          "name": "Toy Castle",
+          "aliases": []
+        },
+        {
+          "name": "Toy Farm",
+          "aliases": []
+        },
+        {
+          "name": "Play Kitchen",
+          "aliases": [
+            "Toy Kitchen"
+          ]
+        },
+        {
+          "name": "Tea Set",
+          "aliases": []
+        },
+        {
+          "name": "Dressing Up Box",
+          "aliases": [
+            "Dressing Up Clothes"
+          ]
+        },
+        {
+          "name": "Swingball",
+          "aliases": []
+        },
+        {
+          "name": "Paper Aeroplane",
+          "aliases": [
+            "Paper Plane"
+          ]
+        },
+        {
+          "name": "Paper Boat",
+          "aliases": []
+        },
+        {
+          "name": "Origami",
+          "aliases": []
+        },
+        {
+          "name": "Cat's Cradle",
+          "aliases": [
+            "Cats Cradle"
+          ]
+        },
+        {
+          "name": "Conkers",
+          "aliases": []
+        },
+        {
+          "name": "Jacks",
+          "aliases": [
+            "Jackstones",
+            "Knucklebones"
+          ]
+        },
+        {
+          "name": "Cap Pistol",
+          "aliases": []
+        },
+        {
+          "name": "Spud Gun",
+          "aliases": []
+        },
+        {
+          "name": "Bow and Arrow",
+          "aliases": []
+        },
+        {
+          "name": "Wooden Sword",
+          "aliases": []
+        },
+        {
+          "name": "Mini Drone",
+          "aliases": []
+        },
+        {
+          "name": "RC Car",
+          "aliases": [
+            "Remote Control Car"
+          ]
+        },
+        {
+          "name": "RC Helicopter",
+          "aliases": []
+        },
+        {
+          "name": "Snow Globe",
+          "aliases": []
+        },
+        {
+          "name": "Weeble",
+          "aliases": [
+            "Weebles"
+          ]
+        },
+        {
+          "name": "Fisher-Price Little People",
+          "aliases": [
+            "Little People"
+          ]
+        },
+        {
+          "name": "Lego Duplo Set",
+          "aliases": []
+        },
+        {
+          "name": "Brio Train",
+          "aliases": [
+            "Brio"
+          ]
+        },
+        {
+          "name": "Thomas the Tank Engine Toy",
+          "aliases": [
+            "Thomas the Tank Engine"
+          ]
+        },
+        {
+          "name": "Subbuteo",
+          "aliases": []
+        },
+        {
+          "name": "Scalextric",
+          "aliases": []
+        },
+        {
+          "name": "Tonka Truck",
+          "aliases": [
+            "Tonka"
+          ]
+        },
+        {
+          "name": "Corgi Toys",
+          "aliases": [
+            "Corgi"
+          ]
+        },
+        {
+          "name": "Dinky Toys",
+          "aliases": [
+            "Dinky"
+          ]
+        },
+        {
+          "name": "Britains Toy Soldiers",
+          "aliases": []
+        },
+        {
+          "name": "Skip-It",
+          "aliases": []
+        },
+        {
+          "name": "Koosh Ball",
+          "aliases": [
+            "Koosh"
+          ]
+        },
+        {
+          "name": "Beyblade",
+          "aliases": []
+        },
+        {
+          "name": "Bakugan",
+          "aliases": []
+        },
+        {
+          "name": "LOL Surprise",
+          "aliases": []
+        },
+        {
+          "name": "Shopkins",
+          "aliases": []
+        },
+        {
+          "name": "Hatchimals",
+          "aliases": []
+        },
+        {
+          "name": "Zhu Zhu Pets",
+          "aliases": []
+        },
+        {
+          "name": "Pet Rock",
+          "aliases": []
+        },
+        {
+          "name": "Magic Rocks",
+          "aliases": []
+        },
+        {
+          "name": "Sea Monkeys",
+          "aliases": []
+        },
+        {
+          "name": "Ant Farm",
+          "aliases": []
+        },
+        {
+          "name": "Mood Ring",
+          "aliases": []
+        },
+        {
+          "name": "Jelly Shoes",
+          "aliases": []
+        },
+        {
+          "name": "Hacky Sack",
+          "aliases": [
+            "Footbag"
+          ]
+        },
+        {
+          "name": "Juggling Balls",
+          "aliases": [
+            "Juggling Clubs"
+          ]
+        },
+        {
+          "name": "Sock Monkey",
+          "aliases": [
+            "Sock Puppet"
+          ]
+        },
+        {
+          "name": "Gonk",
+          "aliases": []
+        },
+        {
+          "name": "Raggedy Andy",
+          "aliases": []
+        },
+        {
+          "name": "Pierrot Doll",
+          "aliases": []
+        },
+        {
+          "name": "Punch and Judy Puppets",
+          "aliases": []
+        },
+        {
+          "name": "Finger Puppet",
+          "aliases": []
+        },
+        {
+          "name": "Shadow Puppet",
+          "aliases": []
+        },
+        {
+          "name": "Glove Puppet",
+          "aliases": []
+        },
+        {
+          "name": "Bunraku Puppet",
+          "aliases": []
+        },
+        {
+          "name": "Sooty Puppet",
+          "aliases": []
+        },
+        {
+          "name": "Teletubbies Plush",
+          "aliases": [
+            "Teletubby Toy"
+          ]
+        },
+        {
+          "name": "Hello Kitty Plush",
+          "aliases": [
+            "Hello Kitty"
+          ]
+        },
+        {
+          "name": "Squishmallow",
+          "aliases": [
+            "Squishmallows"
+          ]
+        },
+        {
+          "name": "Build-A-Bear",
+          "aliases": [
+            "Build a Bear"
+          ]
+        },
+        {
+          "name": "Gund Bear",
+          "aliases": [
+            "Gund"
+          ]
+        },
+        {
+          "name": "Steiff Bear",
+          "aliases": [
+            "Steiff"
+          ]
+        }
+      ]
+    }
+  ]
+}
