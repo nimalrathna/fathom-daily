@@ -5929,7 +5929,10 @@
           },
           {
             "name": "Spirou",
-            "aliases": []
+            "aliases": [
+              "Fantasio",
+              "Spirou Fantasio"
+            ]
           },
           {
             "name": "Corto Maltese",
@@ -6009,7 +6012,10 @@
           },
           {
             "name": "Sandman",
-            "aliases": []
+            "aliases": [
+              "Dream",
+              "Sandman Morpheus"
+            ]
           },
           {
             "name": "Electro",
@@ -6824,12 +6830,6 @@
           "aliases": []
         },
         {
-          "name": "Sandman Morpheus",
-          "aliases": [
-            "Dream"
-          ]
-        },
-        {
           "name": "Death Endless",
           "aliases": []
         },
@@ -7524,12 +7524,6 @@
         {
           "name": "Geriatrix",
           "aliases": []
-        },
-        {
-          "name": "Spirou Fantasio",
-          "aliases": [
-            "Fantasio"
-          ]
         },
         {
           "name": "Marsupilami",

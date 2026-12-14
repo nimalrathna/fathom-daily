@@ -374,7 +374,9 @@
           },
           {
             "name": "Labskaus",
-            "aliases": []
+            "aliases": [
+              "Labskaus Hamburg"
+            ]
           },
           {
             "name": "Kartoffelsalat",
@@ -1592,10 +1594,6 @@
         },
         {
           "name": "Himmel und Erde",
-          "aliases": []
-        },
-        {
-          "name": "Labskaus Hamburg",
           "aliases": []
         },
         {
@@ -6063,7 +6061,8 @@
           {
             "name": "The Kiss",
             "aliases": [
-              "The Kiss Klimt"
+              "The Kiss Klimt",
+              "The Kiss Rodin"
             ]
           },
           {
@@ -6707,10 +6706,6 @@
         },
         {
           "name": "Gates of Hell",
-          "aliases": []
-        },
-        {
-          "name": "The Kiss Rodin",
           "aliases": []
         },
         {

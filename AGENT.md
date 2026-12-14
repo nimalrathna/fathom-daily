@@ -83,6 +83,12 @@ Rules:
   of it and list those too (Neman and Nepean, Dnieper and Dniester, Paris and Patras, Stegosaurus
   and Segnosaurus). The app treats a near-miss as a typo of the listed answer, so a missing
   look-alike gets turned into the wrong one.
+- No padded or invented names. Every name must be something a person would really type as the
+  answer, under its usual name. Never pad a list with a qualifier added to a real answer
+  ("Livingstone City", "The Kiss Rodin", "Labskaus Hamburg", "Liberation Day Korea"); put such
+  forms in that answer's aliases instead. Never make up names to reach a count ("Tap Water Jug",
+  "Edelweiss Alpine"); if a prompt can't reach the minimum with real answers, choose another prompt.
+  Never list the same name twice.
 - The only exception is a complete closed set, such as all 118 elements: list every answer and add
   `"closedSet": true` to that round. Use such prompts rarely.
 - Prompts must have a long tail: at least 300 valid answers exist. Avoid prompts with one tiny

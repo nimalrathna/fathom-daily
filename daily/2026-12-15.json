@@ -2013,7 +2013,9 @@
         },
         {
           "name": "Livingstone",
-          "aliases": []
+          "aliases": [
+            "Livingstone City"
+          ]
         },
         {
           "name": "Victoria Falls",
@@ -2421,10 +2423,6 @@
         },
         {
           "name": "Tsumeb",
-          "aliases": []
-        },
-        {
-          "name": "Livingstone City",
           "aliases": []
         },
         {
@@ -8457,7 +8455,10 @@
           },
           {
             "name": "Liberation Day",
-            "aliases": []
+            "aliases": [
+              "Gwangbokjeol",
+              "Liberation Day Korea"
+            ]
           },
           {
             "name": "Sankthans",
@@ -8860,12 +8861,6 @@
         {
           "name": "Masskara",
           "aliases": []
-        },
-        {
-          "name": "Liberation Day Korea",
-          "aliases": [
-            "Gwangbokjeol"
-          ]
         },
         {
           "name": "Boryeong Mud Festival",

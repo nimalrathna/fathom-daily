@@ -93,13 +93,22 @@ def validate(path):
 
         owner = {}
 
+        names_seen = set()
+
         def claim(forms, label):
+            names = {forms[0]} if forms else set()
+            done = set()
             for form in forms:
                 k = key(form)
-                if not k:
+                if not k or k in done:
                     continue
+                done.add(k)
                 if k in owner and owner[k] != label:
                     problems.append(f"{where}: '{form}' appears in both {owner[k]} and {label}")
+                elif k in names_seen and form in names:
+                    problems.append(f"{where}: '{form}' is listed twice")
+                if form in names:
+                    names_seen.add(k)
                 owner.setdefault(k, label)
 
         for tier in TIERS:
