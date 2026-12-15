@@ -1,0 +1,9508 @@
+{
+ "date": "2026-12-22",
+ "number": 19,
+ "rounds": [
+  {
+   "prompt": "Name a breakfast food or dish",
+   "category": "Food",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Pancakes",
+      "aliases": [
+       "Pancake",
+       "Hotcakes",
+       "Flapjacks"
+      ]
+     },
+     {
+      "name": "Eggs",
+      "aliases": [
+       "Egg",
+       "Fried Egg",
+       "Scrambled Eggs",
+       "Boiled Egg",
+       "Poached Eggs"
+      ]
+     },
+     {
+      "name": "Toast",
+      "aliases": [
+       "Buttered Toast"
+      ]
+     },
+     {
+      "name": "Cereal",
+      "aliases": [
+       "Breakfast Cereal",
+       "Cornflakes"
+      ]
+     },
+     {
+      "name": "Bacon",
+      "aliases": [
+       "Bacon Strips",
+       "Rashers"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Porridge",
+      "aliases": [
+       "Oatmeal",
+       "Oats",
+       "Gruel"
+      ]
+     },
+     {
+      "name": "Waffles",
+      "aliases": [
+       "Waffle"
+      ]
+     },
+     {
+      "name": "Omelette",
+      "aliases": [
+       "Omelet"
+      ]
+     },
+     {
+      "name": "Croissant",
+      "aliases": [
+       "Croissants"
+      ]
+     },
+     {
+      "name": "Sausage",
+      "aliases": [
+       "Sausages",
+       "Breakfast Sausage"
+      ]
+     },
+     {
+      "name": "Yoghurt",
+      "aliases": [
+       "Yogurt"
+      ]
+     },
+     {
+      "name": "Muesli",
+      "aliases": [
+       "Granola",
+       "Museli"
+      ]
+     },
+     {
+      "name": "Bagel",
+      "aliases": [
+       "Bagels",
+       "Bagel and Cream Cheese"
+      ]
+     },
+     {
+      "name": "French Toast",
+      "aliases": [
+       "Eggy Bread",
+       "Pain Perdu"
+      ]
+     },
+     {
+      "name": "Hash Browns",
+      "aliases": [
+       "Hash Brown"
+      ]
+     },
+     {
+      "name": "Baked Beans",
+      "aliases": [
+       "Beans on Toast"
+      ]
+     },
+     {
+      "name": "Muffin",
+      "aliases": [
+       "Muffins",
+       "English Muffin"
+      ]
+     },
+     {
+      "name": "Full English",
+      "aliases": [
+       "Full English Breakfast",
+       "Fry-up"
+      ]
+     },
+     {
+      "name": "Eggs Benedict",
+      "aliases": [
+       "Egg Benedict"
+      ]
+     },
+     {
+      "name": "Smoothie",
+      "aliases": [
+       "Smoothies"
+      ]
+     },
+     {
+      "name": "Avocado Toast",
+      "aliases": [
+       "Smashed Avo"
+      ]
+     },
+     {
+      "name": "Crumpets",
+      "aliases": [
+       "Crumpet"
+      ]
+     },
+     {
+      "name": "Scones",
+      "aliases": [
+       "Scone"
+      ]
+     },
+     {
+      "name": "Danish Pastry",
+      "aliases": [
+       "Danish"
+      ]
+     },
+     {
+      "name": "Pain au Chocolat",
+      "aliases": [
+       "Chocolatine"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "Congee",
+      "aliases": [
+       "Rice Porridge",
+       "Jook",
+       "Juk"
+      ]
+     },
+     {
+      "name": "Dosa",
+      "aliases": [
+       "Dosai"
+      ]
+     },
+     {
+      "name": "Idli",
+      "aliases": [
+       "Idly"
+      ]
+     },
+     {
+      "name": "Huevos Rancheros",
+      "aliases": [
+       "Ranch Eggs"
+      ]
+     },
+     {
+      "name": "Chilaquiles",
+      "aliases": [
+       "Chilaquiles Rojos"
+      ]
+     },
+     {
+      "name": "Ful Medames",
+      "aliases": [
+       "Foul",
+       "Fool",
+       "Ful"
+      ]
+     },
+     {
+      "name": "Poha",
+      "aliases": [
+       "Pohe"
+      ]
+     },
+     {
+      "name": "Upma",
+      "aliases": [
+       "Uppittu"
+      ]
+     },
+     {
+      "name": "Paratha",
+      "aliases": [
+       "Parantha"
+      ]
+     },
+     {
+      "name": "Aloo Paratha",
+      "aliases": [
+       "Potato Paratha"
+      ]
+     },
+     {
+      "name": "Puri Bhaji",
+      "aliases": [
+       "Poori Bhaji",
+       "Poori"
+      ]
+     },
+     {
+      "name": "Chole Bhature",
+      "aliases": [
+       "Bhatura"
+      ]
+     },
+     {
+      "name": "Pongal",
+      "aliases": [
+       "Ven Pongal"
+      ]
+     },
+     {
+      "name": "Appam",
+      "aliases": [
+       "Hoppers",
+       "Aappam"
+      ]
+     },
+     {
+      "name": "String Hoppers",
+      "aliases": [
+       "Idiyappam"
+      ]
+     },
+     {
+      "name": "Kedgeree",
+      "aliases": [
+       "Kedgeri"
+      ]
+     },
+     {
+      "name": "Black Pudding",
+      "aliases": [
+       "Blood Sausage"
+      ]
+     },
+     {
+      "name": "White Pudding",
+      "aliases": [
+       "White Sausage"
+      ]
+     },
+     {
+      "name": "Kippers",
+      "aliases": [
+       "Kipper",
+       "Smoked Herring"
+      ]
+     },
+     {
+      "name": "Soda Bread",
+      "aliases": [
+       "Irish Soda Bread"
+      ]
+     },
+     {
+      "name": "Potato Farl",
+      "aliases": [
+       "Potato Bread",
+       "Tattie Scone",
+       "Potato Scone"
+      ]
+     },
+     {
+      "name": "Grits",
+      "aliases": [
+       "Hominy Grits",
+       "Shrimp and Grits"
+      ]
+     },
+     {
+      "name": "Biscuits and Gravy",
+      "aliases": [
+       "Biscuit and Gravy",
+       "Sausage Gravy"
+      ]
+     },
+     {
+      "name": "Corned Beef Hash",
+      "aliases": [
+       "Hash"
+      ]
+     },
+     {
+      "name": "Breakfast Burrito",
+      "aliases": [
+       "Burrito"
+      ]
+     },
+     {
+      "name": "Breakfast Sandwich",
+      "aliases": [
+       "Egg Sandwich",
+       "Egg McMuffin",
+       "Bacon Butty",
+       "Bacon Sandwich",
+       "Bacon Roll"
+      ]
+     },
+     {
+      "name": "Cinnamon Roll",
+      "aliases": [
+       "Cinnamon Bun",
+       "Cinnamon Swirl"
+      ]
+     },
+     {
+      "name": "Donut",
+      "aliases": [
+       "Doughnut",
+       "Doughnuts",
+       "Donuts"
+      ]
+     },
+     {
+      "name": "Pop-Tart",
+      "aliases": [
+       "Toaster Pastry"
+      ]
+     },
+     {
+      "name": "Crepes",
+      "aliases": [
+       "Crepe"
+      ]
+     },
+     {
+      "name": "Blintz",
+      "aliases": [
+       "Blintzes"
+      ]
+     },
+     {
+      "name": "Latkes",
+      "aliases": [
+       "Latke",
+       "Potato Pancakes"
+      ]
+     },
+     {
+      "name": "Matzo Brei",
+      "aliases": [
+       "Matzah Brei"
+      ]
+     },
+     {
+      "name": "Lox and Bagel",
+      "aliases": [
+       "Lox",
+       "Smoked Salmon Bagel"
+      ]
+     },
+     {
+      "name": "Overnight Oats",
+      "aliases": [
+       "Overnight Oatmeal"
+      ]
+     },
+     {
+      "name": "Chia Pudding",
+      "aliases": [
+       "Chia Seed Pudding"
+      ]
+     },
+     {
+      "name": "Acai Bowl",
+      "aliases": [
+       "Smoothie Bowl"
+      ]
+     },
+     {
+      "name": "Dutch Baby",
+      "aliases": [
+       "German Pancake"
+      ]
+     },
+     {
+      "name": "Pannukakku",
+      "aliases": [
+       "Finnish Oven Pancake"
+      ]
+     },
+     {
+      "name": "Kaiserschmarrn",
+      "aliases": [
+       "Emperor's Pancake"
+      ]
+     },
+     {
+      "name": "Palatschinken",
+      "aliases": [
+       "Palacsinta"
+      ]
+     },
+     {
+      "name": "Gofre",
+      "aliases": [
+       "Belgian Waffle",
+       "Liege Waffle",
+       "Stroopwafel"
+      ]
+     },
+     {
+      "name": "Churros",
+      "aliases": [
+       "Churro",
+       "Churros con Chocolate"
+      ]
+     },
+     {
+      "name": "Tostada",
+      "aliases": [
+       "Tostadas",
+       "Pan con Tomate",
+       "Tostada con Tomate"
+      ]
+     },
+     {
+      "name": "Migas",
+      "aliases": [
+       "Breadcrumbs and Eggs"
+      ]
+     },
+     {
+      "name": "Tortilla Espanola",
+      "aliases": [
+       "Spanish Omelette",
+       "Tortilla de Patatas"
+      ]
+     },
+     {
+      "name": "Mollete",
+      "aliases": [
+       "Molletes"
+      ]
+     },
+     {
+      "name": "Chorizo and Eggs",
+      "aliases": [
+       "Huevos con Chorizo"
+      ]
+     },
+     {
+      "name": "Gallo Pinto",
+      "aliases": []
+     },
+     {
+      "name": "Arepa",
+      "aliases": [
+       "Arepas",
+       "Arepa con Queso"
+      ]
+     },
+     {
+      "name": "Cachapa",
+      "aliases": [
+       "Cachapas"
+      ]
+     },
+     {
+      "name": "Tequeños",
+      "aliases": []
+     },
+     {
+      "name": "Pão de Queijo",
+      "aliases": [
+       "Brazilian Cheese Bread",
+       "Cheese Bread"
+      ]
+     },
+     {
+      "name": "Tapioca",
+      "aliases": [
+       "Tapioca Crepe",
+       "Beiju"
+      ]
+     },
+     {
+      "name": "Empanada",
+      "aliases": [
+       "Empanadas"
+      ]
+     },
+     {
+      "name": "Tamales",
+      "aliases": [
+       "Tamale"
+      ]
+     },
+     {
+      "name": "Atole",
+      "aliases": [
+       "Champurrado"
+      ]
+     },
+     {
+      "name": "Fry Bread",
+      "aliases": [
+       "Bannock"
+      ]
+     },
+     {
+      "name": "Cornbread",
+      "aliases": [
+       "Johnnycake",
+       "Hoecake"
+      ]
+     },
+     {
+      "name": "Beignets",
+      "aliases": [
+       "Beignet"
+      ]
+     },
+     {
+      "name": "Bear Claw",
+      "aliases": [
+       "Bear Claws"
+      ]
+     },
+     {
+      "name": "Kolache",
+      "aliases": [
+       "Kolaches",
+       "Klobasnek"
+      ]
+     },
+     {
+      "name": "Sausage Roll",
+      "aliases": [
+       "Sausage Rolls"
+      ]
+     },
+     {
+      "name": "Scotch Pancakes",
+      "aliases": [
+       "Drop Scones",
+       "Dropped Scones"
+      ]
+     },
+     {
+      "name": "Welsh Rarebit",
+      "aliases": [
+       "Welsh Rabbit",
+       "Cheese on Toast"
+      ]
+     },
+     {
+      "name": "Lorne Sausage",
+      "aliases": [
+       "Square Sausage",
+       "Square Slice"
+      ]
+     },
+     {
+      "name": "Haggis",
+      "aliases": [
+       "Haggis and Neeps"
+      ]
+     },
+     {
+      "name": "Cullen Skink",
+      "aliases": [
+       "Smoked Haddock Soup"
+      ]
+     },
+     {
+      "name": "Arbroath Smokie",
+      "aliases": [
+       "Smokie",
+       "Smokies"
+      ]
+     },
+     {
+      "name": "Ulster Fry",
+      "aliases": [
+       "Ulster Breakfast",
+       "Irish Breakfast",
+       "Full Irish"
+      ]
+     },
+     {
+      "name": "Boxty",
+      "aliases": [
+       "Boxty Pancake"
+      ]
+     },
+     {
+      "name": "Laver Bread",
+      "aliases": [
+       "Bara Lawr"
+      ]
+     },
+     {
+      "name": "Welsh Cakes",
+      "aliases": [
+       "Welsh Cake",
+       "Picau ar y Maen"
+      ]
+     },
+     {
+      "name": "Marmite on Toast",
+      "aliases": [
+       "Marmite",
+       "Vegemite",
+       "Vegemite Toast",
+       "Vegemite on Toast"
+      ]
+     },
+     {
+      "name": "Fairy Bread",
+      "aliases": [
+       "Hundreds and Thousands Toast"
+      ]
+     },
+     {
+      "name": "Bubble and Squeak",
+      "aliases": []
+     },
+     {
+      "name": "Pain aux Raisins",
+      "aliases": [
+       "Raisin Swirl",
+       "Escargot Pastry"
+      ]
+     },
+     {
+      "name": "Brioche",
+      "aliases": [
+       "Brioche Bun",
+       "Brioche Toast"
+      ]
+     },
+     {
+      "name": "Kouign-Amann",
+      "aliases": []
+     },
+     {
+      "name": "Fougasse",
+      "aliases": [
+       "Fougasse Bread"
+      ]
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Shakshuka",
+      "aliases": [
+       "Shakshouka"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Menemen",
+     "aliases": [
+      "Turkish Scrambled Eggs"
+     ]
+    },
+    "pearlBlurb": "Menemen is a Turkish breakfast of eggs scrambled with tomatoes and peppers, and Turks famously argue over whether onions belong in it.",
+    "validityRule": "Any food or dish commonly eaten for breakfast somewhere in the world."
+   },
+   "deepCuts": [
+    {
+     "name": "Cornetto",
+     "aliases": [
+      "Cornetti",
+      "Italian Croissant"
+     ]
+    },
+    {
+     "name": "Biscotti",
+     "aliases": [
+      "Cantucci"
+     ]
+    },
+    {
+     "name": "Zeppole",
+     "aliases": [
+      "Zeppola"
+     ]
+    },
+    {
+     "name": "Sfogliatella",
+     "aliases": [
+      "Sfogliatelle"
+     ]
+    },
+    {
+     "name": "Bomboloni",
+     "aliases": [
+      "Bombolone"
+     ]
+    },
+    {
+     "name": "Pastel de Nata",
+     "aliases": [
+      "Pasteis de Nata",
+      "Portuguese Custard Tart",
+      "Custard Tart"
+     ]
+    },
+    {
+     "name": "Torrija",
+     "aliases": [
+      "Torrijas"
+     ]
+    },
+    {
+     "name": "Pan Dulce",
+     "aliases": [
+      "Conchas",
+      "Concha"
+     ]
+    },
+    {
+     "name": "Ensaïmada",
+     "aliases": []
+    },
+    {
+     "name": "Sobrassada",
+     "aliases": [
+      "Sobrasada"
+     ]
+    },
+    {
+     "name": "Bread and Dripping",
+     "aliases": [
+      "Dripping Toast"
+     ]
+    },
+    {
+     "name": "Birchermuesli",
+     "aliases": [
+      "Bircher"
+     ]
+    },
+    {
+     "name": "Rösti",
+     "aliases": []
+    },
+    {
+     "name": "Zopf",
+     "aliases": [
+      "Butterzopf",
+      "Sunday Braid"
+     ]
+    },
+    {
+     "name": "Müsli",
+     "aliases": [
+      "Mueslix"
+     ]
+    },
+    {
+     "name": "Brötchen",
+     "aliases": [
+      "Bread Roll",
+      "Rolls",
+      "Semmel"
+     ]
+    },
+    {
+     "name": "Weisswurst",
+     "aliases": [
+      "White Sausage Bavarian",
+      "Weißwurst"
+     ]
+    },
+    {
+     "name": "Leberkäse",
+     "aliases": [
+      "Leberkas",
+      "Fleischkaese"
+     ]
+    },
+    {
+     "name": "Knäckebröd",
+     "aliases": [
+      "Crispbread"
+     ]
+    },
+    {
+     "name": "Smörgås",
+     "aliases": [
+      "Open Sandwich",
+      "Smørrebrød",
+      "Smorrebrod"
+     ]
+    },
+    {
+     "name": "Filmjölk",
+     "aliases": []
+    },
+    {
+     "name": "Havregrynsgröt",
+     "aliases": [
+      "Swedish Porridge"
+     ]
+    },
+    {
+     "name": "Rugbrød",
+     "aliases": [
+      "Danish Rye Bread"
+     ]
+    },
+    {
+     "name": "Pannkakor",
+     "aliases": [
+      "Swedish Pancakes"
+     ]
+    },
+    {
+     "name": "Ovenpannekake",
+     "aliases": [
+      "Oven Pancake"
+     ]
+    },
+    {
+     "name": "Lefse",
+     "aliases": [
+      "Lefser"
+     ]
+    },
+    {
+     "name": "Brunost",
+     "aliases": [
+      "Brown Cheese",
+      "Geitost"
+     ]
+    },
+    {
+     "name": "Gravlax",
+     "aliases": [
+      "Gravad Lax"
+     ]
+    },
+    {
+     "name": "Kasha",
+     "aliases": [
+      "Buckwheat Porridge",
+      "Buckwheat Kasha"
+     ]
+    },
+    {
+     "name": "Syrniki",
+     "aliases": [
+      "Syrnyky",
+      "Cottage Cheese Pancakes"
+     ]
+    },
+    {
+     "name": "Blini",
+     "aliases": [
+      "Bliny",
+      "Blinis"
+     ]
+    },
+    {
+     "name": "Oladyi",
+     "aliases": [
+      "Oladi",
+      "Oladushki"
+     ]
+    },
+    {
+     "name": "Draniki",
+     "aliases": [
+      "Deruny",
+      "Potato Pancakes Belarus"
+     ]
+    },
+    {
+     "name": "Pelmeni",
+     "aliases": [
+      "Dumplings"
+     ]
+    },
+    {
+     "name": "Khachapuri",
+     "aliases": [
+      "Khachapuri Adjaruli"
+     ]
+    },
+    {
+     "name": "Lobiani",
+     "aliases": [
+      "Lobio"
+     ]
+    },
+    {
+     "name": "Kaymak",
+     "aliases": [
+      "Clotted Cream",
+      "Kajmak"
+     ]
+    },
+    {
+     "name": "Simit",
+     "aliases": [
+      "Turkish Bagel",
+      "Gevrek"
+     ]
+    },
+    {
+     "name": "Börek",
+     "aliases": [
+      "Burek",
+      "Boureka"
+     ]
+    },
+    {
+     "name": "Pogaca",
+     "aliases": []
+    },
+    {
+     "name": "Sucuklu Yumurta",
+     "aliases": [
+      "Sucuk and Eggs",
+      "Sucuk"
+     ]
+    },
+    {
+     "name": "Labneh",
+     "aliases": [
+      "Labne",
+      "Labaneh"
+     ]
+    },
+    {
+     "name": "Manakish",
+     "aliases": [
+      "Manakeesh",
+      "Manousheh",
+      "Man'oushe"
+     ]
+    },
+    {
+     "name": "Za'atar Bread",
+     "aliases": []
+    },
+    {
+     "name": "Hummus",
+     "aliases": [
+      "Houmous",
+      "Hommus"
+     ]
+    },
+    {
+     "name": "Balila",
+     "aliases": [
+      "Balela"
+     ]
+    },
+    {
+     "name": "Fatteh",
+     "aliases": [
+      "Fetteh"
+     ]
+    },
+    {
+     "name": "Msemen",
+     "aliases": [
+      "Msemmen",
+      "Meloui"
+     ]
+    },
+    {
+     "name": "Baghrir",
+     "aliases": [
+      "Beghrir",
+      "Thousand-Hole Pancake"
+     ]
+    },
+    {
+     "name": "Harcha",
+     "aliases": [
+      "Harsha"
+     ]
+    },
+    {
+     "name": "Injera",
+     "aliases": [
+      "Enjera",
+      "Injera and Wat"
+     ]
+    },
+    {
+     "name": "Fit-fit",
+     "aliases": [
+      "Firfir"
+     ]
+    },
+    {
+     "name": "Chechebsa",
+     "aliases": [
+      "Kita Firfir"
+     ]
+    },
+    {
+     "name": "Ugali",
+     "aliases": [
+      "Posho",
+      "Nsima",
+      "Pap"
+     ]
+    },
+    {
+     "name": "Mandazi",
+     "aliases": [
+      "Mandaazi",
+      "Maandazi",
+      "Kenyan Doughnut"
+     ]
+    },
+    {
+     "name": "Chapati",
+     "aliases": [
+      "Chapatti",
+      "Roti"
+     ]
+    },
+    {
+     "name": "Uji",
+     "aliases": [
+      "Millet Porridge",
+      "Ogi",
+      "Akamu"
+     ]
+    },
+    {
+     "name": "Akara",
+     "aliases": [
+      "Bean Cakes",
+      "Kosai",
+      "Koose"
+     ]
+    },
+    {
+     "name": "Moi Moi",
+     "aliases": [
+      "Moin Moin"
+     ]
+    },
+    {
+     "name": "Vetkoek",
+     "aliases": [
+      "Magwenya"
+     ]
+    },
+    {
+     "name": "Rusks",
+     "aliases": [
+      "Rusk",
+      "Beskuit"
+     ]
+    },
+    {
+     "name": "Roti Canai",
+     "aliases": [
+      "Roti Prata",
+      "Prata",
+      "Paratha Roti"
+     ]
+    },
+    {
+     "name": "Nasi Lemak",
+     "aliases": [
+      "Coconut Rice"
+     ]
+    },
+    {
+     "name": "Kaya Toast",
+     "aliases": [
+      "Kaya",
+      "Toast with Kaya"
+     ]
+    },
+    {
+     "name": "Bubur Ayam",
+     "aliases": [
+      "Chicken Porridge"
+     ]
+    },
+    {
+     "name": "Lontong Sayur",
+     "aliases": [
+      "Lontong"
+     ]
+    },
+    {
+     "name": "Nasi Goreng",
+     "aliases": [
+      "Fried Rice"
+     ]
+    },
+    {
+     "name": "Mie Goreng",
+     "aliases": [
+      "Fried Noodles"
+     ]
+    },
+    {
+     "name": "Pho",
+     "aliases": []
+    },
+    {
+     "name": "Banh Mi",
+     "aliases": [
+      "Banh Mi Sandwich"
+     ]
+    },
+    {
+     "name": "Xoi",
+     "aliases": [
+      "Sticky Rice"
+     ]
+    },
+    {
+     "name": "Cháo",
+     "aliases": []
+    },
+    {
+     "name": "Youtiao",
+     "aliases": [
+      "Chinese Cruller",
+      "Fried Dough Stick"
+     ]
+    },
+    {
+     "name": "Soy Milk",
+     "aliases": [
+      "Doujiang",
+      "Soya Milk"
+     ]
+    },
+    {
+     "name": "Baozi",
+     "aliases": [
+      "Bao",
+      "Steamed Bun",
+      "Steamed Buns"
+     ]
+    },
+    {
+     "name": "Jianbing",
+     "aliases": [
+      "Chinese Crepe"
+     ]
+    },
+    {
+     "name": "Dim Sum",
+     "aliases": [
+      "Yum Cha"
+     ]
+    },
+    {
+     "name": "Tamagoyaki",
+     "aliases": [
+      "Japanese Omelette"
+     ]
+    },
+    {
+     "name": "Natto",
+     "aliases": []
+    },
+    {
+     "name": "Miso Soup",
+     "aliases": [
+      "Miso"
+     ]
+    },
+    {
+     "name": "Onigiri",
+     "aliases": [
+      "Rice Ball",
+      "Omusubi"
+     ]
+    },
+    {
+     "name": "Tamago Kake Gohan",
+     "aliases": [
+      "TKG",
+      "Egg on Rice"
+     ]
+    },
+    {
+     "name": "Gyeran-jjim",
+     "aliases": [
+      "Steamed Egg"
+     ]
+    },
+    {
+     "name": "Kimchi Fried Rice",
+     "aliases": [
+      "Kimchi Bokkeumbap"
+     ]
+    },
+    {
+     "name": "Tteok",
+     "aliases": [
+      "Rice Cake"
+     ]
+    },
+    {
+     "name": "Tapsilog",
+     "aliases": [
+      "Silog",
+      "Longsilog",
+      "Tosilog"
+     ]
+    },
+    {
+     "name": "Pandesal",
+     "aliases": []
+    },
+    {
+     "name": "Champorado",
+     "aliases": [
+      "Tsampurado"
+     ]
+    },
+    {
+     "name": "Bibingka",
+     "aliases": [
+      "Puto Bumbong"
+     ]
+    },
+    {
+     "name": "Ensaymada",
+     "aliases": [
+      "Ensaimada Filipina"
+     ]
+    },
+    {
+     "name": "Mohinga",
+     "aliases": [
+      "Burmese Fish Noodle Soup"
+     ]
+    },
+    {
+     "name": "Nan Gyi Thoke",
+     "aliases": []
+    },
+    {
+     "name": "Khao Tom",
+     "aliases": [
+      "Rice Soup"
+     ]
+    },
+    {
+     "name": "Jok",
+     "aliases": [
+      "Thai Porridge"
+     ]
+    },
+    {
+     "name": "Haleem",
+     "aliases": [
+      "Halim",
+      "Harees"
+     ]
+    },
+    {
+     "name": "Halwa Puri",
+     "aliases": [
+      "Halwa Poori"
+     ]
+    },
+    {
+     "name": "Nihari",
+     "aliases": [
+      "Nehari"
+     ]
+    },
+    {
+     "name": "Siri Paye",
+     "aliases": [
+      "Paya"
+     ]
+    },
+    {
+     "name": "Sheermal",
+     "aliases": []
+    },
+    {
+     "name": "Medu Vada",
+     "aliases": [
+      "Vada",
+      "Medu Vadai",
+      "Vadai"
+     ]
+    },
+    {
+     "name": "Uttapam",
+     "aliases": [
+      "Uthappam",
+      "Oothappam"
+     ]
+    },
+    {
+     "name": "Pesarattu",
+     "aliases": [
+      "Pesaratu"
+     ]
+    },
+    {
+     "name": "Kachori",
+     "aliases": [
+      "Kachauri"
+     ]
+    },
+    {
+     "name": "Thepla",
+     "aliases": [
+      "Theplas"
+     ]
+    },
+    {
+     "name": "Dhokla",
+     "aliases": [
+      "Khaman"
+     ]
+    },
+    {
+     "name": "Sabudana Khichdi",
+     "aliases": [
+      "Sabudana"
+     ]
+    },
+    {
+     "name": "Misal Pav",
+     "aliases": [
+      "Misal"
+     ]
+    },
+    {
+     "name": "Vada Pav",
+     "aliases": [
+      "Wada Pav",
+      "Bombay Burger"
+     ]
+    },
+    {
+     "name": "Sheera",
+     "aliases": [
+      "Suji Halwa",
+      "Rava Sheera"
+     ]
+    },
+    {
+     "name": "Puttu",
+     "aliases": [
+      "Puttu and Kadala"
+     ]
+    },
+    {
+     "name": "Chilla",
+     "aliases": [
+      "Cheela",
+      "Besan Chilla"
+     ]
+    },
+    {
+     "name": "Khichdi",
+     "aliases": [
+      "Kitchari",
+      "Kichdi"
+     ]
+    },
+    {
+     "name": "Luchi",
+     "aliases": [
+      "Luchi Aloor Dom"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Name a port or harbour city",
+   "category": "Geography",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Sydney",
+      "aliases": [
+       "Sydney Harbour"
+      ]
+     },
+     {
+      "name": "Hamburg",
+      "aliases": []
+     },
+     {
+      "name": "Rotterdam",
+      "aliases": []
+     },
+     {
+      "name": "Singapore",
+      "aliases": []
+     },
+     {
+      "name": "Shanghai",
+      "aliases": []
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Liverpool",
+      "aliases": []
+     },
+     {
+      "name": "Southampton",
+      "aliases": []
+     },
+     {
+      "name": "New York",
+      "aliases": [
+       "New York City",
+       "NYC"
+      ]
+     },
+     {
+      "name": "Marseille",
+      "aliases": [
+       "Marseilles"
+      ]
+     },
+     {
+      "name": "Barcelona",
+      "aliases": []
+     },
+     {
+      "name": "Hong Kong",
+      "aliases": []
+     },
+     {
+      "name": "Los Angeles",
+      "aliases": [
+       "LA",
+       "Long Beach"
+      ]
+     },
+     {
+      "name": "Mumbai",
+      "aliases": [
+       "Bombay"
+      ]
+     },
+     {
+      "name": "Cape Town",
+      "aliases": [
+       "Kaapstad"
+      ]
+     },
+     {
+      "name": "Istanbul",
+      "aliases": [
+       "Constantinople"
+      ]
+     },
+     {
+      "name": "Venice",
+      "aliases": [
+       "Venezia"
+      ]
+     },
+     {
+      "name": "Genoa",
+      "aliases": [
+       "Genova"
+      ]
+     },
+     {
+      "name": "Naples",
+      "aliases": [
+       "Napoli"
+      ]
+     },
+     {
+      "name": "Lisbon",
+      "aliases": [
+       "Lisboa"
+      ]
+     },
+     {
+      "name": "Antwerp",
+      "aliases": [
+       "Antwerpen",
+       "Anvers"
+      ]
+     },
+     {
+      "name": "Busan",
+      "aliases": [
+       "Pusan"
+      ]
+     },
+     {
+      "name": "Tokyo",
+      "aliases": []
+     },
+     {
+      "name": "Yokohama",
+      "aliases": []
+     },
+     {
+      "name": "Kobe",
+      "aliases": []
+     },
+     {
+      "name": "Osaka",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Shenzhen",
+      "aliases": []
+     },
+     {
+      "name": "Guangzhou",
+      "aliases": [
+       "Canton"
+      ]
+     },
+     {
+      "name": "Ningbo",
+      "aliases": []
+     },
+     {
+      "name": "Qingdao",
+      "aliases": [
+       "Tsingtao"
+      ]
+     },
+     {
+      "name": "Tianjin",
+      "aliases": []
+     },
+     {
+      "name": "Dalian",
+      "aliases": []
+     },
+     {
+      "name": "Xiamen",
+      "aliases": [
+       "Amoy"
+      ]
+     },
+     {
+      "name": "Kaohsiung",
+      "aliases": []
+     },
+     {
+      "name": "Keelung",
+      "aliases": []
+     },
+     {
+      "name": "Manila",
+      "aliases": []
+     },
+     {
+      "name": "Jakarta",
+      "aliases": []
+     },
+     {
+      "name": "Surabaya",
+      "aliases": []
+     },
+     {
+      "name": "Port Klang",
+      "aliases": []
+     },
+     {
+      "name": "Penang",
+      "aliases": [
+       "George Town"
+      ]
+     },
+     {
+      "name": "Colombo",
+      "aliases": []
+     },
+     {
+      "name": "Chennai",
+      "aliases": [
+       "Madras"
+      ]
+     },
+     {
+      "name": "Kolkata",
+      "aliases": [
+       "Calcutta"
+      ]
+     },
+     {
+      "name": "Kochi",
+      "aliases": [
+       "Cochin"
+      ]
+     },
+     {
+      "name": "Karachi",
+      "aliases": []
+     },
+     {
+      "name": "Dubai",
+      "aliases": []
+     },
+     {
+      "name": "Jebel Ali",
+      "aliases": []
+     },
+     {
+      "name": "Abu Dhabi",
+      "aliases": []
+     },
+     {
+      "name": "Doha",
+      "aliases": []
+     },
+     {
+      "name": "Muscat",
+      "aliases": []
+     },
+     {
+      "name": "Aden",
+      "aliases": []
+     },
+     {
+      "name": "Jeddah",
+      "aliases": []
+     },
+     {
+      "name": "Alexandria",
+      "aliases": [
+       "Iskandariyya"
+      ]
+     },
+     {
+      "name": "Port Said",
+      "aliases": []
+     },
+     {
+      "name": "Suez",
+      "aliases": []
+     },
+     {
+      "name": "Haifa",
+      "aliases": []
+     },
+     {
+      "name": "Beirut",
+      "aliases": []
+     },
+     {
+      "name": "Tripoli",
+      "aliases": []
+     },
+     {
+      "name": "Piraeus",
+      "aliases": []
+     },
+     {
+      "name": "Thessaloniki",
+      "aliases": [
+       "Salonica"
+      ]
+     },
+     {
+      "name": "Valletta",
+      "aliases": []
+     },
+     {
+      "name": "Dubrovnik",
+      "aliases": []
+     },
+     {
+      "name": "Split",
+      "aliases": []
+     },
+     {
+      "name": "Trieste",
+      "aliases": []
+     },
+     {
+      "name": "Rijeka",
+      "aliases": []
+     },
+     {
+      "name": "Constanța",
+      "aliases": []
+     },
+     {
+      "name": "Odesa",
+      "aliases": [
+       "Odessa"
+      ]
+     },
+     {
+      "name": "Sevastopol",
+      "aliases": []
+     },
+     {
+      "name": "Novorossiysk",
+      "aliases": []
+     },
+     {
+      "name": "Varna",
+      "aliases": []
+     },
+     {
+      "name": "Gdańsk",
+      "aliases": [
+       "Danzig"
+      ]
+     },
+     {
+      "name": "Gdynia",
+      "aliases": []
+     },
+     {
+      "name": "Szczecin",
+      "aliases": [
+       "Stettin"
+      ]
+     },
+     {
+      "name": "Rostock",
+      "aliases": []
+     },
+     {
+      "name": "Kiel",
+      "aliases": []
+     },
+     {
+      "name": "Lübeck",
+      "aliases": []
+     },
+     {
+      "name": "Bremen",
+      "aliases": []
+     },
+     {
+      "name": "Bremerhaven",
+      "aliases": []
+     },
+     {
+      "name": "Copenhagen",
+      "aliases": [
+       "København"
+      ]
+     },
+     {
+      "name": "Gothenburg",
+      "aliases": [
+       "Göteborg"
+      ]
+     },
+     {
+      "name": "Stockholm",
+      "aliases": []
+     },
+     {
+      "name": "Oslo",
+      "aliases": []
+     },
+     {
+      "name": "Bergen",
+      "aliases": []
+     },
+     {
+      "name": "Helsinki",
+      "aliases": []
+     },
+     {
+      "name": "Tallinn",
+      "aliases": []
+     },
+     {
+      "name": "Riga",
+      "aliases": []
+     },
+     {
+      "name": "Klaipėda",
+      "aliases": [
+       "Memel"
+      ]
+     },
+     {
+      "name": "St Petersburg",
+      "aliases": [
+       "Saint Petersburg",
+       "Leningrad",
+       "Petrograd"
+      ]
+     },
+     {
+      "name": "Murmansk",
+      "aliases": []
+     },
+     {
+      "name": "Arkhangelsk",
+      "aliases": [
+       "Archangel"
+      ]
+     },
+     {
+      "name": "Vladivostok",
+      "aliases": []
+     },
+     {
+      "name": "Dover",
+      "aliases": []
+     },
+     {
+      "name": "Portsmouth",
+      "aliases": []
+     },
+     {
+      "name": "Plymouth",
+      "aliases": []
+     },
+     {
+      "name": "Bristol",
+      "aliases": []
+     },
+     {
+      "name": "Felixstowe",
+      "aliases": []
+     },
+     {
+      "name": "Harwich",
+      "aliases": []
+     },
+     {
+      "name": "Newcastle",
+      "aliases": []
+     },
+     {
+      "name": "Aberdeen",
+      "aliases": []
+     },
+     {
+      "name": "Glasgow",
+      "aliases": []
+     },
+     {
+      "name": "Belfast",
+      "aliases": []
+     },
+     {
+      "name": "Dublin",
+      "aliases": []
+     },
+     {
+      "name": "Cork",
+      "aliases": []
+     },
+     {
+      "name": "Le Havre",
+      "aliases": []
+     },
+     {
+      "name": "Dunkirk",
+      "aliases": [
+       "Dunkerque"
+      ]
+     },
+     {
+      "name": "Calais",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Hull",
+      "aliases": [
+       "Kingston upon Hull"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Valparaíso",
+     "aliases": []
+    },
+    "pearlBlurb": "Valparaíso in Chile sprawls over steep hills above its bay, linked by century-old funiculars called ascensores.",
+    "validityRule": "Any city or town with a significant sea or river port or harbour."
+   },
+   "deepCuts": [
+    {
+     "name": "Bordeaux",
+     "aliases": []
+    },
+    {
+     "name": "Nantes",
+     "aliases": []
+    },
+    {
+     "name": "Saint-Nazaire",
+     "aliases": [
+      "St Nazaire"
+     ]
+    },
+    {
+     "name": "Cherbourg",
+     "aliases": []
+    },
+    {
+     "name": "Brest",
+     "aliases": []
+    },
+    {
+     "name": "Bilbao",
+     "aliases": []
+    },
+    {
+     "name": "Vigo",
+     "aliases": []
+    },
+    {
+     "name": "Valencia",
+     "aliases": []
+    },
+    {
+     "name": "Algeciras",
+     "aliases": []
+    },
+    {
+     "name": "Cádiz",
+     "aliases": []
+    },
+    {
+     "name": "Seville",
+     "aliases": [
+      "Sevilla"
+     ]
+    },
+    {
+     "name": "Málaga",
+     "aliases": []
+    },
+    {
+     "name": "Tangier",
+     "aliases": [
+      "Tanger"
+     ]
+    },
+    {
+     "name": "Casablanca",
+     "aliases": []
+    },
+    {
+     "name": "Tema",
+     "aliases": []
+    },
+    {
+     "name": "Lagos",
+     "aliases": []
+    },
+    {
+     "name": "Dakar",
+     "aliases": []
+    },
+    {
+     "name": "Abidjan",
+     "aliases": []
+    },
+    {
+     "name": "Mombasa",
+     "aliases": []
+    },
+    {
+     "name": "Dar es Salaam",
+     "aliases": []
+    },
+    {
+     "name": "Durban",
+     "aliases": []
+    },
+    {
+     "name": "Port Elizabeth",
+     "aliases": [
+      "Gqeberha"
+     ]
+    },
+    {
+     "name": "East London",
+     "aliases": []
+    },
+    {
+     "name": "Maputo",
+     "aliases": []
+    },
+    {
+     "name": "Beira",
+     "aliases": []
+    },
+    {
+     "name": "Luanda",
+     "aliases": []
+    },
+    {
+     "name": "Walvis Bay",
+     "aliases": []
+    },
+    {
+     "name": "Lobito",
+     "aliases": []
+    },
+    {
+     "name": "Toamasina",
+     "aliases": [
+      "Tamatave"
+     ]
+    },
+    {
+     "name": "Port Louis",
+     "aliases": []
+    },
+    {
+     "name": "Djibouti",
+     "aliases": []
+    },
+    {
+     "name": "Massawa",
+     "aliases": []
+    },
+    {
+     "name": "Port Sudan",
+     "aliases": []
+    },
+    {
+     "name": "Tunis",
+     "aliases": []
+    },
+    {
+     "name": "Algiers",
+     "aliases": [
+      "Alger"
+     ]
+    },
+    {
+     "name": "Oran",
+     "aliases": []
+    },
+    {
+     "name": "Benghazi",
+     "aliases": []
+    },
+    {
+     "name": "Montreal",
+     "aliases": []
+    },
+    {
+     "name": "Vancouver",
+     "aliases": []
+    },
+    {
+     "name": "Halifax",
+     "aliases": []
+    },
+    {
+     "name": "Saint John",
+     "aliases": []
+    },
+    {
+     "name": "Quebec City",
+     "aliases": [
+      "Québec"
+     ]
+    },
+    {
+     "name": "Seattle",
+     "aliases": []
+    },
+    {
+     "name": "Tacoma",
+     "aliases": []
+    },
+    {
+     "name": "San Francisco",
+     "aliases": []
+    },
+    {
+     "name": "San Diego",
+     "aliases": []
+    },
+    {
+     "name": "Oakland",
+     "aliases": []
+    },
+    {
+     "name": "Portland",
+     "aliases": []
+    },
+    {
+     "name": "Houston",
+     "aliases": []
+    },
+    {
+     "name": "New Orleans",
+     "aliases": []
+    },
+    {
+     "name": "Galveston",
+     "aliases": []
+    },
+    {
+     "name": "Miami",
+     "aliases": []
+    },
+    {
+     "name": "Savannah",
+     "aliases": []
+    },
+    {
+     "name": "Charleston",
+     "aliases": []
+    },
+    {
+     "name": "Baltimore",
+     "aliases": []
+    },
+    {
+     "name": "Boston",
+     "aliases": []
+    },
+    {
+     "name": "Philadelphia",
+     "aliases": []
+    },
+    {
+     "name": "Norfolk",
+     "aliases": []
+    },
+    {
+     "name": "Jacksonville",
+     "aliases": []
+    },
+    {
+     "name": "Tampa",
+     "aliases": []
+    },
+    {
+     "name": "Mobile",
+     "aliases": []
+    },
+    {
+     "name": "Veracruz",
+     "aliases": []
+    },
+    {
+     "name": "Manzanillo",
+     "aliases": []
+    },
+    {
+     "name": "Acapulco",
+     "aliases": []
+    },
+    {
+     "name": "Colón",
+     "aliases": []
+    },
+    {
+     "name": "Cartagena",
+     "aliases": []
+    },
+    {
+     "name": "Santos",
+     "aliases": []
+    },
+    {
+     "name": "Rio de Janeiro",
+     "aliases": [
+      "Rio"
+     ]
+    },
+    {
+     "name": "Buenos Aires",
+     "aliases": []
+    },
+    {
+     "name": "Montevideo",
+     "aliases": []
+    },
+    {
+     "name": "Callao",
+     "aliases": []
+    },
+    {
+     "name": "Guayaquil",
+     "aliases": []
+    },
+    {
+     "name": "Recife",
+     "aliases": []
+    },
+    {
+     "name": "Salvador",
+     "aliases": []
+    },
+    {
+     "name": "Fortaleza",
+     "aliases": []
+    },
+    {
+     "name": "Paranaguá",
+     "aliases": []
+    },
+    {
+     "name": "Havana",
+     "aliases": [
+      "La Habana"
+     ]
+    },
+    {
+     "name": "Kingston",
+     "aliases": []
+    },
+    {
+     "name": "Port of Spain",
+     "aliases": []
+    },
+    {
+     "name": "Bridgetown",
+     "aliases": []
+    },
+    {
+     "name": "Nassau",
+     "aliases": []
+    },
+    {
+     "name": "Melbourne",
+     "aliases": []
+    },
+    {
+     "name": "Brisbane",
+     "aliases": []
+    },
+    {
+     "name": "Fremantle",
+     "aliases": []
+    },
+    {
+     "name": "Adelaide",
+     "aliases": []
+    },
+    {
+     "name": "Darwin",
+     "aliases": []
+    },
+    {
+     "name": "Hobart",
+     "aliases": []
+    },
+    {
+     "name": "Auckland",
+     "aliases": []
+    },
+    {
+     "name": "Wellington",
+     "aliases": []
+    },
+    {
+     "name": "Tauranga",
+     "aliases": []
+    },
+    {
+     "name": "Lyttelton",
+     "aliases": []
+    },
+    {
+     "name": "Port Moresby",
+     "aliases": []
+    },
+    {
+     "name": "Suva",
+     "aliases": []
+    },
+    {
+     "name": "Nouméa",
+     "aliases": []
+    },
+    {
+     "name": "Papeete",
+     "aliases": []
+    },
+    {
+     "name": "Honolulu",
+     "aliases": []
+    },
+    {
+     "name": "Nagoya",
+     "aliases": []
+    },
+    {
+     "name": "Hakodate",
+     "aliases": []
+    },
+    {
+     "name": "Nagasaki",
+     "aliases": []
+    },
+    {
+     "name": "Incheon",
+     "aliases": [
+      "Inchon"
+     ]
+    },
+    {
+     "name": "Ulsan",
+     "aliases": []
+    },
+    {
+     "name": "Haiphong",
+     "aliases": []
+    },
+    {
+     "name": "Ho Chi Minh City",
+     "aliases": [
+      "Saigon"
+     ]
+    },
+    {
+     "name": "Da Nang",
+     "aliases": []
+    },
+    {
+     "name": "Bangkok",
+     "aliases": []
+    },
+    {
+     "name": "Laem Chabang",
+     "aliases": []
+    },
+    {
+     "name": "Sihanoukville",
+     "aliases": []
+    },
+    {
+     "name": "Yangon",
+     "aliases": [
+      "Rangoon"
+     ]
+    },
+    {
+     "name": "Chittagong",
+     "aliases": [
+      "Chattogram"
+     ]
+    },
+    {
+     "name": "Visakhapatnam",
+     "aliases": [
+      "Vizag"
+     ]
+    },
+    {
+     "name": "Mangalore",
+     "aliases": [
+      "Mangaluru"
+     ]
+    },
+    {
+     "name": "Kandla",
+     "aliases": []
+    },
+    {
+     "name": "Mundra",
+     "aliases": []
+    },
+    {
+     "name": "Gwadar",
+     "aliases": []
+    },
+    {
+     "name": "Bandar Abbas",
+     "aliases": []
+    },
+    {
+     "name": "Basra",
+     "aliases": []
+    },
+    {
+     "name": "Kuwait City",
+     "aliases": []
+    },
+    {
+     "name": "Manama",
+     "aliases": []
+    },
+    {
+     "name": "Sharjah",
+     "aliases": []
+    },
+    {
+     "name": "Fujairah",
+     "aliases": []
+    },
+    {
+     "name": "Salalah",
+     "aliases": []
+    },
+    {
+     "name": "Hodeidah",
+     "aliases": []
+    },
+    {
+     "name": "Aqaba",
+     "aliases": []
+    },
+    {
+     "name": "Eilat",
+     "aliases": []
+    },
+    {
+     "name": "Ashdod",
+     "aliases": []
+    },
+    {
+     "name": "Limassol",
+     "aliases": []
+    },
+    {
+     "name": "Larnaca",
+     "aliases": []
+    },
+    {
+     "name": "Izmir",
+     "aliases": [
+      "Smyrna"
+     ]
+    },
+    {
+     "name": "Mersin",
+     "aliases": []
+    },
+    {
+     "name": "Trabzon",
+     "aliases": []
+    },
+    {
+     "name": "Samsun",
+     "aliases": []
+    },
+    {
+     "name": "Batumi",
+     "aliases": []
+    },
+    {
+     "name": "Poti",
+     "aliases": []
+    },
+    {
+     "name": "Burgas",
+     "aliases": []
+    },
+    {
+     "name": "Koper",
+     "aliases": []
+    },
+    {
+     "name": "Ancona",
+     "aliases": []
+    },
+    {
+     "name": "Bari",
+     "aliases": []
+    },
+    {
+     "name": "Brindisi",
+     "aliases": []
+    },
+    {
+     "name": "Taranto",
+     "aliases": []
+    },
+    {
+     "name": "Palermo",
+     "aliases": []
+    },
+    {
+     "name": "Catania",
+     "aliases": []
+    },
+    {
+     "name": "Messina",
+     "aliases": []
+    },
+    {
+     "name": "Cagliari",
+     "aliases": []
+    },
+    {
+     "name": "La Spezia",
+     "aliases": []
+    },
+    {
+     "name": "Livorno",
+     "aliases": [
+      "Leghorn"
+     ]
+    },
+    {
+     "name": "Civitavecchia",
+     "aliases": []
+    },
+    {
+     "name": "Gioia Tauro",
+     "aliases": []
+    },
+    {
+     "name": "Ravenna",
+     "aliases": []
+    },
+    {
+     "name": "Patras",
+     "aliases": []
+    },
+    {
+     "name": "Heraklion",
+     "aliases": []
+    },
+    {
+     "name": "Rhodes",
+     "aliases": []
+    },
+    {
+     "name": "Corfu",
+     "aliases": []
+    },
+    {
+     "name": "Tarragona",
+     "aliases": []
+    },
+    {
+     "name": "Alicante",
+     "aliases": []
+    },
+    {
+     "name": "Palma",
+     "aliases": []
+    },
+    {
+     "name": "Las Palmas",
+     "aliases": []
+    },
+    {
+     "name": "Santa Cruz de Tenerife",
+     "aliases": []
+    },
+    {
+     "name": "Funchal",
+     "aliases": []
+    },
+    {
+     "name": "Setúbal",
+     "aliases": []
+    },
+    {
+     "name": "Leixões",
+     "aliases": []
+    },
+    {
+     "name": "Porto",
+     "aliases": []
+    },
+    {
+     "name": "Rouen",
+     "aliases": []
+    },
+    {
+     "name": "La Rochelle",
+     "aliases": []
+    },
+    {
+     "name": "Toulon",
+     "aliases": []
+    },
+    {
+     "name": "Nice",
+     "aliases": []
+    },
+    {
+     "name": "Ghent",
+     "aliases": [
+      "Gent"
+     ]
+    },
+    {
+     "name": "Zeebrugge",
+     "aliases": []
+    },
+    {
+     "name": "Ostend",
+     "aliases": [
+      "Oostende"
+     ]
+    },
+    {
+     "name": "Vlissingen",
+     "aliases": [
+      "Flushing"
+     ]
+    },
+    {
+     "name": "Amsterdam",
+     "aliases": []
+    },
+    {
+     "name": "Esbjerg",
+     "aliases": []
+    },
+    {
+     "name": "Aarhus",
+     "aliases": [
+      "Århus"
+     ]
+    },
+    {
+     "name": "Aalborg",
+     "aliases": []
+    },
+    {
+     "name": "Trondheim",
+     "aliases": []
+    },
+    {
+     "name": "Stavanger",
+     "aliases": []
+    },
+    {
+     "name": "Tromsø",
+     "aliases": [
+      "Tromso"
+     ]
+    },
+    {
+     "name": "Narvik",
+     "aliases": []
+    },
+    {
+     "name": "Reykjavik",
+     "aliases": []
+    },
+    {
+     "name": "Turku",
+     "aliases": []
+    },
+    {
+     "name": "Ventspils",
+     "aliases": []
+    },
+    {
+     "name": "Liepāja",
+     "aliases": []
+    },
+    {
+     "name": "Pärnu",
+     "aliases": []
+    },
+    {
+     "name": "Kaliningrad",
+     "aliases": [
+      "Königsberg"
+     ]
+    },
+    {
+     "name": "Vyborg",
+     "aliases": []
+    },
+    {
+     "name": "Astrakhan",
+     "aliases": []
+    },
+    {
+     "name": "Baku",
+     "aliases": []
+    },
+    {
+     "name": "Aktau",
+     "aliases": []
+    },
+    {
+     "name": "Kotor",
+     "aliases": []
+    },
+    {
+     "name": "Bar",
+     "aliases": []
+    },
+    {
+     "name": "Durrës",
+     "aliases": []
+    },
+    {
+     "name": "Vlorë",
+     "aliases": []
+    },
+    {
+     "name": "Saranda",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a shrub, houseplant or garden plant",
+   "category": "Nature",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Rose",
+      "aliases": [
+       "Roses"
+      ]
+     },
+     {
+      "name": "Hydrangea",
+      "aliases": [
+       "Hortensia"
+      ]
+     },
+     {
+      "name": "Lavender",
+      "aliases": []
+     },
+     {
+      "name": "Fern",
+      "aliases": [
+       "Ferns"
+      ]
+     },
+     {
+      "name": "Cactus",
+      "aliases": [
+       "Cacti"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Aloe Vera",
+      "aliases": [
+       "Aloe"
+      ]
+     },
+     {
+      "name": "Spider Plant",
+      "aliases": [
+       "Airplane Plant"
+      ]
+     },
+     {
+      "name": "Rubber Plant",
+      "aliases": [
+       "Rubber Tree",
+       "Ficus Elastica"
+      ]
+     },
+     {
+      "name": "Peace Lily",
+      "aliases": [
+       "Spathiphyllum"
+      ]
+     },
+     {
+      "name": "Orchid",
+      "aliases": [
+       "Orchids",
+       "Phalaenopsis",
+       "Moth Orchid"
+      ]
+     },
+     {
+      "name": "Ivy",
+      "aliases": [
+       "English Ivy"
+      ]
+     },
+     {
+      "name": "Monstera",
+      "aliases": [
+       "Swiss Cheese Plant"
+      ]
+     },
+     {
+      "name": "Snake Plant",
+      "aliases": [
+       "Mother-in-Law's Tongue",
+       "Sansevieria"
+      ]
+     },
+     {
+      "name": "Jade Plant",
+      "aliases": [
+       "Money Plant",
+       "Money Tree"
+      ]
+     },
+     {
+      "name": "Geranium",
+      "aliases": [
+       "Pelargonium"
+      ]
+     },
+     {
+      "name": "Begonia",
+      "aliases": []
+     },
+     {
+      "name": "Azalea",
+      "aliases": []
+     },
+     {
+      "name": "Rhododendron",
+      "aliases": []
+     },
+     {
+      "name": "Camellia",
+      "aliases": []
+     },
+     {
+      "name": "Hibiscus",
+      "aliases": []
+     },
+     {
+      "name": "Fuchsia",
+      "aliases": []
+     },
+     {
+      "name": "Lilac",
+      "aliases": [
+       "Syringa"
+      ]
+     },
+     {
+      "name": "Jasmine",
+      "aliases": [
+       "Jasmin"
+      ]
+     },
+     {
+      "name": "Honeysuckle",
+      "aliases": []
+     },
+     {
+      "name": "Clematis",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Wisteria",
+      "aliases": []
+     },
+     {
+      "name": "Boxwood",
+      "aliases": [
+       "Box",
+       "Buxus"
+      ]
+     },
+     {
+      "name": "Holly",
+      "aliases": []
+     },
+     {
+      "name": "Bamboo",
+      "aliases": []
+     },
+     {
+      "name": "Hosta",
+      "aliases": [
+       "Plantain Lily"
+      ]
+     },
+     {
+      "name": "Peony",
+      "aliases": [
+       "Paeony"
+      ]
+     },
+     {
+      "name": "Delphinium",
+      "aliases": [
+       "Larkspur"
+      ]
+     },
+     {
+      "name": "Foxglove",
+      "aliases": [
+       "Digitalis"
+      ]
+     },
+     {
+      "name": "Hollyhock",
+      "aliases": []
+     },
+     {
+      "name": "Lupin",
+      "aliases": [
+       "Lupine"
+      ]
+     },
+     {
+      "name": "Daylily",
+      "aliases": [
+       "Hemerocallis"
+      ]
+     },
+     {
+      "name": "Iris",
+      "aliases": []
+     },
+     {
+      "name": "Phlox",
+      "aliases": []
+     },
+     {
+      "name": "Salvia",
+      "aliases": [
+       "Sage"
+      ]
+     },
+     {
+      "name": "Echinacea",
+      "aliases": [
+       "Coneflower"
+      ]
+     },
+     {
+      "name": "Rudbeckia",
+      "aliases": [
+       "Black-Eyed Susan"
+      ]
+     },
+     {
+      "name": "Sedum",
+      "aliases": [
+       "Stonecrop"
+      ]
+     },
+     {
+      "name": "Verbena",
+      "aliases": []
+     },
+     {
+      "name": "Petunia",
+      "aliases": []
+     },
+     {
+      "name": "Pansy",
+      "aliases": [
+       "Viola"
+      ]
+     },
+     {
+      "name": "Primrose",
+      "aliases": [
+       "Primula"
+      ]
+     },
+     {
+      "name": "Marigold",
+      "aliases": [
+       "Tagetes"
+      ]
+     },
+     {
+      "name": "Zinnia",
+      "aliases": []
+     },
+     {
+      "name": "Cosmos",
+      "aliases": []
+     },
+     {
+      "name": "Snapdragon",
+      "aliases": [
+       "Antirrhinum"
+      ]
+     },
+     {
+      "name": "Sweet Pea",
+      "aliases": []
+     },
+     {
+      "name": "Nasturtium",
+      "aliases": []
+     },
+     {
+      "name": "Impatiens",
+      "aliases": [
+       "Busy Lizzie"
+      ]
+     },
+     {
+      "name": "Lobelia",
+      "aliases": []
+     },
+     {
+      "name": "Alyssum",
+      "aliases": []
+     },
+     {
+      "name": "Aster",
+      "aliases": []
+     },
+     {
+      "name": "Chrysanthemum",
+      "aliases": [
+       "Mum"
+      ]
+     },
+     {
+      "name": "Dahlia",
+      "aliases": []
+     },
+     {
+      "name": "Gladiolus",
+      "aliases": [
+       "Gladioli"
+      ]
+     },
+     {
+      "name": "Lily",
+      "aliases": [
+       "Lilies"
+      ]
+     },
+     {
+      "name": "Canna",
+      "aliases": [
+       "Canna Lily"
+      ]
+     },
+     {
+      "name": "Agapanthus",
+      "aliases": [
+       "African Lily"
+      ]
+     },
+     {
+      "name": "Bleeding Heart",
+      "aliases": [
+       "Dicentra"
+      ]
+     },
+     {
+      "name": "Columbine",
+      "aliases": [
+       "Aquilegia"
+      ]
+     },
+     {
+      "name": "Forget-Me-Not",
+      "aliases": [
+       "Myosotis"
+      ]
+     },
+     {
+      "name": "Hellebore",
+      "aliases": [
+       "Christmas Rose",
+       "Lenten Rose"
+      ]
+     },
+     {
+      "name": "Heuchera",
+      "aliases": [
+       "Coral Bells"
+      ]
+     },
+     {
+      "name": "Astilbe",
+      "aliases": []
+     },
+     {
+      "name": "Bergenia",
+      "aliases": [
+       "Elephant's Ears"
+      ]
+     },
+     {
+      "name": "Lady's Mantle",
+      "aliases": [
+       "Alchemilla"
+      ]
+     },
+     {
+      "name": "Geum",
+      "aliases": []
+     },
+     {
+      "name": "Penstemon",
+      "aliases": []
+     },
+     {
+      "name": "Veronica",
+      "aliases": [
+       "Speedwell"
+      ]
+     },
+     {
+      "name": "Campanula",
+      "aliases": [
+       "Bellflower"
+      ]
+     },
+     {
+      "name": "Achillea",
+      "aliases": [
+       "Yarrow"
+      ]
+     },
+     {
+      "name": "Allium",
+      "aliases": []
+     },
+     {
+      "name": "Catmint",
+      "aliases": [
+       "Nepeta"
+      ]
+     },
+     {
+      "name": "Lamb's Ear",
+      "aliases": [
+       "Stachys"
+      ]
+     },
+     {
+      "name": "Monarda",
+      "aliases": [
+       "Bee Balm"
+      ]
+     },
+     {
+      "name": "Buddleia",
+      "aliases": [
+       "Butterfly Bush",
+       "Buddleja"
+      ]
+     },
+     {
+      "name": "Forsythia",
+      "aliases": []
+     },
+     {
+      "name": "Weigela",
+      "aliases": []
+     },
+     {
+      "name": "Spiraea",
+      "aliases": [
+       "Spirea"
+      ]
+     },
+     {
+      "name": "Viburnum",
+      "aliases": []
+     },
+     {
+      "name": "Escallonia",
+      "aliases": []
+     },
+     {
+      "name": "Hebe",
+      "aliases": []
+     },
+     {
+      "name": "Pieris",
+      "aliases": []
+     },
+     {
+      "name": "Photinia",
+      "aliases": [
+       "Red Robin"
+      ]
+     },
+     {
+      "name": "Skimmia",
+      "aliases": []
+     },
+     {
+      "name": "Mahonia",
+      "aliases": []
+     },
+     {
+      "name": "Cotoneaster",
+      "aliases": []
+     },
+     {
+      "name": "Pyracantha",
+      "aliases": [
+       "Firethorn"
+      ]
+     },
+     {
+      "name": "Berberis",
+      "aliases": [
+       "Barberry"
+      ]
+     },
+     {
+      "name": "Ceanothus",
+      "aliases": [
+       "California Lilac"
+      ]
+     },
+     {
+      "name": "Cistus",
+      "aliases": [
+       "Rock Rose"
+      ]
+     },
+     {
+      "name": "Euonymus",
+      "aliases": [
+       "Spindle"
+      ]
+     },
+     {
+      "name": "Elderberry",
+      "aliases": [
+       "Sambucus"
+      ]
+     },
+     {
+      "name": "Dogwood",
+      "aliases": [
+       "Cornus"
+      ]
+     },
+     {
+      "name": "Magnolia",
+      "aliases": []
+     },
+     {
+      "name": "Laurel",
+      "aliases": [
+       "Bay Laurel"
+      ]
+     },
+     {
+      "name": "Privet",
+      "aliases": [
+       "Ligustrum"
+      ]
+     },
+     {
+      "name": "Yew",
+      "aliases": [
+       "Taxus"
+      ]
+     },
+     {
+      "name": "Juniper",
+      "aliases": []
+     },
+     {
+      "name": "Thuja",
+      "aliases": [
+       "Arborvitae"
+      ]
+     },
+     {
+      "name": "Leylandii",
+      "aliases": [
+       "Leyland Cypress"
+      ]
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Venus Flytrap",
+      "aliases": [
+       "Dionaea"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Calathea",
+     "aliases": [
+      "Prayer Plant"
+     ]
+    },
+    "pearlBlurb": "Calathea, the prayer plant, raises its patterned leaves at night as if folding them in prayer.",
+    "validityRule": "Any shrub, houseplant, herbaceous perennial or other plant commonly grown in gardens or homes."
+   },
+   "deepCuts": [
+    {
+     "name": "Pittosporum",
+     "aliases": []
+    },
+    {
+     "name": "Choisya",
+     "aliases": [
+      "Mexican Orange Blossom"
+     ]
+    },
+    {
+     "name": "Daphne",
+     "aliases": []
+    },
+    {
+     "name": "Fatsia",
+     "aliases": [
+      "Fatsia Japonica",
+      "Japanese Aralia"
+     ]
+    },
+    {
+     "name": "Gardenia",
+     "aliases": []
+    },
+    {
+     "name": "Oleander",
+     "aliases": []
+    },
+    {
+     "name": "Bougainvillea",
+     "aliases": []
+    },
+    {
+     "name": "Lantana",
+     "aliases": []
+    },
+    {
+     "name": "Plumbago",
+     "aliases": []
+    },
+    {
+     "name": "Abutilon",
+     "aliases": [
+      "Flowering Maple"
+     ]
+    },
+    {
+     "name": "Poinsettia",
+     "aliases": [
+      "Christmas Star"
+     ]
+    },
+    {
+     "name": "Amaryllis",
+     "aliases": [
+      "Hippeastrum"
+     ]
+    },
+    {
+     "name": "Cyclamen",
+     "aliases": []
+    },
+    {
+     "name": "African Violet",
+     "aliases": [
+      "Saintpaulia"
+     ]
+    },
+    {
+     "name": "Kalanchoe",
+     "aliases": []
+    },
+    {
+     "name": "Anthurium",
+     "aliases": [
+      "Flamingo Flower"
+     ]
+    },
+    {
+     "name": "Philodendron",
+     "aliases": []
+    },
+    {
+     "name": "Pothos",
+     "aliases": [
+      "Devil's Ivy",
+      "Epipremnum"
+     ]
+    },
+    {
+     "name": "Dracaena",
+     "aliases": [
+      "Dragon Tree"
+     ]
+    },
+    {
+     "name": "Yucca",
+     "aliases": []
+    },
+    {
+     "name": "Palm",
+     "aliases": [
+      "Palm Tree",
+      "Kentia Palm"
+     ]
+    },
+    {
+     "name": "Areca Palm",
+     "aliases": [
+      "Butterfly Palm"
+     ]
+    },
+    {
+     "name": "Parlour Palm",
+     "aliases": [
+      "Chamaedorea"
+     ]
+    },
+    {
+     "name": "Ficus",
+     "aliases": [
+      "Fig Tree",
+      "Weeping Fig",
+      "Ficus Benjamina"
+     ]
+    },
+    {
+     "name": "Fiddle Leaf Fig",
+     "aliases": [
+      "Ficus Lyrata"
+     ]
+    },
+    {
+     "name": "Zebra Plant",
+     "aliases": [
+      "Aphelandra"
+     ]
+    },
+    {
+     "name": "Croton",
+     "aliases": [
+      "Codiaeum"
+     ]
+    },
+    {
+     "name": "Dieffenbachia",
+     "aliases": [
+      "Dumb Cane"
+     ]
+    },
+    {
+     "name": "Aglaonema",
+     "aliases": [
+      "Chinese Evergreen"
+     ]
+    },
+    {
+     "name": "Peperomia",
+     "aliases": [
+      "Radiator Plant"
+     ]
+    },
+    {
+     "name": "Pilea",
+     "aliases": [
+      "Chinese Money Plant",
+      "Pilea Peperomioides"
+     ]
+    },
+    {
+     "name": "ZZ Plant",
+     "aliases": [
+      "Zamioculcas",
+      "Zanzibar Gem"
+     ]
+    },
+    {
+     "name": "Boston Fern",
+     "aliases": [
+      "Nephrolepis"
+     ]
+    },
+    {
+     "name": "Maidenhair Fern",
+     "aliases": [
+      "Adiantum"
+     ]
+    },
+    {
+     "name": "Bird's Nest Fern",
+     "aliases": [
+      "Asplenium"
+     ]
+    },
+    {
+     "name": "Staghorn Fern",
+     "aliases": [
+      "Platycerium"
+     ]
+    },
+    {
+     "name": "String of Pearls",
+     "aliases": [
+      "Senecio Rowleyanus"
+     ]
+    },
+    {
+     "name": "Burro's Tail",
+     "aliases": [
+      "Donkey's Tail",
+      "Sedum Morganianum"
+     ]
+    },
+    {
+     "name": "Echeveria",
+     "aliases": []
+    },
+    {
+     "name": "Haworthia",
+     "aliases": [
+      "Zebra Cactus"
+     ]
+    },
+    {
+     "name": "Christmas Cactus",
+     "aliases": [
+      "Schlumbergera"
+     ]
+    },
+    {
+     "name": "Easter Cactus",
+     "aliases": []
+    },
+    {
+     "name": "Prickly Pear",
+     "aliases": [
+      "Opuntia"
+     ]
+    },
+    {
+     "name": "Barrel Cactus",
+     "aliases": []
+    },
+    {
+     "name": "Agave",
+     "aliases": [
+      "Century Plant"
+     ]
+    },
+    {
+     "name": "Sempervivum",
+     "aliases": [
+      "Houseleek",
+      "Hens and Chicks"
+     ]
+    },
+    {
+     "name": "Lithops",
+     "aliases": [
+      "Living Stones"
+     ]
+    },
+    {
+     "name": "Crassula",
+     "aliases": [
+      "Crassula Ovata"
+     ]
+    },
+    {
+     "name": "Hoya",
+     "aliases": [
+      "Wax Plant"
+     ]
+    },
+    {
+     "name": "Tradescantia",
+     "aliases": [
+      "Wandering Jew",
+      "Inch Plant"
+     ]
+    },
+    {
+     "name": "Chlorophytum",
+     "aliases": [
+      "Spider Ivy"
+     ]
+    },
+    {
+     "name": "Cast Iron Plant",
+     "aliases": [
+      "Aspidistra"
+     ]
+    },
+    {
+     "name": "Bromeliad",
+     "aliases": [
+      "Bromelia",
+      "Guzmania"
+     ]
+    },
+    {
+     "name": "Air Plant",
+     "aliases": [
+      "Tillandsia"
+     ]
+    },
+    {
+     "name": "Pitcher Plant",
+     "aliases": [
+      "Nepenthes"
+     ]
+    },
+    {
+     "name": "Sundew",
+     "aliases": [
+      "Drosera"
+     ]
+    },
+    {
+     "name": "Gerbera",
+     "aliases": [
+      "Gerber Daisy"
+     ]
+    },
+    {
+     "name": "African Daisy",
+     "aliases": [
+      "Osteospermum"
+     ]
+    },
+    {
+     "name": "Shasta Daisy",
+     "aliases": [
+      "Leucanthemum"
+     ]
+    },
+    {
+     "name": "Gaillardia",
+     "aliases": [
+      "Blanket Flower"
+     ]
+    },
+    {
+     "name": "Coreopsis",
+     "aliases": [
+      "Tickseed"
+     ]
+    },
+    {
+     "name": "Helenium",
+     "aliases": [
+      "Sneezeweed"
+     ]
+    },
+    {
+     "name": "Liatris",
+     "aliases": [
+      "Blazing Star"
+     ]
+    },
+    {
+     "name": "Eryngium",
+     "aliases": [
+      "Sea Holly"
+     ]
+    },
+    {
+     "name": "Gypsophila",
+     "aliases": [
+      "Baby's Breath"
+     ]
+    },
+    {
+     "name": "Nigella",
+     "aliases": [
+      "Love-in-a-Mist"
+     ]
+    },
+    {
+     "name": "Cornflower",
+     "aliases": [
+      "Centaurea"
+     ]
+    },
+    {
+     "name": "Poppy",
+     "aliases": [
+      "Papaver"
+     ]
+    },
+    {
+     "name": "California Poppy",
+     "aliases": [
+      "Eschscholzia"
+     ]
+    },
+    {
+     "name": "Sunflower",
+     "aliases": [
+      "Helianthus"
+     ]
+    },
+    {
+     "name": "Tulip",
+     "aliases": [
+      "Tulips"
+     ]
+    },
+    {
+     "name": "Daffodil",
+     "aliases": [
+      "Narcissus",
+      "Jonquil"
+     ]
+    },
+    {
+     "name": "Hyacinth",
+     "aliases": []
+    },
+    {
+     "name": "Crocus",
+     "aliases": []
+    },
+    {
+     "name": "Snowdrop",
+     "aliases": [
+      "Galanthus"
+     ]
+    },
+    {
+     "name": "Bluebell",
+     "aliases": [
+      "Hyacinthoides"
+     ]
+    },
+    {
+     "name": "Anemone",
+     "aliases": [
+      "Windflower"
+     ]
+    },
+    {
+     "name": "Ranunculus",
+     "aliases": [
+      "Buttercup"
+     ]
+    },
+    {
+     "name": "Freesia",
+     "aliases": []
+    },
+    {
+     "name": "Fritillary",
+     "aliases": [
+      "Fritillaria"
+     ]
+    },
+    {
+     "name": "Muscari",
+     "aliases": [
+      "Grape Hyacinth"
+     ]
+    },
+    {
+     "name": "Scilla",
+     "aliases": [
+      "Squill"
+     ]
+    },
+    {
+     "name": "Winter Aconite",
+     "aliases": [
+      "Eranthis"
+     ]
+    },
+    {
+     "name": "Chionodoxa",
+     "aliases": [
+      "Glory of the Snow"
+     ]
+    },
+    {
+     "name": "Crocosmia",
+     "aliases": [
+      "Montbretia"
+     ]
+    },
+    {
+     "name": "Kniphofia",
+     "aliases": [
+      "Red Hot Poker",
+      "Torch Lily"
+     ]
+    },
+    {
+     "name": "Rodgersia",
+     "aliases": []
+    },
+    {
+     "name": "Ligularia",
+     "aliases": []
+    },
+    {
+     "name": "Persicaria",
+     "aliases": [
+      "Knotweed"
+     ]
+    },
+    {
+     "name": "Polygonatum",
+     "aliases": [
+      "Solomon's Seal"
+     ]
+    },
+    {
+     "name": "Brunnera",
+     "aliases": [
+      "Siberian Bugloss"
+     ]
+    },
+    {
+     "name": "Pulmonaria",
+     "aliases": [
+      "Lungwort"
+     ]
+    },
+    {
+     "name": "Epimedium",
+     "aliases": [
+      "Barrenwort"
+     ]
+    },
+    {
+     "name": "Vinca",
+     "aliases": [
+      "Periwinkle"
+     ]
+    },
+    {
+     "name": "Pachysandra",
+     "aliases": []
+    },
+    {
+     "name": "Ajuga",
+     "aliases": [
+      "Bugle"
+     ]
+    },
+    {
+     "name": "Thyme",
+     "aliases": [
+      "Thymus"
+     ]
+    },
+    {
+     "name": "Creeping Jenny",
+     "aliases": [
+      "Lysimachia"
+     ]
+    },
+    {
+     "name": "Aubrieta",
+     "aliases": []
+    },
+    {
+     "name": "Candytuft",
+     "aliases": [
+      "Iberis"
+     ]
+    },
+    {
+     "name": "Saxifrage",
+     "aliases": [
+      "Saxifraga"
+     ]
+    },
+    {
+     "name": "Armeria",
+     "aliases": [
+      "Thrift",
+      "Sea Thrift"
+     ]
+    },
+    {
+     "name": "Gentian",
+     "aliases": [
+      "Gentiana"
+     ]
+    },
+    {
+     "name": "Edelweiss",
+     "aliases": [
+      "Leontopodium"
+     ]
+    },
+    {
+     "name": "Oregano",
+     "aliases": [
+      "Origanum"
+     ]
+    },
+    {
+     "name": "Mint",
+     "aliases": [
+      "Mentha"
+     ]
+    },
+    {
+     "name": "Rosemary",
+     "aliases": []
+    },
+    {
+     "name": "Cordyline",
+     "aliases": [
+      "Cabbage Palm"
+     ]
+    },
+    {
+     "name": "Phormium",
+     "aliases": [
+      "New Zealand Flax"
+     ]
+    },
+    {
+     "name": "Pampas Grass",
+     "aliases": [
+      "Cortaderia"
+     ]
+    },
+    {
+     "name": "Miscanthus",
+     "aliases": [
+      "Chinese Silver Grass"
+     ]
+    },
+    {
+     "name": "Pennisetum",
+     "aliases": [
+      "Fountain Grass"
+     ]
+    },
+    {
+     "name": "Stipa",
+     "aliases": [
+      "Feather Grass"
+     ]
+    },
+    {
+     "name": "Carex",
+     "aliases": [
+      "Sedge"
+     ]
+    },
+    {
+     "name": "Acanthus",
+     "aliases": [
+      "Bear's Breeches"
+     ]
+    },
+    {
+     "name": "Hardy Geranium",
+     "aliases": [
+      "Cranesbill"
+     ]
+    },
+    {
+     "name": "Japanese Maple",
+     "aliases": [
+      "Acer Palmatum"
+     ]
+    },
+    {
+     "name": "Sumac",
+     "aliases": [
+      "Rhus"
+     ]
+    },
+    {
+     "name": "Smoke Bush",
+     "aliases": [
+      "Cotinus"
+     ]
+    },
+    {
+     "name": "Hawthorn",
+     "aliases": [
+      "Crataegus"
+     ]
+    },
+    {
+     "name": "Rowan",
+     "aliases": [
+      "Mountain Ash"
+     ]
+    },
+    {
+     "name": "Witch Hazel",
+     "aliases": [
+      "Hamamelis"
+     ]
+    },
+    {
+     "name": "Sarcococca",
+     "aliases": [
+      "Christmas Box",
+      "Sweet Box"
+     ]
+    },
+    {
+     "name": "Kerria",
+     "aliases": []
+    },
+    {
+     "name": "Philadelphus",
+     "aliases": [
+      "Mock Orange"
+     ]
+    },
+    {
+     "name": "Deutzia",
+     "aliases": []
+    },
+    {
+     "name": "Potentilla",
+     "aliases": [
+      "Cinquefoil"
+     ]
+    },
+    {
+     "name": "Hypericum",
+     "aliases": [
+      "St John's Wort"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Name a sporting event, race or tournament",
+   "category": "Sport",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Olympic Games",
+      "aliases": [
+       "Olympics",
+       "Olympic"
+      ]
+     },
+     {
+      "name": "World Cup",
+      "aliases": [
+       "FIFA World Cup",
+       "Football World Cup"
+      ]
+     },
+     {
+      "name": "Wimbledon",
+      "aliases": [
+       "The Championships"
+      ]
+     },
+     {
+      "name": "Super Bowl",
+      "aliases": []
+     },
+     {
+      "name": "Tour de France",
+      "aliases": []
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Grand National",
+      "aliases": []
+     },
+     {
+      "name": "Boston Marathon",
+      "aliases": []
+     },
+     {
+      "name": "US Open",
+      "aliases": []
+     },
+     {
+      "name": "Australian Open",
+      "aliases": []
+     },
+     {
+      "name": "French Open",
+      "aliases": [
+       "Roland Garros"
+      ]
+     },
+     {
+      "name": "Masters",
+      "aliases": [
+       "Masters Tournament",
+       "Augusta Masters"
+      ]
+     },
+     {
+      "name": "Ryder Cup",
+      "aliases": []
+     },
+     {
+      "name": "FA Cup",
+      "aliases": []
+     },
+     {
+      "name": "Champions League",
+      "aliases": [
+       "UEFA Champions League"
+      ]
+     },
+     {
+      "name": "Premier League",
+      "aliases": []
+     },
+     {
+      "name": "Six Nations",
+      "aliases": [
+       "Six Nations Championship"
+      ]
+     },
+     {
+      "name": "Rugby World Cup",
+      "aliases": []
+     },
+     {
+      "name": "Cricket World Cup",
+      "aliases": []
+     },
+     {
+      "name": "The Ashes",
+      "aliases": []
+     },
+     {
+      "name": "Formula 1",
+      "aliases": [
+       "Formula One",
+       "F1",
+       "Grand Prix"
+      ]
+     },
+     {
+      "name": "Monaco Grand Prix",
+      "aliases": [
+       "Monaco GP"
+      ]
+     },
+     {
+      "name": "Indianapolis 500",
+      "aliases": [
+       "Indy 500"
+      ]
+     },
+     {
+      "name": "Daytona 500",
+      "aliases": []
+     },
+     {
+      "name": "Le Mans",
+      "aliases": [
+       "24 Hours of Le Mans"
+      ]
+     },
+     {
+      "name": "Isle of Man TT",
+      "aliases": [
+       "TT Races",
+       "Tourist Trophy"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "Boat Race",
+      "aliases": [
+       "Oxford Cambridge Boat Race"
+      ]
+     },
+     {
+      "name": "Henley Royal Regatta",
+      "aliases": [
+       "Henley Regatta"
+      ]
+     },
+     {
+      "name": "America's Cup",
+      "aliases": []
+     },
+     {
+      "name": "Commonwealth Games",
+      "aliases": []
+     },
+     {
+      "name": "Paralympics",
+      "aliases": [
+       "Paralympic Games"
+      ]
+     },
+     {
+      "name": "Asian Games",
+      "aliases": []
+     },
+     {
+      "name": "Pan American Games",
+      "aliases": []
+     },
+     {
+      "name": "Winter Olympics",
+      "aliases": []
+     },
+     {
+      "name": "Tour de Suisse",
+      "aliases": []
+     },
+     {
+      "name": "Giro d'Italia",
+      "aliases": [
+       "Giro"
+      ]
+     },
+     {
+      "name": "Vuelta a España",
+      "aliases": [
+       "Vuelta"
+      ]
+     },
+     {
+      "name": "Paris-Roubaix",
+      "aliases": []
+     },
+     {
+      "name": "Milan-San Remo",
+      "aliases": []
+     },
+     {
+      "name": "Tour of Flanders",
+      "aliases": [
+       "Ronde van Vlaanderen"
+      ]
+     },
+     {
+      "name": "Liège-Bastogne-Liège",
+      "aliases": []
+     },
+     {
+      "name": "London Marathon",
+      "aliases": []
+     },
+     {
+      "name": "New York City Marathon",
+      "aliases": [
+       "NYC Marathon"
+      ]
+     },
+     {
+      "name": "Berlin Marathon",
+      "aliases": []
+     },
+     {
+      "name": "Chicago Marathon",
+      "aliases": []
+     },
+     {
+      "name": "Tokyo Marathon",
+      "aliases": []
+     },
+     {
+      "name": "Comrades Marathon",
+      "aliases": [
+       "Comrades"
+      ]
+     },
+     {
+      "name": "Marathon des Sables",
+      "aliases": []
+     },
+     {
+      "name": "Ironman",
+      "aliases": [
+       "Ironman World Championship",
+       "Kona"
+      ]
+     },
+     {
+      "name": "Great North Run",
+      "aliases": []
+     },
+     {
+      "name": "Bay to Breakers",
+      "aliases": []
+     },
+     {
+      "name": "Diamond League",
+      "aliases": []
+     },
+     {
+      "name": "Melbourne Cup",
+      "aliases": [
+       "Cup Day"
+      ]
+     },
+     {
+      "name": "Kentucky Derby",
+      "aliases": [
+       "The Derby"
+      ]
+     },
+     {
+      "name": "Preakness Stakes",
+      "aliases": [
+       "Preakness"
+      ]
+     },
+     {
+      "name": "Belmont Stakes",
+      "aliases": [
+       "Belmont"
+      ]
+     },
+     {
+      "name": "Epsom Derby",
+      "aliases": []
+     },
+     {
+      "name": "Royal Ascot",
+      "aliases": [
+       "Ascot",
+       "Gold Cup"
+      ]
+     },
+     {
+      "name": "Cheltenham Festival",
+      "aliases": [
+       "Cheltenham Gold Cup"
+      ]
+     },
+     {
+      "name": "Prix de l'Arc de Triomphe",
+      "aliases": [
+       "Arc de Triomphe",
+       "Arc"
+      ]
+     },
+     {
+      "name": "Dubai World Cup",
+      "aliases": []
+     },
+     {
+      "name": "Breeders' Cup",
+      "aliases": []
+     },
+     {
+      "name": "Cox Plate",
+      "aliases": []
+     },
+     {
+      "name": "Caulfield Cup",
+      "aliases": []
+     },
+     {
+      "name": "King George VI Chase",
+      "aliases": [
+       "King George"
+      ]
+     },
+     {
+      "name": "NBA Finals",
+      "aliases": [
+       "NBA Championship"
+      ]
+     },
+     {
+      "name": "Stanley Cup",
+      "aliases": []
+     },
+     {
+      "name": "World Series",
+      "aliases": []
+     },
+     {
+      "name": "Stanley Cup Final",
+      "aliases": []
+     },
+     {
+      "name": "March Madness",
+      "aliases": [
+       "NCAA Tournament"
+      ]
+     },
+     {
+      "name": "Rose Bowl",
+      "aliases": []
+     },
+     {
+      "name": "Orange Bowl",
+      "aliases": []
+     },
+     {
+      "name": "Sugar Bowl",
+      "aliases": []
+     },
+     {
+      "name": "All-Star Game",
+      "aliases": []
+     },
+     {
+      "name": "Iditarod",
+      "aliases": []
+     },
+     {
+      "name": "Copa América",
+      "aliases": []
+     },
+     {
+      "name": "Africa Cup of Nations",
+      "aliases": [
+       "AFCON"
+      ]
+     },
+     {
+      "name": "Asian Cup",
+      "aliases": [
+       "AFC Asian Cup"
+      ]
+     },
+     {
+      "name": "Euros",
+      "aliases": [
+       "European Championship",
+       "UEFA Euro",
+       "Euro 2024"
+      ]
+     },
+     {
+      "name": "Europa League",
+      "aliases": [
+       "UEFA Europa League"
+      ]
+     },
+     {
+      "name": "Copa Libertadores",
+      "aliases": [
+       "Libertadores"
+      ]
+     },
+     {
+      "name": "Club World Cup",
+      "aliases": [
+       "FIFA Club World Cup"
+      ]
+     },
+     {
+      "name": "Women's World Cup",
+      "aliases": [
+       "FIFA Women's World Cup"
+      ]
+     },
+     {
+      "name": "Copa del Rey",
+      "aliases": []
+     },
+     {
+      "name": "DFB-Pokal",
+      "aliases": [
+       "German Cup"
+      ]
+     },
+     {
+      "name": "Coppa Italia",
+      "aliases": [
+       "Italian Cup"
+      ]
+     },
+     {
+      "name": "Coupe de France",
+      "aliases": [
+       "French Cup"
+      ]
+     },
+     {
+      "name": "Scottish Cup",
+      "aliases": []
+     },
+     {
+      "name": "League Cup",
+      "aliases": [
+       "Carabao Cup",
+       "EFL Cup"
+      ]
+     },
+     {
+      "name": "Community Shield",
+      "aliases": []
+     },
+     {
+      "name": "Supercopa",
+      "aliases": []
+     },
+     {
+      "name": "Serie A",
+      "aliases": []
+     },
+     {
+      "name": "La Liga",
+      "aliases": []
+     },
+     {
+      "name": "Bundesliga",
+      "aliases": []
+     },
+     {
+      "name": "Ligue 1",
+      "aliases": []
+     },
+     {
+      "name": "Eredivisie",
+      "aliases": []
+     },
+     {
+      "name": "Old Firm",
+      "aliases": [
+       "Old Firm Derby"
+      ]
+     },
+     {
+      "name": "El Clásico",
+      "aliases": []
+     },
+     {
+      "name": "Derby della Madonnina",
+      "aliases": [
+       "Milan Derby"
+      ]
+     },
+     {
+      "name": "Merseyside Derby",
+      "aliases": []
+     },
+     {
+      "name": "North London Derby",
+      "aliases": []
+     },
+     {
+      "name": "Manchester Derby",
+      "aliases": []
+     },
+     {
+      "name": "Super Rugby",
+      "aliases": []
+     },
+     {
+      "name": "Heineken Cup",
+      "aliases": [
+       "Champions Cup"
+      ]
+     },
+     {
+      "name": "Tri Nations",
+      "aliases": [
+       "Rugby Championship",
+       "Four Nations"
+      ]
+     },
+     {
+      "name": "British and Irish Lions Tour",
+      "aliases": [
+       "Lions Tour"
+      ]
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Dakar Rally",
+      "aliases": [
+       "Dakar"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Palio",
+     "aliases": [
+      "Palio di Siena",
+      "Siena Palio"
+     ]
+    },
+    "pearlBlurb": "The Palio di Siena is a bareback horse race run around a packed medieval square, with each rider representing one of the city's districts.",
+    "validityRule": "Any recurring sporting event, race, cup, tournament or championship."
+   },
+   "deepCuts": [
+    {
+     "name": "Calcutta Cup",
+     "aliases": []
+    },
+    {
+     "name": "Bledisloe Cup",
+     "aliases": []
+    },
+    {
+     "name": "Webb Ellis Cup",
+     "aliases": []
+    },
+    {
+     "name": "Currie Cup",
+     "aliases": []
+    },
+    {
+     "name": "Challenge Cup",
+     "aliases": []
+    },
+    {
+     "name": "Super League",
+     "aliases": []
+    },
+    {
+     "name": "State of Origin",
+     "aliases": []
+    },
+    {
+     "name": "NRL Grand Final",
+     "aliases": [
+      "Grand Final"
+     ]
+    },
+    {
+     "name": "AFL Grand Final",
+     "aliases": []
+    },
+    {
+     "name": "IPL",
+     "aliases": [
+      "Indian Premier League"
+     ]
+    },
+    {
+     "name": "Big Bash",
+     "aliases": [
+      "Big Bash League",
+      "BBL"
+     ]
+    },
+    {
+     "name": "T20 World Cup",
+     "aliases": []
+    },
+    {
+     "name": "Test Match",
+     "aliases": [
+      "Boxing Day Test"
+     ]
+    },
+    {
+     "name": "Lord's Test",
+     "aliases": []
+    },
+    {
+     "name": "Sheffield Shield",
+     "aliases": []
+    },
+    {
+     "name": "County Championship",
+     "aliases": []
+    },
+    {
+     "name": "Hundred",
+     "aliases": []
+    },
+    {
+     "name": "Davis Cup",
+     "aliases": []
+    },
+    {
+     "name": "Billie Jean King Cup",
+     "aliases": [
+      "Fed Cup"
+     ]
+    },
+    {
+     "name": "Laver Cup",
+     "aliases": []
+    },
+    {
+     "name": "ATP Finals",
+     "aliases": [
+      "Tour Finals"
+     ]
+    },
+    {
+     "name": "Queen's Club Championships",
+     "aliases": [
+      "Queen's"
+     ]
+    },
+    {
+     "name": "Indian Wells",
+     "aliases": [
+      "BNP Paribas Open"
+     ]
+    },
+    {
+     "name": "Miami Open",
+     "aliases": []
+    },
+    {
+     "name": "Monte-Carlo Masters",
+     "aliases": []
+    },
+    {
+     "name": "Italian Open",
+     "aliases": [
+      "Rome Masters"
+     ]
+    },
+    {
+     "name": "Madrid Open",
+     "aliases": []
+    },
+    {
+     "name": "Shanghai Masters",
+     "aliases": []
+    },
+    {
+     "name": "Open Championship",
+     "aliases": [
+      "The Open",
+      "British Open"
+     ]
+    },
+    {
+     "name": "PGA Championship",
+     "aliases": []
+    },
+    {
+     "name": "Players Championship",
+     "aliases": [
+      "The Players"
+     ]
+    },
+    {
+     "name": "Solheim Cup",
+     "aliases": []
+    },
+    {
+     "name": "Presidents Cup",
+     "aliases": []
+    },
+    {
+     "name": "Walker Cup",
+     "aliases": []
+    },
+    {
+     "name": "Dunhill Links",
+     "aliases": []
+    },
+    {
+     "name": "Monte Carlo Rally",
+     "aliases": []
+    },
+    {
+     "name": "Rally Finland",
+     "aliases": []
+    },
+    {
+     "name": "Safari Rally",
+     "aliases": []
+    },
+    {
+     "name": "Nürburgring 24 Hours",
+     "aliases": [
+      "Nurburgring 24"
+     ]
+    },
+    {
+     "name": "Bathurst 1000",
+     "aliases": [
+      "Bathurst"
+     ]
+    },
+    {
+     "name": "Spa 24 Hours",
+     "aliases": [
+      "Spa 24"
+     ]
+    },
+    {
+     "name": "Macau Grand Prix",
+     "aliases": []
+    },
+    {
+     "name": "Goodwood Festival of Speed",
+     "aliases": [
+      "Festival of Speed"
+     ]
+    },
+    {
+     "name": "Goodwood Revival",
+     "aliases": []
+    },
+    {
+     "name": "Pikes Peak",
+     "aliases": [
+      "Pikes Peak Hill Climb"
+     ]
+    },
+    {
+     "name": "Bonneville Speed Week",
+     "aliases": []
+    },
+    {
+     "name": "Bol d'Or",
+     "aliases": []
+    },
+    {
+     "name": "Moto GP",
+     "aliases": []
+    },
+    {
+     "name": "Superbike World Championship",
+     "aliases": [
+      "WSBK",
+      "World Superbike"
+     ]
+    },
+    {
+     "name": "Isle of Man Manx Grand Prix",
+     "aliases": [
+      "Manx Grand Prix"
+     ]
+    },
+    {
+     "name": "North West 200",
+     "aliases": []
+    },
+    {
+     "name": "Speedway Grand Prix",
+     "aliases": []
+    },
+    {
+     "name": "Nascar Cup Series",
+     "aliases": [
+      "NASCAR"
+     ]
+    },
+    {
+     "name": "Brickyard 400",
+     "aliases": []
+    },
+    {
+     "name": "Coca-Cola 600",
+     "aliases": []
+    },
+    {
+     "name": "Ice Hockey World Championships",
+     "aliases": []
+    },
+    {
+     "name": "Spengler Cup",
+     "aliases": []
+    },
+    {
+     "name": "Winter Classic",
+     "aliases": []
+    },
+    {
+     "name": "Gaelic Football Final",
+     "aliases": [
+      "All-Ireland Final",
+      "All Ireland"
+     ]
+    },
+    {
+     "name": "Hurling All-Ireland",
+     "aliases": []
+    },
+    {
+     "name": "Shinty Camanachd Cup",
+     "aliases": [
+      "Camanachd Cup"
+     ]
+    },
+    {
+     "name": "Highland Games",
+     "aliases": []
+    },
+    {
+     "name": "World Series of Poker",
+     "aliases": [
+      "WSOP"
+     ]
+    },
+    {
+     "name": "Chess Olympiad",
+     "aliases": []
+    },
+    {
+     "name": "Tour de Ski",
+     "aliases": []
+    },
+    {
+     "name": "Vasaloppet",
+     "aliases": []
+    },
+    {
+     "name": "Holmenkollen",
+     "aliases": []
+    },
+    {
+     "name": "Hahnenkamm",
+     "aliases": [
+      "Hahnenkamm Races",
+      "Kitzbühel"
+     ]
+    },
+    {
+     "name": "Lauberhorn",
+     "aliases": [
+      "Lauberhorn Race"
+     ]
+    },
+    {
+     "name": "Birkebeiner",
+     "aliases": [
+      "Birkebeinerrennet"
+     ]
+    },
+    {
+     "name": "Four Hills Tournament",
+     "aliases": [
+      "Vierschanzentournee"
+     ]
+    },
+    {
+     "name": "Winter X Games",
+     "aliases": [
+      "X Games"
+     ]
+    },
+    {
+     "name": "Red Bull Rampage",
+     "aliases": [
+      "Rampage"
+     ]
+    },
+    {
+     "name": "Burghley Horse Trials",
+     "aliases": [
+      "Burghley"
+     ]
+    },
+    {
+     "name": "Badminton Horse Trials",
+     "aliases": [
+      "Badminton"
+     ]
+    },
+    {
+     "name": "Kentucky Three-Day Event",
+     "aliases": []
+    },
+    {
+     "name": "Horse of the Year Show",
+     "aliases": []
+    },
+    {
+     "name": "Hickstead Derby",
+     "aliases": []
+    },
+    {
+     "name": "Pardubice Velká Pardubická",
+     "aliases": [
+      "Velka Pardubicka"
+     ]
+    },
+    {
+     "name": "Cresta Run",
+     "aliases": []
+    },
+    {
+     "name": "Cowes Week",
+     "aliases": []
+    },
+    {
+     "name": "Sydney to Hobart",
+     "aliases": [
+      "Sydney Hobart"
+     ]
+    },
+    {
+     "name": "Fastnet Race",
+     "aliases": [
+      "Fastnet"
+     ]
+    },
+    {
+     "name": "Vendée Globe",
+     "aliases": []
+    },
+    {
+     "name": "Volvo Ocean Race",
+     "aliases": [
+      "Ocean Race"
+     ]
+    },
+    {
+     "name": "Whitbread Round the World Race",
+     "aliases": [
+      "Whitbread"
+     ]
+    },
+    {
+     "name": "Head of the River Race",
+     "aliases": [
+      "Head of the River"
+     ]
+    },
+    {
+     "name": "Western States 100",
+     "aliases": [
+      "Western States"
+     ]
+    },
+    {
+     "name": "UTMB",
+     "aliases": [
+      "Ultra-Trail du Mont-Blanc"
+     ]
+    },
+    {
+     "name": "Spartathlon",
+     "aliases": []
+    },
+    {
+     "name": "Badwater 135",
+     "aliases": [
+      "Badwater"
+     ]
+    },
+    {
+     "name": "Tough Mudder",
+     "aliases": []
+    },
+    {
+     "name": "Parkrun",
+     "aliases": []
+    },
+    {
+     "name": "City2Surf",
+     "aliases": []
+    },
+    {
+     "name": "Dam to Dam",
+     "aliases": []
+    },
+    {
+     "name": "Race to the Sky",
+     "aliases": []
+    },
+    {
+     "name": "Sumo Grand Tournament",
+     "aliases": [
+      "Basho",
+      "Honbasho",
+      "Grand Sumo"
+     ]
+    },
+    {
+     "name": "WrestleMania",
+     "aliases": []
+    },
+    {
+     "name": "Royal Rumble",
+     "aliases": []
+    },
+    {
+     "name": "Eurobasket",
+     "aliases": []
+    },
+    {
+     "name": "EuroLeague",
+     "aliases": [
+      "Euroleague Final Four"
+     ]
+    },
+    {
+     "name": "FIBA World Cup",
+     "aliases": []
+    },
+    {
+     "name": "Women's Six Nations",
+     "aliases": []
+    },
+    {
+     "name": "Women's Euros",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a museum or art gallery",
+   "category": "Arts",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Louvre",
+      "aliases": [
+       "Musée du Louvre"
+      ]
+     },
+     {
+      "name": "British Museum",
+      "aliases": []
+     },
+     {
+      "name": "Metropolitan Museum of Art",
+      "aliases": [
+       "The Met",
+       "Metropolitan Museum"
+      ]
+     },
+     {
+      "name": "Prado",
+      "aliases": [
+       "Museo del Prado"
+      ]
+     },
+     {
+      "name": "Uffizi",
+      "aliases": [
+       "Uffizi Gallery",
+       "Galleria degli Uffizi"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Tate Modern",
+      "aliases": [
+       "Tate"
+      ]
+     },
+     {
+      "name": "National Gallery",
+      "aliases": []
+     },
+     {
+      "name": "Guggenheim",
+      "aliases": [
+       "Guggenheim Museum"
+      ]
+     },
+     {
+      "name": "Museum of Modern Art",
+      "aliases": [
+       "MoMA"
+      ]
+     },
+     {
+      "name": "Rijksmuseum",
+      "aliases": []
+     },
+     {
+      "name": "Vatican Museums",
+      "aliases": [
+       "Musei Vaticani"
+      ]
+     },
+     {
+      "name": "Natural History Museum",
+      "aliases": []
+     },
+     {
+      "name": "Science Museum",
+      "aliases": []
+     },
+     {
+      "name": "Victoria and Albert Museum",
+      "aliases": [
+       "V&A"
+      ]
+     },
+     {
+      "name": "Smithsonian",
+      "aliases": [
+       "Smithsonian Institution"
+      ]
+     },
+     {
+      "name": "Van Gogh Museum",
+      "aliases": []
+     },
+     {
+      "name": "Musée d'Orsay",
+      "aliases": [
+       "Orsay"
+      ]
+     },
+     {
+      "name": "Centre Pompidou",
+      "aliases": [
+       "Pompidou",
+       "Beaubourg"
+      ]
+     },
+     {
+      "name": "Acropolis Museum",
+      "aliases": []
+     },
+     {
+      "name": "Egyptian Museum",
+      "aliases": [
+       "Cairo Museum"
+      ]
+     },
+     {
+      "name": "Pergamon Museum",
+      "aliases": []
+     },
+     {
+      "name": "Reina Sofía",
+      "aliases": [
+       "Museo Reina Sofia"
+      ]
+     },
+     {
+      "name": "Louvre Abu Dhabi",
+      "aliases": []
+     },
+     {
+      "name": "Getty Museum",
+      "aliases": [
+       "J. Paul Getty Museum",
+       "The Getty",
+       "Getty Center"
+      ]
+     },
+     {
+      "name": "Whitney Museum",
+      "aliases": [
+       "Whitney"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "Frick Collection",
+      "aliases": [
+       "The Frick"
+      ]
+     },
+     {
+      "name": "Art Institute of Chicago",
+      "aliases": []
+     },
+     {
+      "name": "Field Museum",
+      "aliases": []
+     },
+     {
+      "name": "National Air and Space Museum",
+      "aliases": [
+       "Air and Space Museum"
+      ]
+     },
+     {
+      "name": "National Museum of Natural History",
+      "aliases": []
+     },
+     {
+      "name": "Museum of Fine Arts Boston",
+      "aliases": [
+       "MFA Boston"
+      ]
+     },
+     {
+      "name": "Philadelphia Museum of Art",
+      "aliases": []
+     },
+     {
+      "name": "Los Angeles County Museum of Art",
+      "aliases": [
+       "LACMA"
+      ]
+     },
+     {
+      "name": "San Francisco Museum of Modern Art",
+      "aliases": [
+       "SFMOMA"
+      ]
+     },
+     {
+      "name": "Museum of Science and Industry",
+      "aliases": []
+     },
+     {
+      "name": "Exploratorium",
+      "aliases": []
+     },
+     {
+      "name": "American Museum of Natural History",
+      "aliases": [
+       "AMNH"
+      ]
+     },
+     {
+      "name": "National Portrait Gallery",
+      "aliases": []
+     },
+     {
+      "name": "Wallace Collection",
+      "aliases": []
+     },
+     {
+      "name": "Courtauld Gallery",
+      "aliases": [
+       "Courtauld"
+      ]
+     },
+     {
+      "name": "Imperial War Museum",
+      "aliases": [
+       "IWM"
+      ]
+     },
+     {
+      "name": "Museum of London",
+      "aliases": []
+     },
+     {
+      "name": "Horniman Museum",
+      "aliases": []
+     },
+     {
+      "name": "Sir John Soane's Museum",
+      "aliases": [
+       "Soane Museum"
+      ]
+     },
+     {
+      "name": "Design Museum",
+      "aliases": []
+     },
+     {
+      "name": "Saatchi Gallery",
+      "aliases": []
+     },
+     {
+      "name": "Serpentine Gallery",
+      "aliases": [
+       "Serpentine"
+      ]
+     },
+     {
+      "name": "Hayward Gallery",
+      "aliases": []
+     },
+     {
+      "name": "Whitechapel Gallery",
+      "aliases": []
+     },
+     {
+      "name": "Fitzwilliam Museum",
+      "aliases": []
+     },
+     {
+      "name": "Ashmolean Museum",
+      "aliases": [
+       "Ashmolean"
+      ]
+     },
+     {
+      "name": "Pitt Rivers Museum",
+      "aliases": []
+     },
+     {
+      "name": "Burrell Collection",
+      "aliases": []
+     },
+     {
+      "name": "Kelvingrove Art Gallery and Museum",
+      "aliases": [
+       "Kelvingrove"
+      ]
+     },
+     {
+      "name": "Riverside Museum",
+      "aliases": []
+     },
+     {
+      "name": "National Museum of Scotland",
+      "aliases": []
+     },
+     {
+      "name": "Scottish National Gallery",
+      "aliases": []
+     },
+     {
+      "name": "Walker Art Gallery",
+      "aliases": []
+     },
+     {
+      "name": "Lowry",
+      "aliases": []
+     },
+     {
+      "name": "Beamish",
+      "aliases": [
+       "Beamish Museum"
+      ]
+     },
+     {
+      "name": "Ironbridge Gorge Museum",
+      "aliases": []
+     },
+     {
+      "name": "Mary Rose Museum",
+      "aliases": []
+     },
+     {
+      "name": "National Maritime Museum",
+      "aliases": []
+     },
+     {
+      "name": "Royal Armouries",
+      "aliases": []
+     },
+     {
+      "name": "Tate Britain",
+      "aliases": []
+     },
+     {
+      "name": "Tate Liverpool",
+      "aliases": []
+     },
+     {
+      "name": "Tate St Ives",
+      "aliases": []
+     },
+     {
+      "name": "Baltic",
+      "aliases": [
+       "BALTIC Centre"
+      ]
+     },
+     {
+      "name": "National Gallery of Ireland",
+      "aliases": []
+     },
+     {
+      "name": "Chester Beatty Library",
+      "aliases": [
+       "Chester Beatty"
+      ]
+     },
+     {
+      "name": "National Museum of Ireland",
+      "aliases": []
+     },
+     {
+      "name": "Ulster Museum",
+      "aliases": []
+     },
+     {
+      "name": "Musée de l'Orangerie",
+      "aliases": [
+       "Orangerie"
+      ]
+     },
+     {
+      "name": "Musée Rodin",
+      "aliases": [
+       "Rodin Museum"
+      ]
+     },
+     {
+      "name": "Musée Picasso",
+      "aliases": [
+       "Picasso Museum Paris"
+      ]
+     },
+     {
+      "name": "Musée du quai Branly",
+      "aliases": [
+       "Quai Branly"
+      ]
+     },
+     {
+      "name": "Musée Marmottan Monet",
+      "aliases": [
+       "Marmottan"
+      ]
+     },
+     {
+      "name": "Palais de Tokyo",
+      "aliases": []
+     },
+     {
+      "name": "Grand Palais",
+      "aliases": []
+     },
+     {
+      "name": "Petit Palais",
+      "aliases": []
+     },
+     {
+      "name": "Musée Carnavalet",
+      "aliases": [
+       "Carnavalet"
+      ]
+     },
+     {
+      "name": "Cité des Sciences",
+      "aliases": []
+     },
+     {
+      "name": "Musée de l'Armée",
+      "aliases": [
+       "Army Museum",
+       "Les Invalides"
+      ]
+     },
+     {
+      "name": "Musée Guimet",
+      "aliases": [
+       "Guimet"
+      ]
+     },
+     {
+      "name": "Musée Jacquemart-André",
+      "aliases": [
+       "Jacquemart-Andre"
+      ]
+     },
+     {
+      "name": "Musée Fabre",
+      "aliases": []
+     },
+     {
+      "name": "Musée Soulages",
+      "aliases": []
+     },
+     {
+      "name": "Centre Pompidou-Metz",
+      "aliases": []
+     },
+     {
+      "name": "Fondation Louis Vuitton",
+      "aliases": []
+     },
+     {
+      "name": "Fondation Maeght",
+      "aliases": []
+     },
+     {
+      "name": "Musée Matisse",
+      "aliases": []
+     },
+     {
+      "name": "Musée Granet",
+      "aliases": []
+     },
+     {
+      "name": "Musée des Confluences",
+      "aliases": []
+     },
+     {
+      "name": "Mucem",
+      "aliases": []
+     },
+     {
+      "name": "Musée Océanographique",
+      "aliases": [
+       "Oceanographic Museum Monaco"
+      ]
+     },
+     {
+      "name": "Peggy Guggenheim Collection",
+      "aliases": []
+     },
+     {
+      "name": "Gallerie dell'Accademia",
+      "aliases": [
+       "Accademia Venice"
+      ]
+     },
+     {
+      "name": "Galleria Borghese",
+      "aliases": [
+       "Borghese Gallery"
+      ]
+     },
+     {
+      "name": "Capitoline Museums",
+      "aliases": [
+       "Musei Capitolini"
+      ]
+     },
+     {
+      "name": "MAXXI",
+      "aliases": []
+     },
+     {
+      "name": "Palazzo Pitti",
+      "aliases": [
+       "Pitti Palace"
+      ]
+     },
+     {
+      "name": "Galleria dell'Accademia",
+      "aliases": [
+       "Accademia Florence"
+      ]
+     },
+     {
+      "name": "Bargello",
+      "aliases": [
+       "Museo del Bargello"
+      ]
+     },
+     {
+      "name": "Museo Egizio",
+      "aliases": [
+       "Egyptian Museum Turin"
+      ]
+     },
+     {
+      "name": "Pinacoteca di Brera",
+      "aliases": [
+       "Brera Gallery"
+      ]
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Hermitage",
+      "aliases": [
+       "State Hermitage Museum"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Museum of Broken Relationships",
+     "aliases": []
+    },
+    "pearlBlurb": "The Museum of Broken Relationships in Zagreb displays everyday objects donated by people to mark the end of a romance.",
+    "validityRule": "Any museum or public art gallery anywhere in the world."
+   },
+   "deepCuts": [
+    {
+     "name": "Poldi Pezzoli",
+     "aliases": []
+    },
+    {
+     "name": "Museo Nazionale del Cinema",
+     "aliases": []
+    },
+    {
+     "name": "Museo Archeologico Nazionale",
+     "aliases": [
+      "Naples Archaeological Museum"
+     ]
+    },
+    {
+     "name": "Museo Correr",
+     "aliases": []
+    },
+    {
+     "name": "Kunsthistorisches Museum",
+     "aliases": []
+    },
+    {
+     "name": "Belvedere",
+     "aliases": [
+      "Belvedere Museum"
+     ]
+    },
+    {
+     "name": "Albertina",
+     "aliases": []
+    },
+    {
+     "name": "Leopold Museum",
+     "aliases": []
+    },
+    {
+     "name": "Museum of Natural History Vienna",
+     "aliases": []
+    },
+    {
+     "name": "Neue Galerie",
+     "aliases": []
+    },
+    {
+     "name": "Alte Pinakothek",
+     "aliases": []
+    },
+    {
+     "name": "Neue Pinakothek",
+     "aliases": []
+    },
+    {
+     "name": "Pinakothek der Moderne",
+     "aliases": []
+    },
+    {
+     "name": "Deutsches Museum",
+     "aliases": []
+    },
+    {
+     "name": "BMW Museum",
+     "aliases": []
+    },
+    {
+     "name": "Mercedes-Benz Museum",
+     "aliases": []
+    },
+    {
+     "name": "Porsche Museum",
+     "aliases": []
+    },
+    {
+     "name": "Neues Museum",
+     "aliases": []
+    },
+    {
+     "name": "Altes Museum",
+     "aliases": []
+    },
+    {
+     "name": "Bode Museum",
+     "aliases": []
+    },
+    {
+     "name": "Neue Nationalgalerie",
+     "aliases": []
+    },
+    {
+     "name": "Berggruen Museum",
+     "aliases": []
+    },
+    {
+     "name": "Hamburger Kunsthalle",
+     "aliases": []
+    },
+    {
+     "name": "Städel Museum",
+     "aliases": [
+      "Städel"
+     ]
+    },
+    {
+     "name": "Ludwig Museum",
+     "aliases": []
+    },
+    {
+     "name": "Museum Ludwig",
+     "aliases": []
+    },
+    {
+     "name": "Kunsthaus Zürich",
+     "aliases": []
+    },
+    {
+     "name": "Fondation Beyeler",
+     "aliases": [
+      "Beyeler Foundation"
+     ]
+    },
+    {
+     "name": "Kunstmuseum Basel",
+     "aliases": []
+    },
+    {
+     "name": "Paul Klee Centre",
+     "aliases": [
+      "Zentrum Paul Klee"
+     ]
+    },
+    {
+     "name": "Olympic Museum",
+     "aliases": []
+    },
+    {
+     "name": "Swiss National Museum",
+     "aliases": []
+    },
+    {
+     "name": "Mauritshuis",
+     "aliases": []
+    },
+    {
+     "name": "Stedelijk Museum",
+     "aliases": [
+      "Stedelijk"
+     ]
+    },
+    {
+     "name": "Kröller-Müller Museum",
+     "aliases": [
+      "Kroller-Muller"
+     ]
+    },
+    {
+     "name": "Boijmans Van Beuningen",
+     "aliases": []
+    },
+    {
+     "name": "Rembrandt House",
+     "aliases": [
+      "Rembrandthuis"
+     ]
+    },
+    {
+     "name": "Scheepvaartmuseum",
+     "aliases": [
+      "Maritime Museum Amsterdam"
+     ]
+    },
+    {
+     "name": "Royal Museum of Fine Arts Antwerp",
+     "aliases": []
+    },
+    {
+     "name": "Magritte Museum",
+     "aliases": []
+    },
+    {
+     "name": "Royal Museums of Fine Arts of Belgium",
+     "aliases": []
+    },
+    {
+     "name": "Musical Instruments Museum",
+     "aliases": [
+      "MIM"
+     ]
+    },
+    {
+     "name": "Ny Carlsberg Glyptotek",
+     "aliases": [
+      "Glyptotek"
+     ]
+    },
+    {
+     "name": "Louisiana Museum of Modern Art",
+     "aliases": [
+      "Louisiana"
+     ]
+    },
+    {
+     "name": "Statens Museum for Kunst",
+     "aliases": []
+    },
+    {
+     "name": "Thorvaldsens Museum",
+     "aliases": []
+    },
+    {
+     "name": "Nationalmuseum",
+     "aliases": []
+    },
+    {
+     "name": "Moderna Museet",
+     "aliases": []
+    },
+    {
+     "name": "Vasa Museum",
+     "aliases": [
+      "Vasamuseet"
+     ]
+    },
+    {
+     "name": "ABBA The Museum",
+     "aliases": [
+      "ABBA Museum"
+     ]
+    },
+    {
+     "name": "Nordic Museum",
+     "aliases": [
+      "Nordiska Museet"
+     ]
+    },
+    {
+     "name": "Munch Museum",
+     "aliases": [
+      "Munchmuseet"
+     ]
+    },
+    {
+     "name": "Viking Ship Museum",
+     "aliases": []
+    },
+    {
+     "name": "Kon-Tiki Museum",
+     "aliases": []
+    },
+    {
+     "name": "Fram Museum",
+     "aliases": []
+    },
+    {
+     "name": "Astrup Fearnley Museum",
+     "aliases": []
+    },
+    {
+     "name": "Ateneum",
+     "aliases": []
+    },
+    {
+     "name": "Kiasma",
+     "aliases": []
+    },
+    {
+     "name": "Design Museum Helsinki",
+     "aliases": []
+    },
+    {
+     "name": "Hermitage Amsterdam",
+     "aliases": []
+    },
+    {
+     "name": "Pushkin Museum",
+     "aliases": [
+      "Pushkin State Museum"
+     ]
+    },
+    {
+     "name": "Tretyakov Gallery",
+     "aliases": [
+      "State Tretyakov Gallery"
+     ]
+    },
+    {
+     "name": "Russian Museum",
+     "aliases": []
+    },
+    {
+     "name": "Kunstkamera",
+     "aliases": []
+    },
+    {
+     "name": "Zachęta",
+     "aliases": []
+    },
+    {
+     "name": "Wawel Castle",
+     "aliases": [
+      "Wawel"
+     ]
+    },
+    {
+     "name": "National Museum Warsaw",
+     "aliases": []
+    },
+    {
+     "name": "Prague National Museum",
+     "aliases": [
+      "National Museum Prague"
+     ]
+    },
+    {
+     "name": "Museum Kampa",
+     "aliases": []
+    },
+    {
+     "name": "Hungarian National Museum",
+     "aliases": []
+    },
+    {
+     "name": "Hungarian National Gallery",
+     "aliases": []
+    },
+    {
+     "name": "Museum of Fine Arts Budapest",
+     "aliases": [
+      "Szépművészeti Múzeum"
+     ]
+    },
+    {
+     "name": "Museo Nacional de Antropología",
+     "aliases": [
+      "National Museum of Anthropology"
+     ]
+    },
+    {
+     "name": "Museo Soumaya",
+     "aliases": [
+      "Soumaya"
+     ]
+    },
+    {
+     "name": "Frida Kahlo Museum",
+     "aliases": [
+      "Casa Azul",
+      "Blue House"
+     ]
+    },
+    {
+     "name": "Museo de Arte Latinoamericano",
+     "aliases": [
+      "MALBA"
+     ]
+    },
+    {
+     "name": "Museo Nacional de Bellas Artes",
+     "aliases": []
+    },
+    {
+     "name": "Museo de Arte de São Paulo",
+     "aliases": [
+      "MASP"
+     ]
+    },
+    {
+     "name": "Museu do Amanhã",
+     "aliases": [
+      "Museum of Tomorrow"
+     ]
+    },
+    {
+     "name": "Museu de Arte Moderna",
+     "aliases": [
+      "MAM"
+     ]
+    },
+    {
+     "name": "Museo del Oro",
+     "aliases": [
+      "Gold Museum"
+     ]
+    },
+    {
+     "name": "Museo Botero",
+     "aliases": [
+      "Botero Museum"
+     ]
+    },
+    {
+     "name": "Museo Larco",
+     "aliases": [
+      "Larco Museum"
+     ]
+    },
+    {
+     "name": "Inca Museum",
+     "aliases": []
+    },
+    {
+     "name": "National Gallery of Canada",
+     "aliases": []
+    },
+    {
+     "name": "Royal Ontario Museum",
+     "aliases": [
+      "ROM"
+     ]
+    },
+    {
+     "name": "Art Gallery of Ontario",
+     "aliases": [
+      "AGO"
+     ]
+    },
+    {
+     "name": "Montreal Museum of Fine Arts",
+     "aliases": []
+    },
+    {
+     "name": "Canadian Museum of History",
+     "aliases": []
+    },
+    {
+     "name": "Royal Tyrrell Museum",
+     "aliases": [
+      "Tyrrell"
+     ]
+    },
+    {
+     "name": "Royal BC Museum",
+     "aliases": []
+    },
+    {
+     "name": "Glenbow Museum",
+     "aliases": [
+      "Glenbow"
+     ]
+    },
+    {
+     "name": "National Gallery of Victoria",
+     "aliases": [
+      "NGV"
+     ]
+    },
+    {
+     "name": "Australian War Memorial",
+     "aliases": []
+    },
+    {
+     "name": "Museum of Old and New Art",
+     "aliases": [
+      "MONA"
+     ]
+    },
+    {
+     "name": "Art Gallery of New South Wales",
+     "aliases": []
+    },
+    {
+     "name": "Museum of Contemporary Art Australia",
+     "aliases": [
+      "MCA"
+     ]
+    },
+    {
+     "name": "Powerhouse Museum",
+     "aliases": [
+      "Powerhouse"
+     ]
+    },
+    {
+     "name": "Australian Museum",
+     "aliases": []
+    },
+    {
+     "name": "Queensland Museum",
+     "aliases": []
+    },
+    {
+     "name": "Te Papa",
+     "aliases": [
+      "Museum of New Zealand Te Papa Tongarewa"
+     ]
+    },
+    {
+     "name": "Auckland War Memorial Museum",
+     "aliases": [
+      "Auckland Museum"
+     ]
+    },
+    {
+     "name": "Canterbury Museum",
+     "aliases": []
+    },
+    {
+     "name": "National Museum of Australia",
+     "aliases": []
+    },
+    {
+     "name": "Museum of Chinese in America",
+     "aliases": []
+    },
+    {
+     "name": "Palace Museum",
+     "aliases": [
+      "Forbidden City Museum",
+      "Gugong"
+     ]
+    },
+    {
+     "name": "National Museum of China",
+     "aliases": []
+    },
+    {
+     "name": "Shanghai Museum",
+     "aliases": []
+    },
+    {
+     "name": "Power Station of Art",
+     "aliases": []
+    },
+    {
+     "name": "Tokyo National Museum",
+     "aliases": []
+    },
+    {
+     "name": "Mori Art Museum",
+     "aliases": []
+    },
+    {
+     "name": "Ghibli Museum",
+     "aliases": []
+    },
+    {
+     "name": "National Museum of Western Art",
+     "aliases": []
+    },
+    {
+     "name": "Nezu Museum",
+     "aliases": []
+    },
+    {
+     "name": "National Museum of Korea",
+     "aliases": []
+    },
+    {
+     "name": "Leeum Museum",
+     "aliases": [
+      "Leeum"
+     ]
+    },
+    {
+     "name": "Taipei National Palace Museum",
+     "aliases": [
+      "National Palace Museum"
+     ]
+    },
+    {
+     "name": "National Museum of Singapore",
+     "aliases": []
+    },
+    {
+     "name": "ArtScience Museum",
+     "aliases": []
+    },
+    {
+     "name": "Asian Civilisations Museum",
+     "aliases": []
+    },
+    {
+     "name": "National Gallery Singapore",
+     "aliases": []
+    },
+    {
+     "name": "Museum of Islamic Art",
+     "aliases": [
+      "MIA"
+     ]
+    },
+    {
+     "name": "Israel Museum",
+     "aliases": []
+    },
+    {
+     "name": "Tel Aviv Museum of Art",
+     "aliases": []
+    },
+    {
+     "name": "Museum of Anatolian Civilizations",
+     "aliases": []
+    },
+    {
+     "name": "Istanbul Archaeology Museums",
+     "aliases": []
+    },
+    {
+     "name": "Topkapi Palace Museum",
+     "aliases": [
+      "Topkapı"
+     ]
+    },
+    {
+     "name": "Pera Museum",
+     "aliases": []
+    },
+    {
+     "name": "Istanbul Modern",
+     "aliases": []
+    },
+    {
+     "name": "Grand Egyptian Museum",
+     "aliases": [
+      "GEM"
+     ]
+    },
+    {
+     "name": "National Museum of African American History and Culture",
+     "aliases": [
+      "NMAAHC"
+     ]
+    },
+    {
+     "name": "Zeitz MOCAA",
+     "aliases": [
+      "Zeitz Museum of Contemporary Art Africa"
+     ]
+    },
+    {
+     "name": "Iziko South African Museum",
+     "aliases": []
+    },
+    {
+     "name": "Museum of Black Civilisations",
+     "aliases": []
+    },
+    {
+     "name": "National Museum of Kenya",
+     "aliases": [
+      "Nairobi National Museum"
+     ]
+    },
+    {
+     "name": "National Museum of Nigeria",
+     "aliases": []
+    },
+    {
+     "name": "Bardo Museum",
+     "aliases": [
+      "Musée du Bardo"
+     ]
+    },
+    {
+     "name": "National Museum of Indian Cinema",
+     "aliases": []
+    },
+    {
+     "name": "Indian Museum",
+     "aliases": []
+    },
+    {
+     "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+     "aliases": [
+      "Prince of Wales Museum"
+     ]
+    },
+    {
+     "name": "Victoria Memorial",
+     "aliases": []
+    },
+    {
+     "name": "Salar Jung Museum",
+     "aliases": []
+    },
+    {
+     "name": "National Museum New Delhi",
+     "aliases": []
+    },
+    {
+     "name": "National Gallery of Modern Art",
+     "aliases": []
+    },
+    {
+     "name": "Albert Hall Museum",
+     "aliases": []
+    },
+    {
+     "name": "Lahore Museum",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a product you can buy in a supermarket",
+   "category": "Everyday Things",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Milk",
+      "aliases": []
+     },
+     {
+      "name": "Bread",
+      "aliases": []
+     },
+     {
+      "name": "Eggs",
+      "aliases": [
+       "Egg"
+      ]
+     },
+     {
+      "name": "Butter",
+      "aliases": []
+     },
+     {
+      "name": "Cheese",
+      "aliases": []
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Rice",
+      "aliases": []
+     },
+     {
+      "name": "Pasta",
+      "aliases": []
+     },
+     {
+      "name": "Apples",
+      "aliases": [
+       "Apple"
+      ]
+     },
+     {
+      "name": "Bananas",
+      "aliases": [
+       "Banana"
+      ]
+     },
+     {
+      "name": "Chicken",
+      "aliases": [
+       "Chicken Breast"
+      ]
+     },
+     {
+      "name": "Toilet Paper",
+      "aliases": [
+       "Toilet Roll",
+       "Loo Roll",
+       "Bathroom Tissue"
+      ]
+     },
+     {
+      "name": "Tomatoes",
+      "aliases": [
+       "Tomato"
+      ]
+     },
+     {
+      "name": "Potatoes",
+      "aliases": [
+       "Potato",
+       "Spuds"
+      ]
+     },
+     {
+      "name": "Onions",
+      "aliases": [
+       "Onion"
+      ]
+     },
+     {
+      "name": "Carrots",
+      "aliases": [
+       "Carrot"
+      ]
+     },
+     {
+      "name": "Sugar",
+      "aliases": []
+     },
+     {
+      "name": "Flour",
+      "aliases": []
+     },
+     {
+      "name": "Salt",
+      "aliases": []
+     },
+     {
+      "name": "Cereal",
+      "aliases": [
+       "Cornflakes"
+      ]
+     },
+     {
+      "name": "Coffee",
+      "aliases": []
+     },
+     {
+      "name": "Tea",
+      "aliases": [
+       "Tea Bags"
+      ]
+     },
+     {
+      "name": "Orange Juice",
+      "aliases": [
+       "OJ"
+      ]
+     },
+     {
+      "name": "Yoghurt",
+      "aliases": [
+       "Yogurt"
+      ]
+     },
+     {
+      "name": "Biscuits",
+      "aliases": [
+       "Cookies"
+      ]
+     },
+     {
+      "name": "Chocolate",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Crisps",
+      "aliases": [
+       "Chips",
+       "Potato Chips"
+      ]
+     },
+     {
+      "name": "Ice Cream",
+      "aliases": []
+     },
+     {
+      "name": "Frozen Pizza",
+      "aliases": [
+       "Pizza"
+      ]
+     },
+     {
+      "name": "Fish Fingers",
+      "aliases": [
+       "Fish Sticks"
+      ]
+     },
+     {
+      "name": "Sausages",
+      "aliases": [
+       "Sausage"
+      ]
+     },
+     {
+      "name": "Bacon",
+      "aliases": []
+     },
+     {
+      "name": "Minced Beef",
+      "aliases": [
+       "Ground Beef",
+       "Mince",
+       "Hamburger Meat"
+      ]
+     },
+     {
+      "name": "Washing-Up Liquid",
+      "aliases": [
+       "Dish Soap",
+       "Dishwashing Liquid",
+       "Dish Detergent"
+      ]
+     },
+     {
+      "name": "Washing Powder",
+      "aliases": [
+       "Laundry Detergent",
+       "Laundry Powder"
+      ]
+     },
+     {
+      "name": "Fabric Softener",
+      "aliases": [
+       "Fabric Conditioner"
+      ]
+     },
+     {
+      "name": "Bleach",
+      "aliases": []
+     },
+     {
+      "name": "Bin Bags",
+      "aliases": [
+       "Trash Bags",
+       "Garbage Bags",
+       "Bin Liners"
+      ]
+     },
+     {
+      "name": "Kitchen Roll",
+      "aliases": [
+       "Paper Towels",
+       "Kitchen Towel"
+      ]
+     },
+     {
+      "name": "Cling Film",
+      "aliases": [
+       "Plastic Wrap",
+       "Saran Wrap"
+      ]
+     },
+     {
+      "name": "Aluminium Foil",
+      "aliases": [
+       "Tin Foil",
+       "Aluminum Foil"
+      ]
+     },
+     {
+      "name": "Baking Paper",
+      "aliases": [
+       "Parchment Paper",
+       "Greaseproof Paper"
+      ]
+     },
+     {
+      "name": "Sponges",
+      "aliases": [
+       "Sponge",
+       "Scouring Pad"
+      ]
+     },
+     {
+      "name": "Shampoo",
+      "aliases": []
+     },
+     {
+      "name": "Conditioner",
+      "aliases": []
+     },
+     {
+      "name": "Soap",
+      "aliases": [
+       "Hand Soap"
+      ]
+     },
+     {
+      "name": "Shower Gel",
+      "aliases": [
+       "Body Wash"
+      ]
+     },
+     {
+      "name": "Toothpaste",
+      "aliases": []
+     },
+     {
+      "name": "Toothbrush",
+      "aliases": []
+     },
+     {
+      "name": "Deodorant",
+      "aliases": []
+     },
+     {
+      "name": "Razors",
+      "aliases": [
+       "Razor",
+       "Razor Blades"
+      ]
+     },
+     {
+      "name": "Tampons",
+      "aliases": [
+       "Sanitary Pads",
+       "Pads"
+      ]
+     },
+     {
+      "name": "Nappies",
+      "aliases": [
+       "Diapers"
+      ]
+     },
+     {
+      "name": "Baby Wipes",
+      "aliases": [
+       "Wipes"
+      ]
+     },
+     {
+      "name": "Batteries",
+      "aliases": [
+       "Battery"
+      ]
+     },
+     {
+      "name": "Light Bulbs",
+      "aliases": [
+       "Light Bulb"
+      ]
+     },
+     {
+      "name": "Candles",
+      "aliases": [
+       "Candle"
+      ]
+     },
+     {
+      "name": "Matches",
+      "aliases": []
+     },
+     {
+      "name": "Lighter",
+      "aliases": []
+     },
+     {
+      "name": "Newspaper",
+      "aliases": [
+       "Newspapers"
+      ]
+     },
+     {
+      "name": "Magazines",
+      "aliases": [
+       "Magazine"
+      ]
+     },
+     {
+      "name": "Greeting Cards",
+      "aliases": [
+       "Birthday Cards"
+      ]
+     },
+     {
+      "name": "Wrapping Paper",
+      "aliases": [
+       "Gift Wrap"
+      ]
+     },
+     {
+      "name": "Flowers",
+      "aliases": [
+       "Bouquet"
+      ]
+     },
+     {
+      "name": "Wine",
+      "aliases": []
+     },
+     {
+      "name": "Beer",
+      "aliases": []
+     },
+     {
+      "name": "Cider",
+      "aliases": []
+     },
+     {
+      "name": "Whisky",
+      "aliases": [
+       "Whiskey"
+      ]
+     },
+     {
+      "name": "Vodka",
+      "aliases": []
+     },
+     {
+      "name": "Gin",
+      "aliases": []
+     },
+     {
+      "name": "Rum",
+      "aliases": []
+     },
+     {
+      "name": "Soft Drinks",
+      "aliases": [
+       "Soda",
+       "Pop",
+       "Fizzy Drinks"
+      ]
+     },
+     {
+      "name": "Cola",
+      "aliases": [
+       "Coke",
+       "Pepsi"
+      ]
+     },
+     {
+      "name": "Lemonade",
+      "aliases": []
+     },
+     {
+      "name": "Mineral Water",
+      "aliases": [
+       "Bottled Water",
+       "Sparkling Water",
+       "Water"
+      ]
+     },
+     {
+      "name": "Squash",
+      "aliases": [
+       "Cordial",
+       "Fruit Cordial"
+      ]
+     },
+     {
+      "name": "Energy Drink",
+      "aliases": []
+     },
+     {
+      "name": "Cat Food",
+      "aliases": [
+       "Pet Food"
+      ]
+     },
+     {
+      "name": "Dog Food",
+      "aliases": []
+     },
+     {
+      "name": "Kitty Litter",
+      "aliases": [
+       "Cat Litter"
+      ]
+     },
+     {
+      "name": "Bird Seed",
+      "aliases": []
+     },
+     {
+      "name": "Jam",
+      "aliases": [
+       "Jelly",
+       "Preserves"
+      ]
+     },
+     {
+      "name": "Marmalade",
+      "aliases": []
+     },
+     {
+      "name": "Honey",
+      "aliases": []
+     },
+     {
+      "name": "Peanut Butter",
+      "aliases": []
+     },
+     {
+      "name": "Nutella",
+      "aliases": [
+       "Chocolate Spread"
+      ]
+     },
+     {
+      "name": "Maple Syrup",
+      "aliases": []
+     },
+     {
+      "name": "Golden Syrup",
+      "aliases": []
+     },
+     {
+      "name": "Ketchup",
+      "aliases": [
+       "Tomato Sauce"
+      ]
+     },
+     {
+      "name": "Mayonnaise",
+      "aliases": [
+       "Mayo"
+      ]
+     },
+     {
+      "name": "Mustard",
+      "aliases": []
+     },
+     {
+      "name": "Vinegar",
+      "aliases": []
+     },
+     {
+      "name": "Olive Oil",
+      "aliases": []
+     },
+     {
+      "name": "Sunflower Oil",
+      "aliases": [
+       "Vegetable Oil"
+      ]
+     },
+     {
+      "name": "Soy Sauce",
+      "aliases": []
+     },
+     {
+      "name": "Curry Paste",
+      "aliases": []
+     },
+     {
+      "name": "Stock Cubes",
+      "aliases": [
+       "Bouillon",
+       "Stock"
+      ]
+     },
+     {
+      "name": "Gravy Granules",
+      "aliases": [
+       "Gravy"
+      ]
+     },
+     {
+      "name": "Tinned Tomatoes",
+      "aliases": [
+       "Canned Tomatoes"
+      ]
+     },
+     {
+      "name": "Baked Beans",
+      "aliases": []
+     },
+     {
+      "name": "Tinned Tuna",
+      "aliases": [
+       "Canned Tuna"
+      ]
+     },
+     {
+      "name": "Tinned Soup",
+      "aliases": [
+       "Canned Soup",
+       "Soup"
+      ]
+     },
+     {
+      "name": "Tinned Sweetcorn",
+      "aliases": [
+       "Canned Corn",
+       "Sweetcorn"
+      ]
+     },
+     {
+      "name": "Chickpeas",
+      "aliases": []
+     },
+     {
+      "name": "Lentils",
+      "aliases": []
+     },
+     {
+      "name": "Noodles",
+      "aliases": [
+       "Instant Noodles"
+      ]
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Tofu",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Sardines",
+     "aliases": [
+      "Tinned Sardines",
+      "Canned Sardines"
+     ]
+    },
+    "pearlBlurb": "Tinned sardines were once a staple of soldiers' rations, and the key-opening lid on the can was patented in the 1860s.",
+    "validityRule": "Any item commonly sold in supermarkets or grocery stores."
+   },
+   "deepCuts": [
+    {
+     "name": "Couscous",
+     "aliases": []
+    },
+    {
+     "name": "Quinoa",
+     "aliases": []
+    },
+    {
+     "name": "Oats",
+     "aliases": [
+      "Porridge Oats"
+     ]
+    },
+    {
+     "name": "Muesli",
+     "aliases": [
+      "Granola"
+     ]
+    },
+    {
+     "name": "Popcorn",
+     "aliases": []
+    },
+    {
+     "name": "Pretzels",
+     "aliases": []
+    },
+    {
+     "name": "Nuts",
+     "aliases": [
+      "Peanuts"
+     ]
+    },
+    {
+     "name": "Raisins",
+     "aliases": [
+      "Dried Fruit"
+     ]
+    },
+    {
+     "name": "Crackers",
+     "aliases": []
+    },
+    {
+     "name": "Rice Cakes",
+     "aliases": []
+    },
+    {
+     "name": "Breadsticks",
+     "aliases": []
+    },
+    {
+     "name": "Tortilla Wraps",
+     "aliases": [
+      "Tortillas",
+      "Wraps"
+     ]
+    },
+    {
+     "name": "Pitta Bread",
+     "aliases": [
+      "Pita"
+     ]
+    },
+    {
+     "name": "Naan Bread",
+     "aliases": [
+      "Naan"
+     ]
+    },
+    {
+     "name": "Bagels",
+     "aliases": []
+    },
+    {
+     "name": "Croissants",
+     "aliases": []
+    },
+    {
+     "name": "Muffins",
+     "aliases": []
+    },
+    {
+     "name": "Cakes",
+     "aliases": [
+      "Cake"
+     ]
+    },
+    {
+     "name": "Doughnuts",
+     "aliases": [
+      "Donuts"
+     ]
+    },
+    {
+     "name": "Hot Cross Buns",
+     "aliases": []
+    },
+    {
+     "name": "Rotisserie Chicken",
+     "aliases": [
+      "Roast Chicken"
+     ]
+    },
+    {
+     "name": "Ham",
+     "aliases": []
+    },
+    {
+     "name": "Salami",
+     "aliases": []
+    },
+    {
+     "name": "Turkey",
+     "aliases": []
+    },
+    {
+     "name": "Smoked Salmon",
+     "aliases": []
+    },
+    {
+     "name": "Prawns",
+     "aliases": [
+      "Shrimp"
+     ]
+    },
+    {
+     "name": "Mussels",
+     "aliases": []
+    },
+    {
+     "name": "Cod",
+     "aliases": [
+      "Haddock"
+     ]
+    },
+    {
+     "name": "Steak",
+     "aliases": []
+    },
+    {
+     "name": "Pork Chops",
+     "aliases": [
+      "Pork"
+     ]
+    },
+    {
+     "name": "Lamb",
+     "aliases": []
+    },
+    {
+     "name": "Hummus",
+     "aliases": []
+    },
+    {
+     "name": "Guacamole",
+     "aliases": []
+    },
+    {
+     "name": "Salsa",
+     "aliases": []
+    },
+    {
+     "name": "Coleslaw",
+     "aliases": []
+    },
+    {
+     "name": "Cream",
+     "aliases": [
+      "Double Cream",
+      "Single Cream"
+     ]
+    },
+    {
+     "name": "Sour Cream",
+     "aliases": []
+    },
+    {
+     "name": "Custard",
+     "aliases": []
+    },
+    {
+     "name": "Oat Milk",
+     "aliases": [
+      "Almond Milk",
+      "Soy Milk"
+     ]
+    },
+    {
+     "name": "Margarine",
+     "aliases": []
+    },
+    {
+     "name": "Cottage Cheese",
+     "aliases": []
+    },
+    {
+     "name": "Cream Cheese",
+     "aliases": []
+    },
+    {
+     "name": "Mozzarella",
+     "aliases": []
+    },
+    {
+     "name": "Cheddar",
+     "aliases": []
+    },
+    {
+     "name": "Parmesan",
+     "aliases": []
+    },
+    {
+     "name": "Lettuce",
+     "aliases": [
+      "Salad"
+     ]
+    },
+    {
+     "name": "Cucumber",
+     "aliases": []
+    },
+    {
+     "name": "Peppers",
+     "aliases": [
+      "Bell Peppers"
+     ]
+    },
+    {
+     "name": "Broccoli",
+     "aliases": []
+    },
+    {
+     "name": "Cauliflower",
+     "aliases": []
+    },
+    {
+     "name": "Spinach",
+     "aliases": []
+    },
+    {
+     "name": "Mushrooms",
+     "aliases": [
+      "Mushroom"
+     ]
+    },
+    {
+     "name": "Garlic",
+     "aliases": []
+    },
+    {
+     "name": "Ginger",
+     "aliases": []
+    },
+    {
+     "name": "Lemons",
+     "aliases": [
+      "Lemon"
+     ]
+    },
+    {
+     "name": "Limes",
+     "aliases": [
+      "Lime"
+     ]
+    },
+    {
+     "name": "Oranges",
+     "aliases": [
+      "Orange"
+     ]
+    },
+    {
+     "name": "Grapes",
+     "aliases": []
+    },
+    {
+     "name": "Strawberries",
+     "aliases": []
+    },
+    {
+     "name": "Blueberries",
+     "aliases": []
+    },
+    {
+     "name": "Avocado",
+     "aliases": [
+      "Avocados"
+     ]
+    },
+    {
+     "name": "Pineapple",
+     "aliases": []
+    },
+    {
+     "name": "Melon",
+     "aliases": [
+      "Watermelon"
+     ]
+    },
+    {
+     "name": "Mango",
+     "aliases": []
+    },
+    {
+     "name": "Kiwi",
+     "aliases": [
+      "Kiwi Fruit"
+     ]
+    },
+    {
+     "name": "Peaches",
+     "aliases": []
+    },
+    {
+     "name": "Pears",
+     "aliases": []
+    },
+    {
+     "name": "Plums",
+     "aliases": []
+    },
+    {
+     "name": "Cherries",
+     "aliases": []
+    },
+    {
+     "name": "Dates",
+     "aliases": []
+    },
+    {
+     "name": "Figs",
+     "aliases": []
+    },
+    {
+     "name": "Pomegranate",
+     "aliases": []
+    },
+    {
+     "name": "Coconut",
+     "aliases": []
+    },
+    {
+     "name": "Basil",
+     "aliases": [
+      "Fresh Herbs"
+     ]
+    },
+    {
+     "name": "Parsley",
+     "aliases": []
+    },
+    {
+     "name": "Coriander",
+     "aliases": [
+      "Cilantro"
+     ]
+    },
+    {
+     "name": "Mint",
+     "aliases": []
+    },
+    {
+     "name": "Chilli",
+     "aliases": [
+      "Chili",
+      "Chillies"
+     ]
+    },
+    {
+     "name": "Black Pepper",
+     "aliases": [
+      "Pepper"
+     ]
+    },
+    {
+     "name": "Paprika",
+     "aliases": []
+    },
+    {
+     "name": "Cinnamon",
+     "aliases": []
+    },
+    {
+     "name": "Baking Powder",
+     "aliases": []
+    },
+    {
+     "name": "Bicarbonate of Soda",
+     "aliases": [
+      "Baking Soda"
+     ]
+    },
+    {
+     "name": "Yeast",
+     "aliases": []
+    },
+    {
+     "name": "Cocoa Powder",
+     "aliases": []
+    },
+    {
+     "name": "Vanilla Extract",
+     "aliases": []
+    },
+    {
+     "name": "Food Colouring",
+     "aliases": []
+    },
+    {
+     "name": "Sprinkles",
+     "aliases": []
+    },
+    {
+     "name": "Icing Sugar",
+     "aliases": [
+      "Powdered Sugar"
+     ]
+    },
+    {
+     "name": "Caster Sugar",
+     "aliases": []
+    },
+    {
+     "name": "Chewing Gum",
+     "aliases": [
+      "Gum"
+     ]
+    },
+    {
+     "name": "Mints",
+     "aliases": [
+      "Mint Sweets"
+     ]
+    },
+    {
+     "name": "Lollipops",
+     "aliases": []
+    },
+    {
+     "name": "Jelly Beans",
+     "aliases": []
+    },
+    {
+     "name": "Marshmallows",
+     "aliases": []
+    },
+    {
+     "name": "Wine Gums",
+     "aliases": []
+    },
+    {
+     "name": "Liquorice",
+     "aliases": [
+      "Licorice"
+     ]
+    },
+    {
+     "name": "Fudge",
+     "aliases": []
+    },
+    {
+     "name": "Toffee",
+     "aliases": []
+    },
+    {
+     "name": "Birthday Candles",
+     "aliases": []
+    },
+    {
+     "name": "Party Balloons",
+     "aliases": [
+      "Balloons"
+     ]
+    },
+    {
+     "name": "Paper Plates",
+     "aliases": []
+    },
+    {
+     "name": "Plastic Cups",
+     "aliases": []
+    },
+    {
+     "name": "Disposable Cutlery",
+     "aliases": []
+    },
+    {
+     "name": "Napkins",
+     "aliases": [
+      "Serviettes"
+     ]
+    },
+    {
+     "name": "Straws",
+     "aliases": []
+    },
+    {
+     "name": "Sandwich Bags",
+     "aliases": [
+      "Zip Bags",
+      "Ziploc Bags"
+     ]
+    },
+    {
+     "name": "Freezer Bags",
+     "aliases": []
+    },
+    {
+     "name": "Lunch Box",
+     "aliases": []
+    },
+    {
+     "name": "Water Bottle",
+     "aliases": []
+    },
+    {
+     "name": "Umbrella",
+     "aliases": []
+    },
+    {
+     "name": "Sunglasses",
+     "aliases": []
+    },
+    {
+     "name": "Sun Cream",
+     "aliases": [
+      "Sunscreen"
+     ]
+    },
+    {
+     "name": "Insect Repellent",
+     "aliases": []
+    },
+    {
+     "name": "Plasters",
+     "aliases": [
+      "Band-Aids",
+      "Bandages"
+     ]
+    },
+    {
+     "name": "Paracetamol",
+     "aliases": [
+      "Aspirin",
+      "Painkillers",
+      "Ibuprofen"
+     ]
+    },
+    {
+     "name": "Cough Syrup",
+     "aliases": [
+      "Cough Medicine"
+     ]
+    },
+    {
+     "name": "Vitamins",
+     "aliases": [
+      "Multivitamins"
+     ]
+    },
+    {
+     "name": "Hand Sanitiser",
+     "aliases": [
+      "Hand Sanitizer"
+     ]
+    },
+    {
+     "name": "Face Masks",
+     "aliases": [
+      "Masks"
+     ]
+    },
+    {
+     "name": "Cotton Wool",
+     "aliases": [
+      "Cotton Balls"
+     ]
+    },
+    {
+     "name": "Cotton Buds",
+     "aliases": [
+      "Q-Tips"
+     ]
+    },
+    {
+     "name": "Mouthwash",
+     "aliases": []
+    },
+    {
+     "name": "Dental Floss",
+     "aliases": [
+      "Floss"
+     ]
+    },
+    {
+     "name": "Hair Spray",
+     "aliases": []
+    },
+    {
+     "name": "Hair Dye",
+     "aliases": []
+    },
+    {
+     "name": "Nail Varnish",
+     "aliases": [
+      "Nail Polish"
+     ]
+    },
+    {
+     "name": "Perfume",
+     "aliases": []
+    },
+    {
+     "name": "Lipstick",
+     "aliases": []
+    },
+    {
+     "name": "Mascara",
+     "aliases": []
+    },
+    {
+     "name": "Moisturiser",
+     "aliases": [
+      "Moisturizer"
+     ]
+    },
+    {
+     "name": "Lip Balm",
+     "aliases": []
+    },
+    {
+     "name": "Pens",
+     "aliases": []
+    },
+    {
+     "name": "Notebooks",
+     "aliases": [
+      "Notebook"
+     ]
+    },
+    {
+     "name": "Envelopes",
+     "aliases": []
+    },
+    {
+     "name": "Stamps",
+     "aliases": []
+    },
+    {
+     "name": "Stapler",
+     "aliases": []
+    },
+    {
+     "name": "Sellotape",
+     "aliases": [
+      "Scotch Tape",
+      "Sticky Tape"
+     ]
+    },
+    {
+     "name": "Glue",
+     "aliases": []
+    },
+    {
+     "name": "Scissors",
+     "aliases": []
+    },
+    {
+     "name": "Phone Charger",
+     "aliases": []
+    },
+    {
+     "name": "Headphones",
+     "aliases": []
+    },
+    {
+     "name": "Memory Card",
+     "aliases": []
+    },
+    {
+     "name": "USB Cable",
+     "aliases": []
+    },
+    {
+     "name": "Playing Cards",
+     "aliases": []
+    },
+    {
+     "name": "Jigsaw Puzzle",
+     "aliases": [
+      "Puzzle"
+     ]
+    },
+    {
+     "name": "Colouring Books",
+     "aliases": []
+    },
+    {
+     "name": "Toys",
+     "aliases": []
+    },
+    {
+     "name": "Socks",
+     "aliases": [
+      "Underwear"
+     ]
+    },
+    {
+     "name": "T-Shirts",
+     "aliases": []
+    },
+    {
+     "name": "Tights",
+     "aliases": []
+    },
+    {
+     "name": "Frying Pan",
+     "aliases": []
+    },
+    {
+     "name": "Saucepan",
+     "aliases": []
+    },
+    {
+     "name": "Mop",
+     "aliases": []
+    },
+    {
+     "name": "Broom",
+     "aliases": []
+    },
+    {
+     "name": "Bucket",
+     "aliases": []
+    },
+    {
+     "name": "Washing Line",
+     "aliases": []
+    },
+    {
+     "name": "Clothes Pegs",
+     "aliases": [
+      "Pegs"
+     ]
+    },
+    {
+     "name": "Coat Hangers",
+     "aliases": [
+      "Hangers"
+     ]
+    },
+    {
+     "name": "Extension Lead",
+     "aliases": [
+      "Extension Cord"
+     ]
+    },
+    {
+     "name": "Gloves",
+     "aliases": []
+    },
+    {
+     "name": "Laundry Basket",
+     "aliases": []
+    },
+    {
+     "name": "Ironing Board",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a philosopher or thinker",
+   "category": "History",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Socrates",
+      "aliases": []
+     },
+     {
+      "name": "Plato",
+      "aliases": []
+     },
+     {
+      "name": "Aristotle",
+      "aliases": []
+     },
+     {
+      "name": "Confucius",
+      "aliases": [
+       "Kong Fuzi",
+       "Kongzi"
+      ]
+     },
+     {
+      "name": "Immanuel Kant",
+      "aliases": [
+       "Kant"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Friedrich Nietzsche",
+      "aliases": [
+       "Nietzsche"
+      ]
+     },
+     {
+      "name": "Descartes",
+      "aliases": [
+       "René Descartes"
+      ]
+     },
+     {
+      "name": "Jean-Paul Sartre",
+      "aliases": [
+       "Sartre"
+      ]
+     },
+     {
+      "name": "John Locke",
+      "aliases": [
+       "Locke"
+      ]
+     },
+     {
+      "name": "Thomas Hobbes",
+      "aliases": [
+       "Hobbes"
+      ]
+     },
+     {
+      "name": "David Hume",
+      "aliases": [
+       "Hume"
+      ]
+     },
+     {
+      "name": "Karl Marx",
+      "aliases": [
+       "Marx"
+      ]
+     },
+     {
+      "name": "Voltaire",
+      "aliases": []
+     },
+     {
+      "name": "Rousseau",
+      "aliases": [
+       "Jean-Jacques Rousseau"
+      ]
+     },
+     {
+      "name": "Epicurus",
+      "aliases": []
+     },
+     {
+      "name": "Seneca",
+      "aliases": [
+       "Seneca the Younger"
+      ]
+     },
+     {
+      "name": "Marcus Aurelius",
+      "aliases": []
+     },
+     {
+      "name": "Epictetus",
+      "aliases": []
+     },
+     {
+      "name": "Diogenes",
+      "aliases": []
+     },
+     {
+      "name": "Thales",
+      "aliases": []
+     },
+     {
+      "name": "Heraclitus",
+      "aliases": []
+     },
+     {
+      "name": "Parmenides",
+      "aliases": []
+     },
+     {
+      "name": "Zeno of Elea",
+      "aliases": [
+       "Zeno"
+      ]
+     },
+     {
+      "name": "Democritus",
+      "aliases": []
+     },
+     {
+      "name": "Anaximander",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Anaximenes",
+      "aliases": []
+     },
+     {
+      "name": "Empedocles",
+      "aliases": []
+     },
+     {
+      "name": "Protagoras",
+      "aliases": []
+     },
+     {
+      "name": "Pyrrho",
+      "aliases": []
+     },
+     {
+      "name": "Plotinus",
+      "aliases": []
+     },
+     {
+      "name": "Cicero",
+      "aliases": []
+     },
+     {
+      "name": "Lucretius",
+      "aliases": []
+     },
+     {
+      "name": "Boethius",
+      "aliases": []
+     },
+     {
+      "name": "Augustine",
+      "aliases": [
+       "St Augustine",
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "name": "Thomas Aquinas",
+      "aliases": [
+       "Aquinas",
+       "St Thomas Aquinas"
+      ]
+     },
+     {
+      "name": "Anselm",
+      "aliases": [
+       "Anselm of Canterbury"
+      ]
+     },
+     {
+      "name": "Abelard",
+      "aliases": [
+       "Peter Abelard"
+      ]
+     },
+     {
+      "name": "Duns Scotus",
+      "aliases": []
+     },
+     {
+      "name": "William of Ockham",
+      "aliases": [
+       "Ockham",
+       "William of Occam"
+      ]
+     },
+     {
+      "name": "Roger Bacon",
+      "aliases": []
+     },
+     {
+      "name": "Francis Bacon",
+      "aliases": [
+       "Bacon"
+      ]
+     },
+     {
+      "name": "Averroes",
+      "aliases": [
+       "Ibn Rushd"
+      ]
+     },
+     {
+      "name": "Avicenna",
+      "aliases": [
+       "Ibn Sina"
+      ]
+     },
+     {
+      "name": "Al-Farabi",
+      "aliases": []
+     },
+     {
+      "name": "Al-Ghazali",
+      "aliases": [
+       "Algazel",
+       "Ghazali"
+      ]
+     },
+     {
+      "name": "Ibn Khaldun",
+      "aliases": []
+     },
+     {
+      "name": "Maimonides",
+      "aliases": [
+       "Rambam"
+      ]
+     },
+     {
+      "name": "Spinoza",
+      "aliases": [
+       "Baruch Spinoza"
+      ]
+     },
+     {
+      "name": "Leibniz",
+      "aliases": [
+       "Gottfried Leibniz"
+      ]
+     },
+     {
+      "name": "Berkeley",
+      "aliases": [
+       "George Berkeley"
+      ]
+     },
+     {
+      "name": "Hegel",
+      "aliases": [
+       "Georg Hegel"
+      ]
+     },
+     {
+      "name": "Schopenhauer",
+      "aliases": [
+       "Arthur Schopenhauer"
+      ]
+     },
+     {
+      "name": "Kierkegaard",
+      "aliases": [
+       "Søren Kierkegaard",
+       "Soren Kierkegaard"
+      ]
+     },
+     {
+      "name": "Heidegger",
+      "aliases": [
+       "Martin Heidegger"
+      ]
+     },
+     {
+      "name": "Husserl",
+      "aliases": [
+       "Edmund Husserl"
+      ]
+     },
+     {
+      "name": "Wittgenstein",
+      "aliases": [
+       "Ludwig Wittgenstein"
+      ]
+     },
+     {
+      "name": "Bertrand Russell",
+      "aliases": [
+       "Russell"
+      ]
+     },
+     {
+      "name": "Simone de Beauvoir",
+      "aliases": [
+       "de Beauvoir"
+      ]
+     },
+     {
+      "name": "Albert Camus",
+      "aliases": [
+       "Camus"
+      ]
+     },
+     {
+      "name": "Michel Foucault",
+      "aliases": [
+       "Foucault"
+      ]
+     },
+     {
+      "name": "Jacques Derrida",
+      "aliases": [
+       "Derrida"
+      ]
+     },
+     {
+      "name": "Hannah Arendt",
+      "aliases": [
+       "Arendt"
+      ]
+     },
+     {
+      "name": "John Stuart Mill",
+      "aliases": [
+       "Mill",
+       "J. S. Mill"
+      ]
+     },
+     {
+      "name": "Jeremy Bentham",
+      "aliases": [
+       "Bentham"
+      ]
+     },
+     {
+      "name": "Adam Smith",
+      "aliases": []
+     },
+     {
+      "name": "Edmund Burke",
+      "aliases": [
+       "Burke"
+      ]
+     },
+     {
+      "name": "Machiavelli",
+      "aliases": [
+       "Niccolò Machiavelli"
+      ]
+     },
+     {
+      "name": "Montesquieu",
+      "aliases": []
+     },
+     {
+      "name": "Thomas More",
+      "aliases": [
+       "Sir Thomas More"
+      ]
+     },
+     {
+      "name": "Erasmus",
+      "aliases": [
+       "Desiderius Erasmus"
+      ]
+     },
+     {
+      "name": "Pascal",
+      "aliases": [
+       "Blaise Pascal"
+      ]
+     },
+     {
+      "name": "Montaigne",
+      "aliases": [
+       "Michel de Montaigne"
+      ]
+     },
+     {
+      "name": "Giordano Bruno",
+      "aliases": [
+       "Bruno"
+      ]
+     },
+     {
+      "name": "Thomas Paine",
+      "aliases": [
+       "Paine"
+      ]
+     },
+     {
+      "name": "Mary Wollstonecraft",
+      "aliases": [
+       "Wollstonecraft"
+      ]
+     },
+     {
+      "name": "Emerson",
+      "aliases": [
+       "Ralph Waldo Emerson"
+      ]
+     },
+     {
+      "name": "Thoreau",
+      "aliases": [
+       "Henry David Thoreau"
+      ]
+     },
+     {
+      "name": "William James",
+      "aliases": []
+     },
+     {
+      "name": "John Dewey",
+      "aliases": [
+       "Dewey"
+      ]
+     },
+     {
+      "name": "Charles Sanders Peirce",
+      "aliases": [
+       "Peirce"
+      ]
+     },
+     {
+      "name": "Karl Popper",
+      "aliases": [
+       "Popper"
+      ]
+     },
+     {
+      "name": "Thomas Kuhn",
+      "aliases": [
+       "Kuhn"
+      ]
+     },
+     {
+      "name": "John Rawls",
+      "aliases": [
+       "Rawls"
+      ]
+     },
+     {
+      "name": "Isaiah Berlin",
+      "aliases": [
+       "Berlin"
+      ]
+     },
+     {
+      "name": "Lao Tzu",
+      "aliases": [
+       "Laozi",
+       "Lao Tze"
+      ]
+     },
+     {
+      "name": "Zhuangzi",
+      "aliases": [
+       "Chuang Tzu",
+       "Zhuang Zhou"
+      ]
+     },
+     {
+      "name": "Mencius",
+      "aliases": [
+       "Mengzi"
+      ]
+     },
+     {
+      "name": "Xunzi",
+      "aliases": []
+     },
+     {
+      "name": "Mozi",
+      "aliases": [
+       "Mo Tzu",
+       "Micius"
+      ]
+     },
+     {
+      "name": "Han Feizi",
+      "aliases": [
+       "Han Fei"
+      ]
+     },
+     {
+      "name": "Sun Tzu",
+      "aliases": [
+       "Sunzi"
+      ]
+     },
+     {
+      "name": "Zhu Xi",
+      "aliases": []
+     },
+     {
+      "name": "Wang Yangming",
+      "aliases": []
+     },
+     {
+      "name": "Nagarjuna",
+      "aliases": []
+     },
+     {
+      "name": "Buddha",
+      "aliases": [
+       "Siddhartha Gautama",
+       "Gautama Buddha"
+      ]
+     },
+     {
+      "name": "Adi Shankara",
+      "aliases": [
+       "Shankara",
+       "Shankaracharya"
+      ]
+     },
+     {
+      "name": "Ramanuja",
+      "aliases": []
+     },
+     {
+      "name": "Chanakya",
+      "aliases": [
+       "Kautilya"
+      ]
+     },
+     {
+      "name": "Mahavira",
+      "aliases": []
+     },
+     {
+      "name": "Dogen",
+      "aliases": []
+     },
+     {
+      "name": "Nishida Kitaro",
+      "aliases": []
+     },
+     {
+      "name": "Kukai",
+      "aliases": []
+     },
+     {
+      "name": "Ibn Arabi",
+      "aliases": []
+     },
+     {
+      "name": "Rumi",
+      "aliases": [
+       "Jalaluddin Rumi"
+      ]
+     },
+     {
+      "name": "Ibn Tufayl",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Pythagoras",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Hypatia",
+     "aliases": [
+      "Hypatia of Alexandria"
+     ]
+    },
+    "pearlBlurb": "Hypatia taught philosophy and mathematics in Alexandria around 400 CE and is one of the earliest well-documented women scholars.",
+    "validityRule": "Any historical philosopher, theologian, political thinker or major intellectual."
+   },
+   "deepCuts": [
+    {
+     "name": "Ibn Bajja",
+     "aliases": [
+      "Avempace"
+     ]
+    },
+    {
+     "name": "Al-Kindi",
+     "aliases": []
+    },
+    {
+     "name": "Suhrawardi",
+     "aliases": []
+    },
+    {
+     "name": "Mulla Sadra",
+     "aliases": []
+    },
+    {
+     "name": "Philo",
+     "aliases": [
+      "Philo of Alexandria"
+     ]
+    },
+    {
+     "name": "Origen",
+     "aliases": []
+    },
+    {
+     "name": "Tertullian",
+     "aliases": []
+    },
+    {
+     "name": "Clement of Alexandria",
+     "aliases": []
+    },
+    {
+     "name": "John Calvin",
+     "aliases": [
+      "Calvin"
+     ]
+    },
+    {
+     "name": "Martin Luther",
+     "aliases": [
+      "Luther"
+     ]
+    },
+    {
+     "name": "Jan Hus",
+     "aliases": []
+    },
+    {
+     "name": "John Wycliffe",
+     "aliases": [
+      "Wycliffe"
+     ]
+    },
+    {
+     "name": "Meister Eckhart",
+     "aliases": [
+      "Eckhart"
+     ]
+    },
+    {
+     "name": "Nicholas of Cusa",
+     "aliases": [
+      "Nicolaus Cusanus"
+     ]
+    },
+    {
+     "name": "Marsilio Ficino",
+     "aliases": []
+    },
+    {
+     "name": "Pico della Mirandola",
+     "aliases": []
+    },
+    {
+     "name": "Hugo Grotius",
+     "aliases": [
+      "Grotius"
+     ]
+    },
+    {
+     "name": "Pufendorf",
+     "aliases": [
+      "Samuel von Pufendorf"
+     ]
+    },
+    {
+     "name": "Christian Wolff",
+     "aliases": []
+    },
+    {
+     "name": "Moses Mendelssohn",
+     "aliases": [
+      "Mendelssohn"
+     ]
+    },
+    {
+     "name": "Johann Herder",
+     "aliases": [
+      "Herder"
+     ]
+    },
+    {
+     "name": "Fichte",
+     "aliases": [
+      "Johann Gottlieb Fichte"
+     ]
+    },
+    {
+     "name": "Schelling",
+     "aliases": [
+      "Friedrich Schelling"
+     ]
+    },
+    {
+     "name": "Schleiermacher",
+     "aliases": []
+    },
+    {
+     "name": "Feuerbach",
+     "aliases": [
+      "Ludwig Feuerbach"
+     ]
+    },
+    {
+     "name": "Engels",
+     "aliases": [
+      "Friedrich Engels"
+     ]
+    },
+    {
+     "name": "Max Stirner",
+     "aliases": [
+      "Stirner"
+     ]
+    },
+    {
+     "name": "Auguste Comte",
+     "aliases": [
+      "Comte"
+     ]
+    },
+    {
+     "name": "Henri Bergson",
+     "aliases": [
+      "Bergson"
+     ]
+    },
+    {
+     "name": "Émile Durkheim",
+     "aliases": [
+      "Durkheim"
+     ]
+    },
+    {
+     "name": "Max Weber",
+     "aliases": [
+      "Weber"
+     ]
+    },
+    {
+     "name": "Georg Simmel",
+     "aliases": [
+      "Simmel"
+     ]
+    },
+    {
+     "name": "Ferdinand de Saussure",
+     "aliases": [
+      "Saussure"
+     ]
+    },
+    {
+     "name": "Claude Lévi-Strauss",
+     "aliases": [
+      "Lévi-Strauss"
+     ]
+    },
+    {
+     "name": "Roland Barthes",
+     "aliases": [
+      "Barthes"
+     ]
+    },
+    {
+     "name": "Gilles Deleuze",
+     "aliases": [
+      "Deleuze"
+     ]
+    },
+    {
+     "name": "Jean Baudrillard",
+     "aliases": [
+      "Baudrillard"
+     ]
+    },
+    {
+     "name": "Maurice Merleau-Ponty",
+     "aliases": [
+      "Merleau-Ponty"
+     ]
+    },
+    {
+     "name": "Emmanuel Levinas",
+     "aliases": [
+      "Levinas"
+     ]
+    },
+    {
+     "name": "Gabriel Marcel",
+     "aliases": []
+    },
+    {
+     "name": "Paul Ricoeur",
+     "aliases": [
+      "Ricœur"
+     ]
+    },
+    {
+     "name": "Louis Althusser",
+     "aliases": [
+      "Althusser"
+     ]
+    },
+    {
+     "name": "Hans-Georg Gadamer",
+     "aliases": [
+      "Gadamer"
+     ]
+    },
+    {
+     "name": "Theodor Adorno",
+     "aliases": [
+      "Adorno"
+     ]
+    },
+    {
+     "name": "Max Horkheimer",
+     "aliases": [
+      "Horkheimer"
+     ]
+    },
+    {
+     "name": "Herbert Marcuse",
+     "aliases": [
+      "Marcuse"
+     ]
+    },
+    {
+     "name": "Walter Benjamin",
+     "aliases": []
+    },
+    {
+     "name": "Antonio Gramsci",
+     "aliases": [
+      "Gramsci"
+     ]
+    },
+    {
+     "name": "Georg Lukács",
+     "aliases": [
+      "Lukács"
+     ]
+    },
+    {
+     "name": "Ernst Bloch",
+     "aliases": []
+    },
+    {
+     "name": "Rudolf Carnap",
+     "aliases": [
+      "Carnap"
+     ]
+    },
+    {
+     "name": "Gottlob Frege",
+     "aliases": [
+      "Frege"
+     ]
+    },
+    {
+     "name": "Moritz Schlick",
+     "aliases": []
+    },
+    {
+     "name": "Alfred Tarski",
+     "aliases": [
+      "Tarski"
+     ]
+    },
+    {
+     "name": "Kurt Gödel",
+     "aliases": [
+      "Gödel"
+     ]
+    },
+    {
+     "name": "W. V. Quine",
+     "aliases": [
+      "Quine"
+     ]
+    },
+    {
+     "name": "Saul Kripke",
+     "aliases": [
+      "Kripke"
+     ]
+    },
+    {
+     "name": "Gilbert Ryle",
+     "aliases": [
+      "Ryle"
+     ]
+    },
+    {
+     "name": "J. L. Austin",
+     "aliases": [
+      "Austin"
+     ]
+    },
+    {
+     "name": "A. J. Ayer",
+     "aliases": [
+      "Ayer",
+      "Alfred Ayer"
+     ]
+    },
+    {
+     "name": "G. E. Moore",
+     "aliases": [
+      "Moore"
+     ]
+    },
+    {
+     "name": "Alfred North Whitehead",
+     "aliases": [
+      "Whitehead"
+     ]
+    },
+    {
+     "name": "Elizabeth Anscombe",
+     "aliases": [
+      "Anscombe"
+     ]
+    },
+    {
+     "name": "Philippa Foot",
+     "aliases": []
+    },
+    {
+     "name": "Iris Murdoch",
+     "aliases": []
+    },
+    {
+     "name": "Mary Midgley",
+     "aliases": []
+    },
+    {
+     "name": "Alasdair MacIntyre",
+     "aliases": [
+      "MacIntyre"
+     ]
+    },
+    {
+     "name": "Derek Parfit",
+     "aliases": [
+      "Parfit"
+     ]
+    },
+    {
+     "name": "Robert Nozick",
+     "aliases": [
+      "Nozick"
+     ]
+    },
+    {
+     "name": "Richard Rorty",
+     "aliases": [
+      "Rorty"
+     ]
+    },
+    {
+     "name": "Hilary Putnam",
+     "aliases": [
+      "Putnam"
+     ]
+    },
+    {
+     "name": "Daniel Dennett",
+     "aliases": [
+      "Dennett"
+     ]
+    },
+    {
+     "name": "Anaxagoras",
+     "aliases": []
+    },
+    {
+     "name": "Xenophanes",
+     "aliases": []
+    },
+    {
+     "name": "Leucippus",
+     "aliases": []
+    },
+    {
+     "name": "Gorgias",
+     "aliases": []
+    },
+    {
+     "name": "Antisthenes",
+     "aliases": []
+    },
+    {
+     "name": "Zeno of Citium",
+     "aliases": []
+    },
+    {
+     "name": "Chrysippus",
+     "aliases": []
+    },
+    {
+     "name": "Cleanthes",
+     "aliases": []
+    },
+    {
+     "name": "Posidonius",
+     "aliases": []
+    },
+    {
+     "name": "Carneades",
+     "aliases": []
+    },
+    {
+     "name": "Arcesilaus",
+     "aliases": []
+    },
+    {
+     "name": "Theophrastus",
+     "aliases": []
+    },
+    {
+     "name": "Speusippus",
+     "aliases": []
+    },
+    {
+     "name": "Xenocrates",
+     "aliases": []
+    },
+    {
+     "name": "Porphyry",
+     "aliases": []
+    },
+    {
+     "name": "Iamblichus",
+     "aliases": []
+    },
+    {
+     "name": "Proclus",
+     "aliases": []
+    },
+    {
+     "name": "Sextus Empiricus",
+     "aliases": []
+    },
+    {
+     "name": "Plutarch",
+     "aliases": []
+    },
+    {
+     "name": "Lucian",
+     "aliases": []
+    },
+    {
+     "name": "Damascius",
+     "aliases": []
+    },
+    {
+     "name": "Olympiodorus",
+     "aliases": []
+    },
+    {
+     "name": "John Philoponus",
+     "aliases": [
+      "Philoponus"
+     ]
+    },
+    {
+     "name": "Simplicius",
+     "aliases": []
+    },
+    {
+     "name": "John Scotus Eriugena",
+     "aliases": [
+      "Eriugena"
+     ]
+    },
+    {
+     "name": "Bonaventure",
+     "aliases": [
+      "St Bonaventure"
+     ]
+    },
+    {
+     "name": "Albertus Magnus",
+     "aliases": [
+      "Albert the Great"
+     ]
+    },
+    {
+     "name": "Siger of Brabant",
+     "aliases": []
+    },
+    {
+     "name": "Henry of Ghent",
+     "aliases": []
+    },
+    {
+     "name": "Giles of Rome",
+     "aliases": []
+    },
+    {
+     "name": "Marsilius of Padua",
+     "aliases": []
+    },
+    {
+     "name": "John Buridan",
+     "aliases": [
+      "Buridan"
+     ]
+    },
+    {
+     "name": "Nicole Oresme",
+     "aliases": [
+      "Oresme"
+     ]
+    },
+    {
+     "name": "Francisco Suárez",
+     "aliases": [
+      "Suárez"
+     ]
+    },
+    {
+     "name": "Francisco de Vitoria",
+     "aliases": [
+      "Vitoria"
+     ]
+    },
+    {
+     "name": "Bartolomé de las Casas",
+     "aliases": [
+      "Las Casas"
+     ]
+    },
+    {
+     "name": "Tommaso Campanella",
+     "aliases": [
+      "Campanella"
+     ]
+    },
+    {
+     "name": "Bernardino Telesio",
+     "aliases": [
+      "Telesio"
+     ]
+    },
+    {
+     "name": "Pietro Pomponazzi",
+     "aliases": [
+      "Pomponazzi"
+     ]
+    },
+    {
+     "name": "Lorenzo Valla",
+     "aliases": [
+      "Valla"
+     ]
+    },
+    {
+     "name": "Leon Battista Alberti",
+     "aliases": [
+      "Alberti"
+     ]
+    },
+    {
+     "name": "Jean Bodin",
+     "aliases": [
+      "Bodin"
+     ]
+    },
+    {
+     "name": "Étienne de La Boétie",
+     "aliases": [
+      "La Boétie"
+     ]
+    },
+    {
+     "name": "Pierre Gassendi",
+     "aliases": [
+      "Gassendi"
+     ]
+    },
+    {
+     "name": "Malebranche",
+     "aliases": [
+      "Nicolas Malebranche"
+     ]
+    },
+    {
+     "name": "Pierre Bayle",
+     "aliases": [
+      "Bayle"
+     ]
+    },
+    {
+     "name": "Diderot",
+     "aliases": [
+      "Denis Diderot"
+     ]
+    },
+    {
+     "name": "d'Alembert",
+     "aliases": [
+      "Jean le Rond d'Alembert"
+     ]
+    },
+    {
+     "name": "Condorcet",
+     "aliases": []
+    },
+    {
+     "name": "Helvétius",
+     "aliases": []
+    },
+    {
+     "name": "La Mettrie",
+     "aliases": []
+    },
+    {
+     "name": "Holbach",
+     "aliases": [
+      "d'Holbach",
+      "Baron d'Holbach"
+     ]
+    },
+    {
+     "name": "Condillac",
+     "aliases": []
+    },
+    {
+     "name": "Henri de Saint-Simon",
+     "aliases": [
+      "Saint-Simon"
+     ]
+    },
+    {
+     "name": "Charles Fourier",
+     "aliases": [
+      "Fourier"
+     ]
+    },
+    {
+     "name": "Pierre-Joseph Proudhon",
+     "aliases": [
+      "Proudhon"
+     ]
+    },
+    {
+     "name": "Mikhail Bakunin",
+     "aliases": [
+      "Bakunin"
+     ]
+    },
+    {
+     "name": "Peter Kropotkin",
+     "aliases": [
+      "Kropotkin"
+     ]
+    },
+    {
+     "name": "Leo Tolstoy",
+     "aliases": [
+      "Tolstoy"
+     ]
+    },
+    {
+     "name": "Vladimir Solovyov",
+     "aliases": [
+      "Solovyov"
+     ]
+    },
+    {
+     "name": "Nikolai Berdyaev",
+     "aliases": [
+      "Berdyaev"
+     ]
+    },
+    {
+     "name": "Mikhail Bakhtin",
+     "aliases": [
+      "Bakhtin"
+     ]
+    },
+    {
+     "name": "Alexandre Kojève",
+     "aliases": [
+      "Kojève"
+     ]
+    },
+    {
+     "name": "Simone Weil",
+     "aliases": [
+      "Weil"
+     ]
+    },
+    {
+     "name": "Karl Jaspers",
+     "aliases": [
+      "Jaspers"
+     ]
+    },
+    {
+     "name": "Ernst Cassirer",
+     "aliases": [
+      "Cassirer"
+     ]
+    },
+    {
+     "name": "Oswald Spengler",
+     "aliases": [
+      "Spengler"
+     ]
+    },
+    {
+     "name": "José Ortega y Gasset",
+     "aliases": [
+      "Ortega y Gasset"
+     ]
+    },
+    {
+     "name": "Miguel de Unamuno",
+     "aliases": [
+      "Unamuno"
+     ]
+    },
+    {
+     "name": "George Santayana",
+     "aliases": [
+      "Santayana"
+     ]
+    },
+    {
+     "name": "Paulo Freire",
+     "aliases": [
+      "Freire"
+     ]
+    },
+    {
+     "name": "Frantz Fanon",
+     "aliases": [
+      "Fanon"
+     ]
+    },
+    {
+     "name": "Edward Said",
+     "aliases": [
+      "Said"
+     ]
+    },
+    {
+     "name": "Rabindranath Tagore",
+     "aliases": [
+      "Tagore"
+     ]
+    },
+    {
+     "name": "Sri Aurobindo",
+     "aliases": [
+      "Aurobindo"
+     ]
+    },
+    {
+     "name": "Swami Vivekananda",
+     "aliases": [
+      "Vivekananda"
+     ]
+    },
+    {
+     "name": "Mahatma Gandhi",
+     "aliases": [
+      "Gandhi"
+     ]
+    },
+    {
+     "name": "Jiddu Krishnamurti",
+     "aliases": [
+      "Krishnamurti"
+     ]
+    },
+    {
+     "name": "Ananda Coomaraswamy",
+     "aliases": [
+      "Coomaraswamy"
+     ]
+    },
+    {
+     "name": "Kitarō Nishida",
+     "aliases": []
+    },
+    {
+     "name": "Watsuji Tetsuro",
+     "aliases": [
+      "Tetsuro Watsuji"
+     ]
+    },
+    {
+     "name": "Fukuzawa Yukichi",
+     "aliases": [
+      "Yukichi Fukuzawa"
+     ]
+    },
+    {
+     "name": "Motoori Norinaga",
+     "aliases": [
+      "Norinaga"
+     ]
+    },
+    {
+     "name": "Ito Jinsai",
+     "aliases": []
+    },
+    {
+     "name": "Ogyu Sorai",
+     "aliases": []
+    },
+    {
+     "name": "Zhou Dunyi",
+     "aliases": []
+    },
+    {
+     "name": "Cheng Hao",
+     "aliases": []
+    },
+    {
+     "name": "Cheng Yi",
+     "aliases": []
+    },
+    {
+     "name": "Zhang Zai",
+     "aliases": []
+    },
+    {
+     "name": "Dong Zhongshu",
+     "aliases": []
+    },
+    {
+     "name": "Wang Chong",
+     "aliases": []
+    },
+    {
+     "name": "Liu Zongyuan",
+     "aliases": []
+    },
+    {
+     "name": "Han Yu",
+     "aliases": []
+    },
+    {
+     "name": "Kang Youwei",
+     "aliases": []
+    },
+    {
+     "name": "Liang Qichao",
+     "aliases": []
+    },
+    {
+     "name": "Hu Shih",
+     "aliases": [
+      "Hu Shi"
+     ]
+    },
+    {
+     "name": "Feng Youlan",
+     "aliases": [
+      "Fung Yu-lan"
+     ]
+    },
+    {
+     "name": "Yi Hwang",
+     "aliases": [
+      "Toegye"
+     ]
+    },
+    {
+     "name": "Yi I",
+     "aliases": [
+      "Yulgok"
+     ]
+    },
+    {
+     "name": "Wonhyo",
+     "aliases": []
+    },
+    {
+     "name": "Jinul",
+     "aliases": []
+    },
+    {
+     "name": "Dharmakirti",
+     "aliases": []
+    },
+    {
+     "name": "Dignaga",
+     "aliases": []
+    },
+    {
+     "name": "Vasubandhu",
+     "aliases": []
+    },
+    {
+     "name": "Asanga",
+     "aliases": []
+    },
+    {
+     "name": "Bhartrihari",
+     "aliases": []
+    },
+    {
+     "name": "Patanjali",
+     "aliases": []
+    },
+    {
+     "name": "Kapila",
+     "aliases": []
+    },
+    {
+     "name": "Kanada",
+     "aliases": []
+    },
+    {
+     "name": "Jaimini",
+     "aliases": []
+    },
+    {
+     "name": "Madhva",
+     "aliases": [
+      "Madhvacharya"
+     ]
+    },
+    {
+     "name": "Nimbarka",
+     "aliases": []
+    },
+    {
+     "name": "Vallabha",
+     "aliases": [
+      "Vallabhacharya"
+     ]
+    },
+    {
+     "name": "Basava",
+     "aliases": []
+    },
+    {
+     "name": "Kabir",
+     "aliases": []
+    },
+    {
+     "name": "Nanak",
+     "aliases": [
+      "Guru Nanak"
+     ]
+    },
+    {
+     "name": "Allama Iqbal",
+     "aliases": [
+      "Iqbal"
+     ]
+    },
+    {
+     "name": "Muhammad Abduh",
+     "aliases": [
+      "Abduh"
+     ]
+    },
+    {
+     "name": "Jamal al-Din al-Afghani",
+     "aliases": [
+      "Al-Afghani"
+     ]
+    },
+    {
+     "name": "Ali Shariati",
+     "aliases": [
+      "Shariati"
+     ]
+    },
+    {
+     "name": "Ibn Taymiyyah",
+     "aliases": [
+      "Ibn Taymiyya"
+     ]
+    },
+    {
+     "name": "Al-Razi",
+     "aliases": [
+      "Razi",
+      "Rhazes"
+     ]
+    },
+    {
+     "name": "Al-Biruni",
+     "aliases": []
+    },
+    {
+     "name": "Nasir al-Din Tusi",
+     "aliases": [
+      "Tusi"
+     ]
+    },
+    {
+     "name": "Ibn Hazm",
+     "aliases": []
+    },
+    {
+     "name": "Ibn Masarra",
+     "aliases": []
+    },
+    {
+     "name": "Ibn Sab'in",
+     "aliases": []
+    },
+    {
+     "name": "Sa'adia Gaon",
+     "aliases": []
+    },
+    {
+     "name": "Yehuda Halevi",
+     "aliases": [
+      "Judah Halevi"
+     ]
+    },
+    {
+     "name": "Gersonides",
+     "aliases": [
+      "Levi ben Gershon"
+     ]
+    },
+    {
+     "name": "Hasdai Crescas",
+     "aliases": [
+      "Crescas"
+     ]
+    },
+    {
+     "name": "Joseph Albo",
+     "aliases": [
+      "Albo"
+     ]
+    },
+    {
+     "name": "Martin Buber",
+     "aliases": [
+      "Buber"
+     ]
+    },
+    {
+     "name": "Franz Rosenzweig",
+     "aliases": [
+      "Rosenzweig"
+     ]
+    },
+    {
+     "name": "Hermann Cohen",
+     "aliases": []
+    },
+    {
+     "name": "Abraham Joshua Heschel",
+     "aliases": [
+      "Heschel"
+     ]
+    },
+    {
+     "name": "Emil Cioran",
+     "aliases": [
+      "Cioran"
+     ]
+    },
+    {
+     "name": "Mircea Eliade",
+     "aliases": [
+      "Eliade"
+     ]
+    },
+    {
+     "name": "Jan Patočka",
+     "aliases": [
+      "Patočka"
+     ]
+    },
+    {
+     "name": "Roman Ingarden",
+     "aliases": [
+      "Ingarden"
+     ]
+    },
+    {
+     "name": "Leszek Kołakowski",
+     "aliases": [
+      "Leszek Kolakowski",
+      "Kolakowski"
+     ]
+    },
+    {
+     "name": "Umberto Eco",
+     "aliases": [
+      "Eco"
+     ]
+    },
+    {
+     "name": "Benedetto Croce",
+     "aliases": [
+      "Croce"
+     ]
+    },
+    {
+     "name": "Giovanni Gentile",
+     "aliases": [
+      "Gentile"
+     ]
+    },
+    {
+     "name": "Giambattista Vico",
+     "aliases": [
+      "Vico",
+      "Giovanni Battista Vico"
+     ]
+    },
+    {
+     "name": "Cesare Beccaria",
+     "aliases": [
+      "Beccaria"
+     ]
+    },
+    {
+     "name": "Norberto Bobbio",
+     "aliases": [
+      "Bobbio"
+     ]
+    },
+    {
+     "name": "Tsongkhapa",
+     "aliases": []
+    }
+   ]
+  }
+ ]
+}
