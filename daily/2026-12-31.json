@@ -1,0 +1,8679 @@
+{
+  "date": "2026-12-31",
+  "number": 28,
+  "rounds": [
+    {
+      "prompt": "Name a rice, potato or egg dish",
+      "category": "Food",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Fried Rice",
+            "aliases": [
+              "Egg Fried Rice"
+            ]
+          },
+          {
+            "name": "Omelette",
+            "aliases": [
+              "Omelet"
+            ]
+          },
+          {
+            "name": "Mashed Potatoes",
+            "aliases": [
+              "Mashed Potato",
+              "Mash"
+            ]
+          },
+          {
+            "name": "French Fries",
+            "aliases": [
+              "Fries",
+              "Chips"
+            ]
+          },
+          {
+            "name": "Scrambled Eggs",
+            "aliases": [
+              "Scrambled Egg"
+            ]
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Risotto",
+            "aliases": []
+          },
+          {
+            "name": "Paella",
+            "aliases": []
+          },
+          {
+            "name": "Sushi",
+            "aliases": []
+          },
+          {
+            "name": "Biryani",
+            "aliases": []
+          },
+          {
+            "name": "Roast Potatoes",
+            "aliases": [
+              "Roasties"
+            ]
+          },
+          {
+            "name": "Baked Potato",
+            "aliases": [
+              "Jacket Potato"
+            ]
+          },
+          {
+            "name": "Boiled Egg",
+            "aliases": [
+              "Hard-Boiled Egg",
+              "Soft-Boiled Egg"
+            ]
+          },
+          {
+            "name": "Fried Egg",
+            "aliases": []
+          },
+          {
+            "name": "Poached Egg",
+            "aliases": []
+          },
+          {
+            "name": "Eggs Benedict",
+            "aliases": []
+          },
+          {
+            "name": "Hash Browns",
+            "aliases": [
+              "Hash Brown"
+            ]
+          },
+          {
+            "name": "Potato Salad",
+            "aliases": []
+          },
+          {
+            "name": "Gnocchi",
+            "aliases": []
+          },
+          {
+            "name": "Rice Pudding",
+            "aliases": []
+          },
+          {
+            "name": "Jollof Rice",
+            "aliases": [
+              "Jollof"
+            ]
+          },
+          {
+            "name": "Nasi Goreng",
+            "aliases": []
+          },
+          {
+            "name": "Pilaf",
+            "aliases": [
+              "Pilau",
+              "Plov",
+              "Pulao"
+            ]
+          },
+          {
+            "name": "Congee",
+            "aliases": [
+              "Rice Porridge",
+              "Jook"
+            ]
+          },
+          {
+            "name": "Quiche",
+            "aliases": [
+              "Quiche Lorraine"
+            ]
+          },
+          {
+            "name": "Spanish Omelette",
+            "aliases": [
+              "Tortilla Espanola",
+              "Tortilla de Patatas"
+            ]
+          }
+        ],
+        "rare": [
+          {
+            "name": "Potato Wedges",
+            "aliases": [
+              "Wedges"
+            ]
+          },
+          {
+            "name": "Egg Salad",
+            "aliases": []
+          },
+          {
+            "name": "Deviled Eggs",
+            "aliases": [
+              "Devilled Eggs"
+            ]
+          },
+          {
+            "name": "Frittata",
+            "aliases": []
+          },
+          {
+            "name": "Shakshuka",
+            "aliases": [
+              "Shakshouka"
+            ]
+          },
+          {
+            "name": "Poutine",
+            "aliases": []
+          },
+          {
+            "name": "Latkes",
+            "aliases": [
+              "Latke",
+              "Potato Pancakes"
+            ]
+          },
+          {
+            "name": "Rosti",
+            "aliases": [
+              "Rösti"
+            ]
+          },
+          {
+            "name": "Boxty",
+            "aliases": []
+          },
+          {
+            "name": "Bubble and Squeak",
+            "aliases": []
+          },
+          {
+            "name": "Dauphinoise Potatoes",
+            "aliases": [
+              "Gratin Dauphinois",
+              "Potatoes Dauphinoise"
+            ]
+          },
+          {
+            "name": "Duchess Potatoes",
+            "aliases": []
+          },
+          {
+            "name": "Pommes Anna",
+            "aliases": [
+              "Potatoes Anna"
+            ]
+          },
+          {
+            "name": "Hasselback Potatoes",
+            "aliases": []
+          },
+          {
+            "name": "Aligot",
+            "aliases": []
+          },
+          {
+            "name": "Patatas Bravas",
+            "aliases": [
+              "Bravas"
+            ]
+          },
+          {
+            "name": "Papas Arrugadas",
+            "aliases": [
+              "Canarian Wrinkled Potatoes"
+            ]
+          },
+          {
+            "name": "Papa a la Huancaina",
+            "aliases": [
+              "Papas a la Huancaina"
+            ]
+          },
+          {
+            "name": "Causa",
+            "aliases": [
+              "Causa Limena"
+            ]
+          },
+          {
+            "name": "Aloo Gobi",
+            "aliases": []
+          },
+          {
+            "name": "Aloo Paratha",
+            "aliases": []
+          },
+          {
+            "name": "Aloo Tikki",
+            "aliases": []
+          },
+          {
+            "name": "Dum Aloo",
+            "aliases": []
+          },
+          {
+            "name": "Bombay Potatoes",
+            "aliases": [
+              "Bombay Aloo"
+            ]
+          },
+          {
+            "name": "Kartoffelpuffer",
+            "aliases": [
+              "Reibekuchen"
+            ]
+          },
+          {
+            "name": "Potato Dumplings",
+            "aliases": [
+              "Kartoffelkloesse"
+            ]
+          },
+          {
+            "name": "Champ",
+            "aliases": []
+          },
+          {
+            "name": "Rumbledethumps",
+            "aliases": []
+          },
+          {
+            "name": "Stovies",
+            "aliases": []
+          },
+          {
+            "name": "Tattie Scones",
+            "aliases": [
+              "Potato Scones"
+            ]
+          },
+          {
+            "name": "Potato Farls",
+            "aliases": [
+              "Farl"
+            ]
+          },
+          {
+            "name": "Fondant Potatoes",
+            "aliases": []
+          },
+          {
+            "name": "Pommes Frites",
+            "aliases": []
+          },
+          {
+            "name": "Tater Tots",
+            "aliases": [
+              "Tater Tot"
+            ]
+          },
+          {
+            "name": "Curly Fries",
+            "aliases": []
+          },
+          {
+            "name": "Waffle Fries",
+            "aliases": []
+          },
+          {
+            "name": "Potato Skins",
+            "aliases": []
+          },
+          {
+            "name": "Twice-Baked Potatoes",
+            "aliases": []
+          },
+          {
+            "name": "Scalloped Potatoes",
+            "aliases": []
+          },
+          {
+            "name": "Home Fries",
+            "aliases": []
+          },
+          {
+            "name": "Sweet Potato Fries",
+            "aliases": []
+          },
+          {
+            "name": "Candied Yams",
+            "aliases": []
+          },
+          {
+            "name": "Onigiri",
+            "aliases": [
+              "Rice Ball"
+            ]
+          },
+          {
+            "name": "Chirashi",
+            "aliases": []
+          },
+          {
+            "name": "Donburi",
+            "aliases": [
+              "Rice Bowl"
+            ]
+          },
+          {
+            "name": "Katsudon",
+            "aliases": []
+          },
+          {
+            "name": "Oyakodon",
+            "aliases": []
+          },
+          {
+            "name": "Gyudon",
+            "aliases": []
+          },
+          {
+            "name": "Bibimbap",
+            "aliases": []
+          },
+          {
+            "name": "Kimbap",
+            "aliases": [
+              "Gimbap"
+            ]
+          },
+          {
+            "name": "Nasi Lemak",
+            "aliases": []
+          },
+          {
+            "name": "Nasi Kuning",
+            "aliases": []
+          },
+          {
+            "name": "Nasi Uduk",
+            "aliases": []
+          },
+          {
+            "name": "Nasi Campur",
+            "aliases": []
+          },
+          {
+            "name": "Hainanese Chicken Rice",
+            "aliases": [
+              "Chicken Rice"
+            ]
+          },
+          {
+            "name": "Khao Pad",
+            "aliases": [
+              "Thai Fried Rice"
+            ]
+          },
+          {
+            "name": "Mango Sticky Rice",
+            "aliases": [
+              "Khao Niao Mamuang"
+            ]
+          },
+          {
+            "name": "Sticky Rice",
+            "aliases": []
+          },
+          {
+            "name": "Khao Man Gai",
+            "aliases": []
+          },
+          {
+            "name": "Ketupat",
+            "aliases": []
+          },
+          {
+            "name": "Lontong",
+            "aliases": []
+          },
+          {
+            "name": "Bubur Ayam",
+            "aliases": []
+          },
+          {
+            "name": "Hyderabadi Biryani",
+            "aliases": []
+          },
+          {
+            "name": "Khichdi",
+            "aliases": [
+              "Kitchari",
+              "Kichri"
+            ]
+          },
+          {
+            "name": "Pongal",
+            "aliases": []
+          },
+          {
+            "name": "Lemon Rice",
+            "aliases": []
+          },
+          {
+            "name": "Curd Rice",
+            "aliases": [
+              "Thayir Sadam"
+            ]
+          },
+          {
+            "name": "Tamarind Rice",
+            "aliases": [
+              "Pulihora"
+            ]
+          },
+          {
+            "name": "Bisi Bele Bath",
+            "aliases": []
+          },
+          {
+            "name": "Jeera Rice",
+            "aliases": []
+          },
+          {
+            "name": "Kheer",
+            "aliases": []
+          },
+          {
+            "name": "Phirni",
+            "aliases": []
+          },
+          {
+            "name": "Zarda",
+            "aliases": []
+          },
+          {
+            "name": "Chelo",
+            "aliases": []
+          },
+          {
+            "name": "Mujaddara",
+            "aliases": [
+              "Mujadara"
+            ]
+          },
+          {
+            "name": "Kabsa",
+            "aliases": []
+          },
+          {
+            "name": "Machboos",
+            "aliases": []
+          },
+          {
+            "name": "Maqluba",
+            "aliases": []
+          },
+          {
+            "name": "Waakye",
+            "aliases": []
+          },
+          {
+            "name": "Thieboudienne",
+            "aliases": [
+              "Ceebu Jen"
+            ]
+          },
+          {
+            "name": "Rice and Peas",
+            "aliases": []
+          },
+          {
+            "name": "Moros y Cristianos",
+            "aliases": [
+              "Congri"
+            ]
+          },
+          {
+            "name": "Gallo Pinto",
+            "aliases": []
+          },
+          {
+            "name": "Arroz Verde",
+            "aliases": []
+          },
+          {
+            "name": "Arroz Negro",
+            "aliases": [
+              "Black Rice"
+            ]
+          },
+          {
+            "name": "Arroz Chaufa",
+            "aliases": [
+              "Chaufa"
+            ]
+          },
+          {
+            "name": "Hoppin' John",
+            "aliases": []
+          },
+          {
+            "name": "Dirty Rice",
+            "aliases": []
+          },
+          {
+            "name": "Red Beans and Rice",
+            "aliases": []
+          },
+          {
+            "name": "Jambalaya",
+            "aliases": []
+          },
+          {
+            "name": "Arroz con Leche",
+            "aliases": []
+          },
+          {
+            "name": "Risi e Bisi",
+            "aliases": []
+          },
+          {
+            "name": "Arancini",
+            "aliases": []
+          },
+          {
+            "name": "Suppli",
+            "aliases": []
+          },
+          {
+            "name": "Sartu",
+            "aliases": []
+          },
+          {
+            "name": "Riso al Salto",
+            "aliases": []
+          },
+          {
+            "name": "Risotto alla Milanese",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Kedgeree",
+            "aliases": [
+              "Kedgeree Rice"
+            ]
+          },
+          {
+            "name": "Colcannon",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Tahdig",
+          "aliases": [
+            "Tahdeeg",
+            "Persian Crispy Rice"
+          ]
+        },
+        "pearlBlurb": "The golden, crunchy crust scraped from the bottom of a Persian rice pot is the part everyone fights over.",
+        "validityRule": "Any dish whose main ingredient is rice, potatoes or eggs, from any cuisine."
+      },
+      "deepCuts": [
+        {
+          "name": "Huevos Rancheros",
+          "aliases": []
+        },
+        {
+          "name": "Huevos Revueltos",
+          "aliases": []
+        },
+        {
+          "name": "Menemen",
+          "aliases": []
+        },
+        {
+          "name": "Cilbir",
+          "aliases": [
+            "Çılbır",
+            "Turkish Eggs"
+          ]
+        },
+        {
+          "name": "Eggs Florentine",
+          "aliases": []
+        },
+        {
+          "name": "Eggs Royale",
+          "aliases": []
+        },
+        {
+          "name": "Eggs Sardou",
+          "aliases": []
+        },
+        {
+          "name": "Egg Foo Young",
+          "aliases": [
+            "Egg Fu Yung"
+          ]
+        },
+        {
+          "name": "Egg Drop Soup",
+          "aliases": []
+        },
+        {
+          "name": "Tea Eggs",
+          "aliases": []
+        },
+        {
+          "name": "Century Egg",
+          "aliases": [
+            "Thousand-Year Egg"
+          ]
+        },
+        {
+          "name": "Salted Egg",
+          "aliases": []
+        },
+        {
+          "name": "Scotch Egg",
+          "aliases": []
+        },
+        {
+          "name": "Pickled Egg",
+          "aliases": []
+        },
+        {
+          "name": "Egg Mayonnaise",
+          "aliases": [
+            "Egg Mayo"
+          ]
+        },
+        {
+          "name": "Tamagoyaki",
+          "aliases": []
+        },
+        {
+          "name": "Chawanmushi",
+          "aliases": []
+        },
+        {
+          "name": "Kuku Sabzi",
+          "aliases": []
+        },
+        {
+          "name": "Egg Bhurji",
+          "aliases": [
+            "Anda Bhurji"
+          ]
+        },
+        {
+          "name": "Egg Curry",
+          "aliases": [
+            "Anda Curry"
+          ]
+        },
+        {
+          "name": "Eggah",
+          "aliases": [
+            "Ejjeh"
+          ]
+        },
+        {
+          "name": "Balut",
+          "aliases": []
+        },
+        {
+          "name": "Eggs in Purgatory",
+          "aliases": [
+            "Uova in Purgatorio"
+          ]
+        },
+        {
+          "name": "Eggs en Cocotte",
+          "aliases": [
+            "Oeufs en Cocotte"
+          ]
+        },
+        {
+          "name": "Oeufs Mayonnaise",
+          "aliases": []
+        },
+        {
+          "name": "Oeufs en Meurette",
+          "aliases": []
+        },
+        {
+          "name": "Eggs Mimosa",
+          "aliases": []
+        },
+        {
+          "name": "Souffle",
+          "aliases": [
+            "Soufflé"
+          ]
+        },
+        {
+          "name": "Piperade",
+          "aliases": []
+        },
+        {
+          "name": "Chakchouka",
+          "aliases": []
+        },
+        {
+          "name": "Egg in a Basket",
+          "aliases": [
+            "Egg in a Hole"
+          ]
+        },
+        {
+          "name": "Shirred Eggs",
+          "aliases": [
+            "Baked Eggs"
+          ]
+        },
+        {
+          "name": "Coddled Eggs",
+          "aliases": []
+        },
+        {
+          "name": "Steamed Egg",
+          "aliases": [
+            "Gyeran-jjim"
+          ]
+        },
+        {
+          "name": "Gyeran Mari",
+          "aliases": [
+            "Korean Rolled Omelette"
+          ]
+        },
+        {
+          "name": "Kai Jeow",
+          "aliases": [
+            "Thai Omelette"
+          ]
+        },
+        {
+          "name": "Khai Palo",
+          "aliases": []
+        },
+        {
+          "name": "Zongzi",
+          "aliases": [
+            "Rice Dumplings"
+          ]
+        },
+        {
+          "name": "Lotus Leaf Rice",
+          "aliases": []
+        },
+        {
+          "name": "Claypot Rice",
+          "aliases": []
+        },
+        {
+          "name": "Yangzhou Fried Rice",
+          "aliases": []
+        },
+        {
+          "name": "Nasi Liwet",
+          "aliases": []
+        },
+        {
+          "name": "Nasi Padang",
+          "aliases": []
+        },
+        {
+          "name": "Idli",
+          "aliases": []
+        },
+        {
+          "name": "Dosa",
+          "aliases": []
+        },
+        {
+          "name": "Upma",
+          "aliases": []
+        },
+        {
+          "name": "Poha",
+          "aliases": []
+        },
+        {
+          "name": "Puttu",
+          "aliases": []
+        },
+        {
+          "name": "Appam",
+          "aliases": []
+        },
+        {
+          "name": "Pakhala",
+          "aliases": []
+        },
+        {
+          "name": "Arroz Caldoso",
+          "aliases": []
+        },
+        {
+          "name": "Arroz a la Cubana",
+          "aliases": []
+        },
+        {
+          "name": "Arroz con Gandules",
+          "aliases": []
+        },
+        {
+          "name": "Tortilla Francesa",
+          "aliases": []
+        },
+        {
+          "name": "Patatas a lo Pobre",
+          "aliases": []
+        },
+        {
+          "name": "Patatas Panadera",
+          "aliases": []
+        },
+        {
+          "name": "Papas Fritas",
+          "aliases": []
+        },
+        {
+          "name": "Papas Rellenas",
+          "aliases": []
+        },
+        {
+          "name": "Pommes Dauphine",
+          "aliases": []
+        },
+        {
+          "name": "Pommes Lyonnaise",
+          "aliases": [
+            "Lyonnaise Potatoes"
+          ]
+        },
+        {
+          "name": "Kartoffelsuppe",
+          "aliases": []
+        },
+        {
+          "name": "Bratkartoffeln",
+          "aliases": []
+        },
+        {
+          "name": "Knish",
+          "aliases": []
+        },
+        {
+          "name": "Pyzy",
+          "aliases": []
+        },
+        {
+          "name": "Placki Ziemniaczane",
+          "aliases": [
+            "Placki"
+          ]
+        },
+        {
+          "name": "Kopytka",
+          "aliases": []
+        },
+        {
+          "name": "Halusky",
+          "aliases": [
+            "Bryndzove Halusky"
+          ]
+        },
+        {
+          "name": "Bramborak",
+          "aliases": [
+            "Bramboraky"
+          ]
+        },
+        {
+          "name": "Lokše",
+          "aliases": [
+            "Lokse"
+          ]
+        },
+        {
+          "name": "Draniki",
+          "aliases": []
+        },
+        {
+          "name": "Kroppkakor",
+          "aliases": []
+        },
+        {
+          "name": "Raggmunk",
+          "aliases": []
+        },
+        {
+          "name": "Pytt i Panna",
+          "aliases": []
+        },
+        {
+          "name": "Lefse",
+          "aliases": []
+        },
+        {
+          "name": "Komle",
+          "aliases": []
+        },
+        {
+          "name": "Rømmegrøt",
+          "aliases": [
+            "Rommegrot"
+          ]
+        },
+        {
+          "name": "Aloo Chaat",
+          "aliases": []
+        },
+        {
+          "name": "Aloo Puri",
+          "aliases": []
+        },
+        {
+          "name": "Aloo Methi",
+          "aliases": []
+        },
+        {
+          "name": "Aloo Matar",
+          "aliases": []
+        },
+        {
+          "name": "Aloo Jeera",
+          "aliases": []
+        },
+        {
+          "name": "Aloo Posto",
+          "aliases": []
+        },
+        {
+          "name": "Sabudana Khichdi",
+          "aliases": []
+        },
+        {
+          "name": "Zarda Pulao",
+          "aliases": []
+        },
+        {
+          "name": "Tahchin",
+          "aliases": [
+            "Tah Chin"
+          ]
+        },
+        {
+          "name": "Baghali Polo",
+          "aliases": []
+        },
+        {
+          "name": "Zereshk Polo",
+          "aliases": []
+        },
+        {
+          "name": "Sabzi Polo",
+          "aliases": []
+        },
+        {
+          "name": "Adas Polo",
+          "aliases": []
+        },
+        {
+          "name": "Shirin Polo",
+          "aliases": []
+        },
+        {
+          "name": "Kateh",
+          "aliases": []
+        },
+        {
+          "name": "Tamago Kake Gohan",
+          "aliases": []
+        },
+        {
+          "name": "Omurice",
+          "aliases": [
+            "Omelette Rice"
+          ]
+        },
+        {
+          "name": "Ochazuke",
+          "aliases": []
+        },
+        {
+          "name": "Takikomi Gohan",
+          "aliases": []
+        },
+        {
+          "name": "Inari Sushi",
+          "aliases": [
+            "Inarizushi"
+          ]
+        },
+        {
+          "name": "Temaki",
+          "aliases": [
+            "Hand Roll"
+          ]
+        },
+        {
+          "name": "Maki",
+          "aliases": [
+            "Sushi Roll"
+          ]
+        },
+        {
+          "name": "Nigiri",
+          "aliases": []
+        },
+        {
+          "name": "Gunkan Maki",
+          "aliases": []
+        },
+        {
+          "name": "Bara Sushi",
+          "aliases": []
+        },
+        {
+          "name": "Kamameshi",
+          "aliases": []
+        },
+        {
+          "name": "Hitsumabushi",
+          "aliases": []
+        },
+        {
+          "name": "Tenshindon",
+          "aliases": []
+        },
+        {
+          "name": "Tendon",
+          "aliases": []
+        },
+        {
+          "name": "Unadon",
+          "aliases": []
+        },
+        {
+          "name": "Soboro Don",
+          "aliases": []
+        },
+        {
+          "name": "Kimchi Fried Rice",
+          "aliases": [
+            "Kimchi Bokkeumbap"
+          ]
+        },
+        {
+          "name": "Dolsot Bibimbap",
+          "aliases": []
+        },
+        {
+          "name": "Gyeran Bap",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a city or town in India or China",
+      "category": "Geography",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Mumbai",
+            "aliases": [
+              "Bombay"
+            ]
+          },
+          {
+            "name": "Delhi",
+            "aliases": [
+              "New Delhi"
+            ]
+          },
+          {
+            "name": "Beijing",
+            "aliases": [
+              "Peking"
+            ]
+          },
+          {
+            "name": "Shanghai",
+            "aliases": []
+          },
+          {
+            "name": "Kolkata",
+            "aliases": [
+              "Calcutta"
+            ]
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Bangalore",
+            "aliases": [
+              "Bengaluru"
+            ]
+          },
+          {
+            "name": "Chennai",
+            "aliases": [
+              "Madras"
+            ]
+          },
+          {
+            "name": "Hyderabad",
+            "aliases": []
+          },
+          {
+            "name": "Guangzhou",
+            "aliases": [
+              "Canton"
+            ]
+          },
+          {
+            "name": "Shenzhen",
+            "aliases": []
+          },
+          {
+            "name": "Chengdu",
+            "aliases": []
+          },
+          {
+            "name": "Wuhan",
+            "aliases": []
+          },
+          {
+            "name": "Xi'an",
+            "aliases": [
+              "Xian"
+            ]
+          },
+          {
+            "name": "Tianjin",
+            "aliases": []
+          },
+          {
+            "name": "Chongqing",
+            "aliases": []
+          },
+          {
+            "name": "Nanjing",
+            "aliases": [
+              "Nanking"
+            ]
+          },
+          {
+            "name": "Jaipur",
+            "aliases": []
+          },
+          {
+            "name": "Ahmedabad",
+            "aliases": []
+          },
+          {
+            "name": "Pune",
+            "aliases": [
+              "Poona"
+            ]
+          },
+          {
+            "name": "Lucknow",
+            "aliases": []
+          },
+          {
+            "name": "Varanasi",
+            "aliases": [
+              "Benares",
+              "Banaras"
+            ]
+          },
+          {
+            "name": "Agra",
+            "aliases": []
+          },
+          {
+            "name": "Hangzhou",
+            "aliases": []
+          },
+          {
+            "name": "Suzhou",
+            "aliases": []
+          },
+          {
+            "name": "Harbin",
+            "aliases": []
+          }
+        ],
+        "rare": [
+          {
+            "name": "Surat",
+            "aliases": []
+          },
+          {
+            "name": "Kanpur",
+            "aliases": [
+              "Cawnpore"
+            ]
+          },
+          {
+            "name": "Nagpur",
+            "aliases": []
+          },
+          {
+            "name": "Indore",
+            "aliases": []
+          },
+          {
+            "name": "Bhopal",
+            "aliases": []
+          },
+          {
+            "name": "Visakhapatnam",
+            "aliases": [
+              "Vizag"
+            ]
+          },
+          {
+            "name": "Patna",
+            "aliases": []
+          },
+          {
+            "name": "Vadodara",
+            "aliases": [
+              "Baroda"
+            ]
+          },
+          {
+            "name": "Ludhiana",
+            "aliases": []
+          },
+          {
+            "name": "Amritsar",
+            "aliases": []
+          },
+          {
+            "name": "Chandigarh",
+            "aliases": []
+          },
+          {
+            "name": "Coimbatore",
+            "aliases": []
+          },
+          {
+            "name": "Kochi",
+            "aliases": [
+              "Cochin"
+            ]
+          },
+          {
+            "name": "Thiruvananthapuram",
+            "aliases": [
+              "Trivandrum"
+            ]
+          },
+          {
+            "name": "Madurai",
+            "aliases": []
+          },
+          {
+            "name": "Mysuru",
+            "aliases": [
+              "Mysore"
+            ]
+          },
+          {
+            "name": "Mangaluru",
+            "aliases": [
+              "Mangalore"
+            ]
+          },
+          {
+            "name": "Panaji",
+            "aliases": [
+              "Panjim"
+            ]
+          },
+          {
+            "name": "Udaipur",
+            "aliases": []
+          },
+          {
+            "name": "Jodhpur",
+            "aliases": []
+          },
+          {
+            "name": "Jaisalmer",
+            "aliases": []
+          },
+          {
+            "name": "Bikaner",
+            "aliases": []
+          },
+          {
+            "name": "Ajmer",
+            "aliases": []
+          },
+          {
+            "name": "Kota",
+            "aliases": []
+          },
+          {
+            "name": "Pushkar",
+            "aliases": []
+          },
+          {
+            "name": "Gwalior",
+            "aliases": []
+          },
+          {
+            "name": "Jabalpur",
+            "aliases": []
+          },
+          {
+            "name": "Raipur",
+            "aliases": []
+          },
+          {
+            "name": "Ranchi",
+            "aliases": []
+          },
+          {
+            "name": "Jamshedpur",
+            "aliases": []
+          },
+          {
+            "name": "Dhanbad",
+            "aliases": []
+          },
+          {
+            "name": "Bhubaneswar",
+            "aliases": []
+          },
+          {
+            "name": "Cuttack",
+            "aliases": []
+          },
+          {
+            "name": "Puri",
+            "aliases": []
+          },
+          {
+            "name": "Guwahati",
+            "aliases": []
+          },
+          {
+            "name": "Shillong",
+            "aliases": []
+          },
+          {
+            "name": "Imphal",
+            "aliases": []
+          },
+          {
+            "name": "Kohima",
+            "aliases": []
+          },
+          {
+            "name": "Aizawl",
+            "aliases": []
+          },
+          {
+            "name": "Agartala",
+            "aliases": []
+          },
+          {
+            "name": "Itanagar",
+            "aliases": []
+          },
+          {
+            "name": "Gangtok",
+            "aliases": []
+          },
+          {
+            "name": "Siliguri",
+            "aliases": []
+          },
+          {
+            "name": "Srinagar",
+            "aliases": []
+          },
+          {
+            "name": "Jammu",
+            "aliases": []
+          },
+          {
+            "name": "Leh",
+            "aliases": []
+          },
+          {
+            "name": "Shimla",
+            "aliases": [
+              "Simla"
+            ]
+          },
+          {
+            "name": "Manali",
+            "aliases": []
+          },
+          {
+            "name": "Dharamshala",
+            "aliases": [
+              "Dharamsala"
+            ]
+          },
+          {
+            "name": "Dehradun",
+            "aliases": []
+          },
+          {
+            "name": "Haridwar",
+            "aliases": []
+          },
+          {
+            "name": "Rishikesh",
+            "aliases": []
+          },
+          {
+            "name": "Nainital",
+            "aliases": []
+          },
+          {
+            "name": "Mussoorie",
+            "aliases": []
+          },
+          {
+            "name": "Prayagraj",
+            "aliases": [
+              "Allahabad"
+            ]
+          },
+          {
+            "name": "Gorakhpur",
+            "aliases": []
+          },
+          {
+            "name": "Meerut",
+            "aliases": []
+          },
+          {
+            "name": "Aligarh",
+            "aliases": []
+          },
+          {
+            "name": "Moradabad",
+            "aliases": []
+          },
+          {
+            "name": "Bareilly",
+            "aliases": []
+          },
+          {
+            "name": "Mathura",
+            "aliases": []
+          },
+          {
+            "name": "Ayodhya",
+            "aliases": []
+          },
+          {
+            "name": "Noida",
+            "aliases": []
+          },
+          {
+            "name": "Gurugram",
+            "aliases": [
+              "Gurgaon"
+            ]
+          },
+          {
+            "name": "Faridabad",
+            "aliases": []
+          },
+          {
+            "name": "Ghaziabad",
+            "aliases": []
+          },
+          {
+            "name": "Rohtak",
+            "aliases": []
+          },
+          {
+            "name": "Panipat",
+            "aliases": []
+          },
+          {
+            "name": "Ambala",
+            "aliases": []
+          },
+          {
+            "name": "Jalandhar",
+            "aliases": []
+          },
+          {
+            "name": "Patiala",
+            "aliases": []
+          },
+          {
+            "name": "Nashik",
+            "aliases": [
+              "Nasik"
+            ]
+          },
+          {
+            "name": "Chhatrapati Sambhajinagar",
+            "aliases": [
+              "Aurangabad"
+            ]
+          },
+          {
+            "name": "Kolhapur",
+            "aliases": []
+          },
+          {
+            "name": "Solapur",
+            "aliases": []
+          },
+          {
+            "name": "Thane",
+            "aliases": []
+          },
+          {
+            "name": "Navi Mumbai",
+            "aliases": []
+          },
+          {
+            "name": "Rajkot",
+            "aliases": []
+          },
+          {
+            "name": "Bhavnagar",
+            "aliases": []
+          },
+          {
+            "name": "Jamnagar",
+            "aliases": []
+          },
+          {
+            "name": "Gandhinagar",
+            "aliases": []
+          },
+          {
+            "name": "Tiruchirappalli",
+            "aliases": [
+              "Trichy",
+              "Tiruchi"
+            ]
+          },
+          {
+            "name": "Salem",
+            "aliases": []
+          },
+          {
+            "name": "Tirunelveli",
+            "aliases": []
+          },
+          {
+            "name": "Vellore",
+            "aliases": []
+          },
+          {
+            "name": "Erode",
+            "aliases": []
+          },
+          {
+            "name": "Tiruppur",
+            "aliases": []
+          },
+          {
+            "name": "Puducherry",
+            "aliases": [
+              "Pondicherry"
+            ]
+          },
+          {
+            "name": "Hubballi",
+            "aliases": [
+              "Hubli"
+            ]
+          },
+          {
+            "name": "Belagavi",
+            "aliases": [
+              "Belgaum"
+            ]
+          },
+          {
+            "name": "Vijayawada",
+            "aliases": []
+          },
+          {
+            "name": "Guntur",
+            "aliases": []
+          },
+          {
+            "name": "Tirupati",
+            "aliases": []
+          },
+          {
+            "name": "Warangal",
+            "aliases": []
+          },
+          {
+            "name": "Nellore",
+            "aliases": []
+          },
+          {
+            "name": "Kozhikode",
+            "aliases": [
+              "Calicut"
+            ]
+          },
+          {
+            "name": "Thrissur",
+            "aliases": [
+              "Trichur"
+            ]
+          },
+          {
+            "name": "Kollam",
+            "aliases": [
+              "Quilon"
+            ]
+          },
+          {
+            "name": "Alappuzha",
+            "aliases": [
+              "Alleppey"
+            ]
+          },
+          {
+            "name": "Munnar",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Darjeeling",
+            "aliases": []
+          },
+          {
+            "name": "Shangri-La",
+            "aliases": [
+              "Xianggelila"
+            ]
+          }
+        ],
+        "pearl": {
+          "name": "Pingyao",
+          "aliases": [
+            "Ping Yao"
+          ]
+        },
+        "pearlBlurb": "Its 14th-century city walls still enclose a nearly intact Ming-era old town, and it was once the banking capital of China.",
+        "validityRule": "Any recognised city or town located in India or mainland China."
+      },
+      "deepCuts": [
+        {
+          "name": "Udhagamandalam",
+          "aliases": [
+            "Ooty"
+          ]
+        },
+        {
+          "name": "Kodaikanal",
+          "aliases": []
+        },
+        {
+          "name": "Hampi",
+          "aliases": []
+        },
+        {
+          "name": "Ballari",
+          "aliases": [
+            "Bellary"
+          ]
+        },
+        {
+          "name": "Gaya",
+          "aliases": []
+        },
+        {
+          "name": "Bodh Gaya",
+          "aliases": []
+        },
+        {
+          "name": "Muzaffarpur",
+          "aliases": []
+        },
+        {
+          "name": "Bhagalpur",
+          "aliases": []
+        },
+        {
+          "name": "Dibrugarh",
+          "aliases": []
+        },
+        {
+          "name": "Silchar",
+          "aliases": []
+        },
+        {
+          "name": "Jorhat",
+          "aliases": []
+        },
+        {
+          "name": "Margao",
+          "aliases": []
+        },
+        {
+          "name": "Shenyang",
+          "aliases": [
+            "Mukden"
+          ]
+        },
+        {
+          "name": "Dalian",
+          "aliases": []
+        },
+        {
+          "name": "Qingdao",
+          "aliases": [
+            "Tsingtao"
+          ]
+        },
+        {
+          "name": "Jinan",
+          "aliases": []
+        },
+        {
+          "name": "Zhengzhou",
+          "aliases": []
+        },
+        {
+          "name": "Changsha",
+          "aliases": []
+        },
+        {
+          "name": "Kunming",
+          "aliases": []
+        },
+        {
+          "name": "Guiyang",
+          "aliases": []
+        },
+        {
+          "name": "Nanning",
+          "aliases": []
+        },
+        {
+          "name": "Fuzhou",
+          "aliases": []
+        },
+        {
+          "name": "Xiamen",
+          "aliases": [
+            "Amoy"
+          ]
+        },
+        {
+          "name": "Ningbo",
+          "aliases": []
+        },
+        {
+          "name": "Wuxi",
+          "aliases": []
+        },
+        {
+          "name": "Changzhou",
+          "aliases": []
+        },
+        {
+          "name": "Hefei",
+          "aliases": []
+        },
+        {
+          "name": "Nanchang",
+          "aliases": []
+        },
+        {
+          "name": "Taiyuan",
+          "aliases": []
+        },
+        {
+          "name": "Shijiazhuang",
+          "aliases": []
+        },
+        {
+          "name": "Changchun",
+          "aliases": []
+        },
+        {
+          "name": "Lanzhou",
+          "aliases": []
+        },
+        {
+          "name": "Xining",
+          "aliases": []
+        },
+        {
+          "name": "Yinchuan",
+          "aliases": []
+        },
+        {
+          "name": "Urumqi",
+          "aliases": [
+            "Ürümqi"
+          ]
+        },
+        {
+          "name": "Lhasa",
+          "aliases": []
+        },
+        {
+          "name": "Hohhot",
+          "aliases": []
+        },
+        {
+          "name": "Haikou",
+          "aliases": []
+        },
+        {
+          "name": "Sanya",
+          "aliases": []
+        },
+        {
+          "name": "Zhuhai",
+          "aliases": []
+        },
+        {
+          "name": "Dongguan",
+          "aliases": []
+        },
+        {
+          "name": "Foshan",
+          "aliases": []
+        },
+        {
+          "name": "Shantou",
+          "aliases": [
+            "Swatow"
+          ]
+        },
+        {
+          "name": "Guilin",
+          "aliases": []
+        },
+        {
+          "name": "Luoyang",
+          "aliases": []
+        },
+        {
+          "name": "Kaifeng",
+          "aliases": []
+        },
+        {
+          "name": "Datong",
+          "aliases": []
+        },
+        {
+          "name": "Dunhuang",
+          "aliases": []
+        },
+        {
+          "name": "Kashgar",
+          "aliases": [
+            "Kashi"
+          ]
+        },
+        {
+          "name": "Turpan",
+          "aliases": [
+            "Turfan"
+          ]
+        },
+        {
+          "name": "Qiqihar",
+          "aliases": []
+        },
+        {
+          "name": "Jilin",
+          "aliases": []
+        },
+        {
+          "name": "Anshan",
+          "aliases": []
+        },
+        {
+          "name": "Tangshan",
+          "aliases": []
+        },
+        {
+          "name": "Baoding",
+          "aliases": []
+        },
+        {
+          "name": "Handan",
+          "aliases": []
+        },
+        {
+          "name": "Yantai",
+          "aliases": []
+        },
+        {
+          "name": "Weihai",
+          "aliases": []
+        },
+        {
+          "name": "Zibo",
+          "aliases": []
+        },
+        {
+          "name": "Linyi",
+          "aliases": []
+        },
+        {
+          "name": "Xuzhou",
+          "aliases": []
+        },
+        {
+          "name": "Yangzhou",
+          "aliases": []
+        },
+        {
+          "name": "Zhenjiang",
+          "aliases": []
+        },
+        {
+          "name": "Nantong",
+          "aliases": []
+        },
+        {
+          "name": "Wenzhou",
+          "aliases": []
+        },
+        {
+          "name": "Shaoxing",
+          "aliases": []
+        },
+        {
+          "name": "Jiaxing",
+          "aliases": []
+        },
+        {
+          "name": "Huzhou",
+          "aliases": []
+        },
+        {
+          "name": "Jinhua",
+          "aliases": []
+        },
+        {
+          "name": "Yichang",
+          "aliases": []
+        },
+        {
+          "name": "Xiangyang",
+          "aliases": []
+        },
+        {
+          "name": "Jingzhou",
+          "aliases": []
+        },
+        {
+          "name": "Zhuzhou",
+          "aliases": []
+        },
+        {
+          "name": "Xiangtan",
+          "aliases": []
+        },
+        {
+          "name": "Hengyang",
+          "aliases": []
+        },
+        {
+          "name": "Yueyang",
+          "aliases": []
+        },
+        {
+          "name": "Zunyi",
+          "aliases": []
+        },
+        {
+          "name": "Mianyang",
+          "aliases": []
+        },
+        {
+          "name": "Leshan",
+          "aliases": []
+        },
+        {
+          "name": "Yibin",
+          "aliases": []
+        },
+        {
+          "name": "Luzhou",
+          "aliases": []
+        },
+        {
+          "name": "Zigong",
+          "aliases": []
+        },
+        {
+          "name": "Dali",
+          "aliases": []
+        },
+        {
+          "name": "Lijiang",
+          "aliases": []
+        },
+        {
+          "name": "Baotou",
+          "aliases": []
+        },
+        {
+          "name": "Ordos",
+          "aliases": []
+        },
+        {
+          "name": "Xianyang",
+          "aliases": []
+        },
+        {
+          "name": "Baoji",
+          "aliases": []
+        },
+        {
+          "name": "Yan'an",
+          "aliases": [
+            "Yanan"
+          ]
+        },
+        {
+          "name": "Hanzhong",
+          "aliases": []
+        },
+        {
+          "name": "Tai'an",
+          "aliases": [
+            "Taian"
+          ]
+        },
+        {
+          "name": "Qufu",
+          "aliases": []
+        },
+        {
+          "name": "Chengde",
+          "aliases": []
+        },
+        {
+          "name": "Qinhuangdao",
+          "aliases": []
+        },
+        {
+          "name": "Zhangjiakou",
+          "aliases": []
+        },
+        {
+          "name": "Wuhu",
+          "aliases": []
+        },
+        {
+          "name": "Anqing",
+          "aliases": []
+        },
+        {
+          "name": "Huangshan",
+          "aliases": []
+        },
+        {
+          "name": "Ma'anshan",
+          "aliases": [
+            "Maanshan"
+          ]
+        },
+        {
+          "name": "Putian",
+          "aliases": []
+        },
+        {
+          "name": "Quanzhou",
+          "aliases": []
+        },
+        {
+          "name": "Zhangzhou",
+          "aliases": []
+        },
+        {
+          "name": "Zhaoqing",
+          "aliases": []
+        },
+        {
+          "name": "Huizhou",
+          "aliases": []
+        },
+        {
+          "name": "Jiangmen",
+          "aliases": []
+        },
+        {
+          "name": "Zhongshan",
+          "aliases": []
+        },
+        {
+          "name": "Chaozhou",
+          "aliases": []
+        },
+        {
+          "name": "Zhanjiang",
+          "aliases": []
+        },
+        {
+          "name": "Beihai",
+          "aliases": []
+        },
+        {
+          "name": "Liuzhou",
+          "aliases": []
+        },
+        {
+          "name": "Wuzhou",
+          "aliases": []
+        },
+        {
+          "name": "Baise",
+          "aliases": []
+        },
+        {
+          "name": "Jining",
+          "aliases": []
+        },
+        {
+          "name": "Jincheng",
+          "aliases": []
+        },
+        {
+          "name": "Jingdezhen",
+          "aliases": []
+        },
+        {
+          "name": "Jiujiang",
+          "aliases": []
+        },
+        {
+          "name": "Jiayuguan",
+          "aliases": []
+        },
+        {
+          "name": "Zhangye",
+          "aliases": []
+        },
+        {
+          "name": "Wuwei",
+          "aliases": []
+        },
+        {
+          "name": "Tianshui",
+          "aliases": []
+        },
+        {
+          "name": "Baiyin",
+          "aliases": []
+        },
+        {
+          "name": "Karamay",
+          "aliases": []
+        },
+        {
+          "name": "Hami",
+          "aliases": [
+            "Kumul"
+          ]
+        },
+        {
+          "name": "Korla",
+          "aliases": []
+        },
+        {
+          "name": "Yining",
+          "aliases": [
+            "Ghulja"
+          ]
+        },
+        {
+          "name": "Shigatse",
+          "aliases": [
+            "Xigaze"
+          ]
+        },
+        {
+          "name": "Nyingchi",
+          "aliases": [
+            "Linzhi"
+          ]
+        },
+        {
+          "name": "Qamdo",
+          "aliases": [
+            "Changdu"
+          ]
+        },
+        {
+          "name": "Dandong",
+          "aliases": []
+        },
+        {
+          "name": "Fushun",
+          "aliases": []
+        },
+        {
+          "name": "Benxi",
+          "aliases": []
+        },
+        {
+          "name": "Jinzhou",
+          "aliases": []
+        },
+        {
+          "name": "Yingkou",
+          "aliases": []
+        },
+        {
+          "name": "Panjin",
+          "aliases": []
+        },
+        {
+          "name": "Tonghua",
+          "aliases": []
+        },
+        {
+          "name": "Yanji",
+          "aliases": []
+        },
+        {
+          "name": "Mudanjiang",
+          "aliases": []
+        },
+        {
+          "name": "Jiamusi",
+          "aliases": []
+        },
+        {
+          "name": "Daqing",
+          "aliases": []
+        },
+        {
+          "name": "Heihe",
+          "aliases": []
+        },
+        {
+          "name": "Manzhouli",
+          "aliases": []
+        },
+        {
+          "name": "Hulunbuir",
+          "aliases": []
+        },
+        {
+          "name": "Chifeng",
+          "aliases": []
+        },
+        {
+          "name": "Tongliao",
+          "aliases": []
+        },
+        {
+          "name": "Wuhai",
+          "aliases": []
+        },
+        {
+          "name": "Xinzhou",
+          "aliases": []
+        },
+        {
+          "name": "Linfen",
+          "aliases": []
+        },
+        {
+          "name": "Yuncheng",
+          "aliases": []
+        },
+        {
+          "name": "Changzhi",
+          "aliases": []
+        },
+        {
+          "name": "Anyang",
+          "aliases": []
+        },
+        {
+          "name": "Xinxiang",
+          "aliases": []
+        },
+        {
+          "name": "Jiaozuo",
+          "aliases": []
+        },
+        {
+          "name": "Pingdingshan",
+          "aliases": []
+        },
+        {
+          "name": "Nanyang",
+          "aliases": []
+        },
+        {
+          "name": "Shangqiu",
+          "aliases": []
+        },
+        {
+          "name": "Xinyang",
+          "aliases": []
+        },
+        {
+          "name": "Zhoukou",
+          "aliases": []
+        },
+        {
+          "name": "Zhumadian",
+          "aliases": []
+        },
+        {
+          "name": "Puyang",
+          "aliases": []
+        },
+        {
+          "name": "Luohe",
+          "aliases": []
+        },
+        {
+          "name": "Sanmenxia",
+          "aliases": []
+        },
+        {
+          "name": "Bengbu",
+          "aliases": []
+        },
+        {
+          "name": "Huainan",
+          "aliases": []
+        },
+        {
+          "name": "Huaibei",
+          "aliases": []
+        },
+        {
+          "name": "Tongling",
+          "aliases": []
+        },
+        {
+          "name": "Chizhou",
+          "aliases": []
+        },
+        {
+          "name": "Fuyang",
+          "aliases": []
+        },
+        {
+          "name": "Chuzhou",
+          "aliases": []
+        },
+        {
+          "name": "Ganzhou",
+          "aliases": []
+        },
+        {
+          "name": "Jian",
+          "aliases": [
+            "Ji'an"
+          ]
+        },
+        {
+          "name": "Yichun",
+          "aliases": []
+        },
+        {
+          "name": "Shangrao",
+          "aliases": []
+        },
+        {
+          "name": "Xinyu",
+          "aliases": []
+        },
+        {
+          "name": "Pingxiang",
+          "aliases": []
+        },
+        {
+          "name": "Yingtan",
+          "aliases": []
+        },
+        {
+          "name": "Sanming",
+          "aliases": []
+        },
+        {
+          "name": "Nanping",
+          "aliases": []
+        },
+        {
+          "name": "Longyan",
+          "aliases": []
+        },
+        {
+          "name": "Ningde",
+          "aliases": []
+        },
+        {
+          "name": "Heyuan",
+          "aliases": []
+        },
+        {
+          "name": "Meizhou",
+          "aliases": []
+        },
+        {
+          "name": "Shaoguan",
+          "aliases": []
+        },
+        {
+          "name": "Qingyuan",
+          "aliases": []
+        },
+        {
+          "name": "Yangjiang",
+          "aliases": []
+        },
+        {
+          "name": "Maoming",
+          "aliases": []
+        },
+        {
+          "name": "Shanwei",
+          "aliases": []
+        },
+        {
+          "name": "Yunfu",
+          "aliases": []
+        },
+        {
+          "name": "Jieyang",
+          "aliases": []
+        },
+        {
+          "name": "Zhaotong",
+          "aliases": []
+        },
+        {
+          "name": "Qujing",
+          "aliases": []
+        },
+        {
+          "name": "Yuxi",
+          "aliases": []
+        },
+        {
+          "name": "Baoshan",
+          "aliases": []
+        },
+        {
+          "name": "Pu'er",
+          "aliases": [
+            "Puer"
+          ]
+        },
+        {
+          "name": "Lincang",
+          "aliases": []
+        },
+        {
+          "name": "Chuxiong",
+          "aliases": []
+        },
+        {
+          "name": "Anshun",
+          "aliases": []
+        },
+        {
+          "name": "Bijie",
+          "aliases": []
+        },
+        {
+          "name": "Liupanshui",
+          "aliases": []
+        },
+        {
+          "name": "Kaili",
+          "aliases": []
+        },
+        {
+          "name": "Tongren",
+          "aliases": []
+        },
+        {
+          "name": "Xingyi",
+          "aliases": []
+        },
+        {
+          "name": "Panzhihua",
+          "aliases": []
+        },
+        {
+          "name": "Neijiang",
+          "aliases": []
+        },
+        {
+          "name": "Dazhou",
+          "aliases": []
+        },
+        {
+          "name": "Guang'an",
+          "aliases": []
+        },
+        {
+          "name": "Suining",
+          "aliases": []
+        },
+        {
+          "name": "Meishan",
+          "aliases": []
+        },
+        {
+          "name": "Ya'an",
+          "aliases": [
+            "Yaan"
+          ]
+        },
+        {
+          "name": "Deyang",
+          "aliases": []
+        },
+        {
+          "name": "Guangyuan",
+          "aliases": []
+        },
+        {
+          "name": "Bazhong",
+          "aliases": []
+        },
+        {
+          "name": "Nanchong",
+          "aliases": []
+        },
+        {
+          "name": "Ziyang",
+          "aliases": []
+        },
+        {
+          "name": "Emeishan",
+          "aliases": []
+        },
+        {
+          "name": "Xichang",
+          "aliases": []
+        },
+        {
+          "name": "Kangding",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name an animal that hunts other animals",
+      "category": "Animals",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Lion",
+            "aliases": []
+          },
+          {
+            "name": "Tiger",
+            "aliases": []
+          },
+          {
+            "name": "Wolf",
+            "aliases": []
+          },
+          {
+            "name": "Great White Shark",
+            "aliases": [
+              "Shark",
+              "White Shark"
+            ]
+          },
+          {
+            "name": "Bear",
+            "aliases": [
+              "Brown Bear"
+            ]
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Leopard",
+            "aliases": []
+          },
+          {
+            "name": "Cheetah",
+            "aliases": []
+          },
+          {
+            "name": "Crocodile",
+            "aliases": []
+          },
+          {
+            "name": "Orca",
+            "aliases": [
+              "Killer Whale"
+            ]
+          },
+          {
+            "name": "Hawk",
+            "aliases": []
+          },
+          {
+            "name": "Eagle",
+            "aliases": []
+          },
+          {
+            "name": "Fox",
+            "aliases": [
+              "Red Fox"
+            ]
+          },
+          {
+            "name": "Owl",
+            "aliases": []
+          },
+          {
+            "name": "Snake",
+            "aliases": []
+          },
+          {
+            "name": "Spider",
+            "aliases": []
+          },
+          {
+            "name": "Polar Bear",
+            "aliases": []
+          },
+          {
+            "name": "Grizzly Bear",
+            "aliases": []
+          },
+          {
+            "name": "Jaguar",
+            "aliases": []
+          },
+          {
+            "name": "Hyena",
+            "aliases": [
+              "Spotted Hyena",
+              "Laughing Hyena"
+            ]
+          },
+          {
+            "name": "Lynx",
+            "aliases": []
+          },
+          {
+            "name": "Python",
+            "aliases": []
+          },
+          {
+            "name": "Cobra",
+            "aliases": [
+              "King Cobra"
+            ]
+          },
+          {
+            "name": "Barracuda",
+            "aliases": []
+          },
+          {
+            "name": "Praying Mantis",
+            "aliases": [
+              "Mantis"
+            ]
+          },
+          {
+            "name": "Cat",
+            "aliases": [
+              "Domestic Cat"
+            ]
+          }
+        ],
+        "rare": [
+          {
+            "name": "Dog?",
+            "aliases": []
+          },
+          {
+            "name": "Puma",
+            "aliases": [
+              "Cougar",
+              "Mountain Lion"
+            ]
+          },
+          {
+            "name": "Coyote",
+            "aliases": []
+          },
+          {
+            "name": "Jackal",
+            "aliases": []
+          },
+          {
+            "name": "African Wild Dog",
+            "aliases": [
+              "Painted Dog",
+              "Wild Dog"
+            ]
+          },
+          {
+            "name": "Dhole",
+            "aliases": []
+          },
+          {
+            "name": "Bobcat",
+            "aliases": []
+          },
+          {
+            "name": "Ocelot",
+            "aliases": []
+          },
+          {
+            "name": "Serval",
+            "aliases": []
+          },
+          {
+            "name": "Caracal",
+            "aliases": []
+          },
+          {
+            "name": "Snow Leopard",
+            "aliases": []
+          },
+          {
+            "name": "Clouded Leopard",
+            "aliases": []
+          },
+          {
+            "name": "Wolverine",
+            "aliases": []
+          },
+          {
+            "name": "Stoat",
+            "aliases": [
+              "Ermine"
+            ]
+          },
+          {
+            "name": "Weasel",
+            "aliases": []
+          },
+          {
+            "name": "Mink",
+            "aliases": []
+          },
+          {
+            "name": "Pine Marten",
+            "aliases": [
+              "Marten"
+            ]
+          },
+          {
+            "name": "Fisher",
+            "aliases": []
+          },
+          {
+            "name": "Polecat",
+            "aliases": []
+          },
+          {
+            "name": "Otter",
+            "aliases": []
+          },
+          {
+            "name": "Sea Otter",
+            "aliases": []
+          },
+          {
+            "name": "Mongoose",
+            "aliases": []
+          },
+          {
+            "name": "Meerkat",
+            "aliases": []
+          },
+          {
+            "name": "Honey Badger",
+            "aliases": [
+              "Ratel"
+            ]
+          },
+          {
+            "name": "Civet",
+            "aliases": []
+          },
+          {
+            "name": "Genet",
+            "aliases": []
+          },
+          {
+            "name": "Tasmanian Devil",
+            "aliases": []
+          },
+          {
+            "name": "Quoll",
+            "aliases": []
+          },
+          {
+            "name": "Thylacine",
+            "aliases": [
+              "Tasmanian Tiger"
+            ]
+          },
+          {
+            "name": "Leopard Seal",
+            "aliases": []
+          },
+          {
+            "name": "Sea Lion",
+            "aliases": []
+          },
+          {
+            "name": "Tiger Shark",
+            "aliases": []
+          },
+          {
+            "name": "Bull Shark",
+            "aliases": []
+          },
+          {
+            "name": "Hammerhead Shark",
+            "aliases": [
+              "Hammerhead"
+            ]
+          },
+          {
+            "name": "Mako Shark",
+            "aliases": [
+              "Mako"
+            ]
+          },
+          {
+            "name": "Blue Shark",
+            "aliases": []
+          },
+          {
+            "name": "Nurse Shark",
+            "aliases": []
+          },
+          {
+            "name": "Lemon Shark",
+            "aliases": []
+          },
+          {
+            "name": "Thresher Shark",
+            "aliases": []
+          },
+          {
+            "name": "Blacktip Shark",
+            "aliases": []
+          },
+          {
+            "name": "Whitetip Shark",
+            "aliases": []
+          },
+          {
+            "name": "Goblin Shark",
+            "aliases": []
+          },
+          {
+            "name": "Greenland Shark",
+            "aliases": []
+          },
+          {
+            "name": "Cookiecutter Shark",
+            "aliases": []
+          },
+          {
+            "name": "Wobbegong",
+            "aliases": []
+          },
+          {
+            "name": "Angel Shark",
+            "aliases": []
+          },
+          {
+            "name": "Pike",
+            "aliases": [
+              "Northern Pike"
+            ]
+          },
+          {
+            "name": "Muskellunge",
+            "aliases": [
+              "Muskie"
+            ]
+          },
+          {
+            "name": "Moray Eel",
+            "aliases": [
+              "Moray"
+            ]
+          },
+          {
+            "name": "Electric Eel",
+            "aliases": []
+          },
+          {
+            "name": "Anglerfish",
+            "aliases": []
+          },
+          {
+            "name": "Lionfish",
+            "aliases": []
+          },
+          {
+            "name": "Stonefish",
+            "aliases": []
+          },
+          {
+            "name": "Swordfish",
+            "aliases": []
+          },
+          {
+            "name": "Marlin",
+            "aliases": []
+          },
+          {
+            "name": "Sailfish",
+            "aliases": []
+          },
+          {
+            "name": "Trout",
+            "aliases": []
+          },
+          {
+            "name": "Snakehead",
+            "aliases": []
+          },
+          {
+            "name": "Goliath Tigerfish",
+            "aliases": []
+          },
+          {
+            "name": "Alligator Gar",
+            "aliases": [
+              "Gar"
+            ]
+          },
+          {
+            "name": "Bowfin",
+            "aliases": []
+          },
+          {
+            "name": "Perch",
+            "aliases": []
+          },
+          {
+            "name": "Zander",
+            "aliases": [
+              "Pikeperch"
+            ]
+          },
+          {
+            "name": "Wels Catfish",
+            "aliases": []
+          },
+          {
+            "name": "Sperm Whale",
+            "aliases": []
+          },
+          {
+            "name": "Bottlenose Dolphin",
+            "aliases": [
+              "Dolphin"
+            ]
+          },
+          {
+            "name": "Peregrine Falcon",
+            "aliases": [
+              "Peregrine"
+            ]
+          },
+          {
+            "name": "Falcon",
+            "aliases": []
+          },
+          {
+            "name": "Kestrel",
+            "aliases": []
+          },
+          {
+            "name": "Osprey",
+            "aliases": []
+          },
+          {
+            "name": "Harrier",
+            "aliases": []
+          },
+          {
+            "name": "Buzzard",
+            "aliases": []
+          },
+          {
+            "name": "Red Kite",
+            "aliases": [
+              "Kite"
+            ]
+          },
+          {
+            "name": "Golden Eagle",
+            "aliases": []
+          },
+          {
+            "name": "Bald Eagle",
+            "aliases": []
+          },
+          {
+            "name": "Harpy Eagle",
+            "aliases": []
+          },
+          {
+            "name": "Goshawk",
+            "aliases": []
+          },
+          {
+            "name": "Sparrowhawk",
+            "aliases": []
+          },
+          {
+            "name": "Merlin",
+            "aliases": []
+          },
+          {
+            "name": "Hobby",
+            "aliases": []
+          },
+          {
+            "name": "Gyrfalcon",
+            "aliases": []
+          },
+          {
+            "name": "Secretary Bird",
+            "aliases": []
+          },
+          {
+            "name": "Shrike",
+            "aliases": []
+          },
+          {
+            "name": "Kingfisher",
+            "aliases": []
+          },
+          {
+            "name": "Heron",
+            "aliases": []
+          },
+          {
+            "name": "Skua",
+            "aliases": []
+          },
+          {
+            "name": "Tawny Owl",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Komodo Dragon",
+            "aliases": []
+          },
+          {
+            "name": "Piranha",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Fossa",
+          "aliases": []
+        },
+        "pearlBlurb": "Madagascar's top predator looks like a cat crossed with a mongoose and hunts lemurs through the treetops.",
+        "validityRule": "Any animal that hunts, catches or kills other animals for food."
+      },
+      "deepCuts": [
+        {
+          "name": "Barn Owl",
+          "aliases": []
+        },
+        {
+          "name": "Snowy Owl",
+          "aliases": []
+        },
+        {
+          "name": "Eagle Owl",
+          "aliases": []
+        },
+        {
+          "name": "Great Horned Owl",
+          "aliases": []
+        },
+        {
+          "name": "Roadrunner",
+          "aliases": []
+        },
+        {
+          "name": "Kookaburra",
+          "aliases": []
+        },
+        {
+          "name": "Alligator",
+          "aliases": []
+        },
+        {
+          "name": "Gharial",
+          "aliases": []
+        },
+        {
+          "name": "Saltwater Crocodile",
+          "aliases": [
+            "Saltie"
+          ]
+        },
+        {
+          "name": "Nile Crocodile",
+          "aliases": []
+        },
+        {
+          "name": "Black Mamba",
+          "aliases": []
+        },
+        {
+          "name": "Rattlesnake",
+          "aliases": []
+        },
+        {
+          "name": "Anaconda",
+          "aliases": []
+        },
+        {
+          "name": "Boa Constrictor",
+          "aliases": [
+            "Boa"
+          ]
+        },
+        {
+          "name": "Taipan",
+          "aliases": []
+        },
+        {
+          "name": "Viper",
+          "aliases": []
+        },
+        {
+          "name": "Adder",
+          "aliases": []
+        },
+        {
+          "name": "Monitor Lizard",
+          "aliases": []
+        },
+        {
+          "name": "Gila Monster",
+          "aliases": []
+        },
+        {
+          "name": "Snapping Turtle",
+          "aliases": []
+        },
+        {
+          "name": "Alligator Snapping Turtle",
+          "aliases": []
+        },
+        {
+          "name": "Scorpion",
+          "aliases": []
+        },
+        {
+          "name": "Tarantula",
+          "aliases": []
+        },
+        {
+          "name": "Black Widow",
+          "aliases": []
+        },
+        {
+          "name": "Funnel-web Spider",
+          "aliases": []
+        },
+        {
+          "name": "Wolf Spider",
+          "aliases": []
+        },
+        {
+          "name": "Jumping Spider",
+          "aliases": []
+        },
+        {
+          "name": "Orb Weaver",
+          "aliases": []
+        },
+        {
+          "name": "Centipede",
+          "aliases": []
+        },
+        {
+          "name": "Dragonfly",
+          "aliases": []
+        },
+        {
+          "name": "Robber Fly",
+          "aliases": []
+        },
+        {
+          "name": "Assassin Bug",
+          "aliases": []
+        },
+        {
+          "name": "Antlion",
+          "aliases": []
+        },
+        {
+          "name": "Ladybird",
+          "aliases": [
+            "Ladybug"
+          ]
+        },
+        {
+          "name": "Wasp",
+          "aliases": []
+        },
+        {
+          "name": "Hornet",
+          "aliases": []
+        },
+        {
+          "name": "Army Ant",
+          "aliases": [
+            "Driver Ant"
+          ]
+        },
+        {
+          "name": "Ground Beetle",
+          "aliases": []
+        },
+        {
+          "name": "Tiger Beetle",
+          "aliases": []
+        },
+        {
+          "name": "Giant Water Bug",
+          "aliases": []
+        },
+        {
+          "name": "Diving Beetle",
+          "aliases": []
+        },
+        {
+          "name": "Octopus",
+          "aliases": []
+        },
+        {
+          "name": "Giant Squid",
+          "aliases": []
+        },
+        {
+          "name": "Colossal Squid",
+          "aliases": []
+        },
+        {
+          "name": "Cuttlefish",
+          "aliases": []
+        },
+        {
+          "name": "Box Jellyfish",
+          "aliases": []
+        },
+        {
+          "name": "Portuguese Man o' War",
+          "aliases": []
+        },
+        {
+          "name": "Sea Anemone",
+          "aliases": []
+        },
+        {
+          "name": "Starfish",
+          "aliases": [
+            "Sea Star"
+          ]
+        },
+        {
+          "name": "Cone Snail",
+          "aliases": []
+        },
+        {
+          "name": "Blue-ringed Octopus",
+          "aliases": []
+        },
+        {
+          "name": "Horned Frog",
+          "aliases": [
+            "Pacman Frog"
+          ]
+        },
+        {
+          "name": "Vampire Bat",
+          "aliases": []
+        },
+        {
+          "name": "Grey Wolf",
+          "aliases": [
+            "Gray Wolf",
+            "Timber Wolf"
+          ]
+        },
+        {
+          "name": "Arctic Wolf",
+          "aliases": []
+        },
+        {
+          "name": "Arctic Fox",
+          "aliases": []
+        },
+        {
+          "name": "Striped Hyena",
+          "aliases": []
+        },
+        {
+          "name": "Brown Hyena",
+          "aliases": []
+        },
+        {
+          "name": "Wildcat",
+          "aliases": [
+            "Wild Cat"
+          ]
+        },
+        {
+          "name": "Margay",
+          "aliases": []
+        },
+        {
+          "name": "Jaguarundi",
+          "aliases": []
+        },
+        {
+          "name": "Pallas's Cat",
+          "aliases": [
+            "Manul"
+          ]
+        },
+        {
+          "name": "Sand Cat",
+          "aliases": []
+        },
+        {
+          "name": "Fishing Cat",
+          "aliases": []
+        },
+        {
+          "name": "Black-footed Cat",
+          "aliases": []
+        },
+        {
+          "name": "Bengal Tiger",
+          "aliases": []
+        },
+        {
+          "name": "Siberian Tiger",
+          "aliases": []
+        },
+        {
+          "name": "African Lion",
+          "aliases": []
+        },
+        {
+          "name": "Amur Leopard",
+          "aliases": []
+        },
+        {
+          "name": "Sunda Clouded Leopard",
+          "aliases": []
+        },
+        {
+          "name": "Black Panther",
+          "aliases": [
+            "Panther"
+          ]
+        },
+        {
+          "name": "Maned Wolf",
+          "aliases": []
+        },
+        {
+          "name": "Bush Dog",
+          "aliases": []
+        },
+        {
+          "name": "Raccoon Dog",
+          "aliases": []
+        },
+        {
+          "name": "Fennec Fox",
+          "aliases": []
+        },
+        {
+          "name": "Bat-eared Fox",
+          "aliases": []
+        },
+        {
+          "name": "Dingo",
+          "aliases": []
+        },
+        {
+          "name": "Kodiak Bear",
+          "aliases": []
+        },
+        {
+          "name": "Sloth Bear",
+          "aliases": []
+        },
+        {
+          "name": "Spectacled Bear",
+          "aliases": []
+        },
+        {
+          "name": "Giant Otter",
+          "aliases": []
+        },
+        {
+          "name": "Sea Snake",
+          "aliases": []
+        },
+        {
+          "name": "Coral Snake",
+          "aliases": []
+        },
+        {
+          "name": "Copperhead",
+          "aliases": []
+        },
+        {
+          "name": "Cottonmouth",
+          "aliases": [
+            "Water Moccasin"
+          ]
+        },
+        {
+          "name": "Boomslang",
+          "aliases": []
+        },
+        {
+          "name": "Gaboon Viper",
+          "aliases": []
+        },
+        {
+          "name": "Puff Adder",
+          "aliases": []
+        },
+        {
+          "name": "Inland Taipan",
+          "aliases": []
+        },
+        {
+          "name": "Tiger Snake",
+          "aliases": []
+        },
+        {
+          "name": "Brown Snake",
+          "aliases": []
+        },
+        {
+          "name": "Death Adder",
+          "aliases": []
+        },
+        {
+          "name": "King Brown Snake",
+          "aliases": [
+            "Mulga Snake"
+          ]
+        },
+        {
+          "name": "Garter Snake",
+          "aliases": []
+        },
+        {
+          "name": "Grass Snake",
+          "aliases": []
+        },
+        {
+          "name": "Kingsnake",
+          "aliases": []
+        },
+        {
+          "name": "Rat Snake",
+          "aliases": []
+        },
+        {
+          "name": "Bushmaster",
+          "aliases": []
+        },
+        {
+          "name": "Fer-de-lance",
+          "aliases": []
+        },
+        {
+          "name": "Reticulated Python",
+          "aliases": []
+        },
+        {
+          "name": "Burmese Python",
+          "aliases": []
+        },
+        {
+          "name": "Green Tree Python",
+          "aliases": []
+        },
+        {
+          "name": "Carpet Python",
+          "aliases": []
+        },
+        {
+          "name": "Black Caiman",
+          "aliases": [
+            "Caiman"
+          ]
+        },
+        {
+          "name": "Spectacled Caiman",
+          "aliases": []
+        },
+        {
+          "name": "American Alligator",
+          "aliases": []
+        },
+        {
+          "name": "Chinese Alligator",
+          "aliases": []
+        },
+        {
+          "name": "False Gharial",
+          "aliases": []
+        },
+        {
+          "name": "Perentie",
+          "aliases": []
+        },
+        {
+          "name": "Caspian Monitor",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a jazz, blues or soul musician",
+      "category": "Music",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Louis Armstrong",
+            "aliases": [
+              "Satchmo"
+            ]
+          },
+          {
+            "name": "Miles Davis",
+            "aliases": []
+          },
+          {
+            "name": "Ella Fitzgerald",
+            "aliases": []
+          },
+          {
+            "name": "Duke Ellington",
+            "aliases": []
+          },
+          {
+            "name": "John Coltrane",
+            "aliases": [
+              "Trane"
+            ]
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Billie Holiday",
+            "aliases": [
+              "Lady Day"
+            ]
+          },
+          {
+            "name": "Ray Charles",
+            "aliases": []
+          },
+          {
+            "name": "Aretha Franklin",
+            "aliases": []
+          },
+          {
+            "name": "B.B. King",
+            "aliases": [
+              "BB King"
+            ]
+          },
+          {
+            "name": "Stevie Wonder",
+            "aliases": []
+          },
+          {
+            "name": "Marvin Gaye",
+            "aliases": []
+          },
+          {
+            "name": "James Brown",
+            "aliases": []
+          },
+          {
+            "name": "Otis Redding",
+            "aliases": []
+          },
+          {
+            "name": "Sam Cooke",
+            "aliases": []
+          },
+          {
+            "name": "Muddy Waters",
+            "aliases": []
+          },
+          {
+            "name": "Count Basie",
+            "aliases": []
+          },
+          {
+            "name": "Charlie Parker",
+            "aliases": [
+              "Bird"
+            ]
+          },
+          {
+            "name": "Dizzy Gillespie",
+            "aliases": []
+          },
+          {
+            "name": "Etta James",
+            "aliases": []
+          },
+          {
+            "name": "Nat King Cole",
+            "aliases": []
+          },
+          {
+            "name": "Sarah Vaughan",
+            "aliases": []
+          },
+          {
+            "name": "Dave Brubeck",
+            "aliases": []
+          },
+          {
+            "name": "Herbie Hancock",
+            "aliases": []
+          },
+          {
+            "name": "Al Green",
+            "aliases": []
+          },
+          {
+            "name": "Diana Ross",
+            "aliases": []
+          }
+        ],
+        "rare": [
+          {
+            "name": "Robert Johnson",
+            "aliases": []
+          },
+          {
+            "name": "Charles Mingus",
+            "aliases": []
+          },
+          {
+            "name": "Chet Baker",
+            "aliases": []
+          },
+          {
+            "name": "Stan Getz",
+            "aliases": []
+          },
+          {
+            "name": "Sonny Rollins",
+            "aliases": []
+          },
+          {
+            "name": "Art Blakey",
+            "aliases": []
+          },
+          {
+            "name": "Oscar Peterson",
+            "aliases": []
+          },
+          {
+            "name": "Bill Evans",
+            "aliases": []
+          },
+          {
+            "name": "Benny Goodman",
+            "aliases": []
+          },
+          {
+            "name": "Glenn Miller",
+            "aliases": []
+          },
+          {
+            "name": "Django Reinhardt",
+            "aliases": []
+          },
+          {
+            "name": "Stephane Grappelli",
+            "aliases": [
+              "Stéphane Grappelli"
+            ]
+          },
+          {
+            "name": "Howlin' Wolf",
+            "aliases": [
+              "Howlin Wolf"
+            ]
+          },
+          {
+            "name": "John Lee Hooker",
+            "aliases": []
+          },
+          {
+            "name": "Bessie Smith",
+            "aliases": []
+          },
+          {
+            "name": "Wilson Pickett",
+            "aliases": []
+          },
+          {
+            "name": "Curtis Mayfield",
+            "aliases": []
+          },
+          {
+            "name": "Smokey Robinson",
+            "aliases": []
+          },
+          {
+            "name": "Gladys Knight",
+            "aliases": []
+          },
+          {
+            "name": "Ben E. King",
+            "aliases": []
+          },
+          {
+            "name": "Isaac Hayes",
+            "aliases": []
+          },
+          {
+            "name": "Barry White",
+            "aliases": []
+          },
+          {
+            "name": "Bill Withers",
+            "aliases": []
+          },
+          {
+            "name": "Lionel Richie",
+            "aliases": []
+          },
+          {
+            "name": "Teddy Pendergrass",
+            "aliases": []
+          },
+          {
+            "name": "Luther Vandross",
+            "aliases": []
+          },
+          {
+            "name": "Whitney Houston",
+            "aliases": []
+          },
+          {
+            "name": "Mary J. Blige",
+            "aliases": []
+          },
+          {
+            "name": "Alicia Keys",
+            "aliases": []
+          },
+          {
+            "name": "Amy Winehouse",
+            "aliases": []
+          },
+          {
+            "name": "Norah Jones",
+            "aliases": []
+          },
+          {
+            "name": "Diana Krall",
+            "aliases": []
+          },
+          {
+            "name": "Michael Bublé",
+            "aliases": [
+              "Michael Buble"
+            ]
+          },
+          {
+            "name": "Harry Connick Jr.",
+            "aliases": []
+          },
+          {
+            "name": "Tony Bennett",
+            "aliases": []
+          },
+          {
+            "name": "Frank Sinatra",
+            "aliases": []
+          },
+          {
+            "name": "Dinah Washington",
+            "aliases": []
+          },
+          {
+            "name": "Peggy Lee",
+            "aliases": []
+          },
+          {
+            "name": "Anita O'Day",
+            "aliases": []
+          },
+          {
+            "name": "Carmen McRae",
+            "aliases": []
+          },
+          {
+            "name": "Betty Carter",
+            "aliases": []
+          },
+          {
+            "name": "Abbey Lincoln",
+            "aliases": []
+          },
+          {
+            "name": "Cassandra Wilson",
+            "aliases": []
+          },
+          {
+            "name": "Esperanza Spalding",
+            "aliases": []
+          },
+          {
+            "name": "Gregory Porter",
+            "aliases": []
+          },
+          {
+            "name": "Kamasi Washington",
+            "aliases": []
+          },
+          {
+            "name": "Wynton Marsalis",
+            "aliases": []
+          },
+          {
+            "name": "Branford Marsalis",
+            "aliases": []
+          },
+          {
+            "name": "Terence Blanchard",
+            "aliases": []
+          },
+          {
+            "name": "Chick Corea",
+            "aliases": []
+          },
+          {
+            "name": "Keith Jarrett",
+            "aliases": []
+          },
+          {
+            "name": "Pat Metheny",
+            "aliases": []
+          },
+          {
+            "name": "Joe Pass",
+            "aliases": []
+          },
+          {
+            "name": "Wes Montgomery",
+            "aliases": []
+          },
+          {
+            "name": "Charlie Christian",
+            "aliases": []
+          },
+          {
+            "name": "Grant Green",
+            "aliases": []
+          },
+          {
+            "name": "Kenny Burrell",
+            "aliases": []
+          },
+          {
+            "name": "George Benson",
+            "aliases": []
+          },
+          {
+            "name": "Jaco Pastorius",
+            "aliases": []
+          },
+          {
+            "name": "Ron Carter",
+            "aliases": []
+          },
+          {
+            "name": "Charlie Haden",
+            "aliases": []
+          },
+          {
+            "name": "Paul Chambers",
+            "aliases": []
+          },
+          {
+            "name": "Jimmy Garrison",
+            "aliases": []
+          },
+          {
+            "name": "Dexter Gordon",
+            "aliases": []
+          },
+          {
+            "name": "Lester Young",
+            "aliases": []
+          },
+          {
+            "name": "Coleman Hawkins",
+            "aliases": []
+          },
+          {
+            "name": "Ben Webster",
+            "aliases": []
+          },
+          {
+            "name": "Johnny Hodges",
+            "aliases": []
+          },
+          {
+            "name": "Cannonball Adderley",
+            "aliases": []
+          },
+          {
+            "name": "Eric Dolphy",
+            "aliases": []
+          },
+          {
+            "name": "Ornette Coleman",
+            "aliases": []
+          },
+          {
+            "name": "Sun Ra",
+            "aliases": []
+          },
+          {
+            "name": "Albert Ayler",
+            "aliases": []
+          },
+          {
+            "name": "Archie Shepp",
+            "aliases": []
+          },
+          {
+            "name": "Pharoah Sanders",
+            "aliases": []
+          },
+          {
+            "name": "Wayne Shorter",
+            "aliases": []
+          },
+          {
+            "name": "Joe Henderson",
+            "aliases": []
+          },
+          {
+            "name": "Hank Mobley",
+            "aliases": []
+          },
+          {
+            "name": "Lee Morgan",
+            "aliases": []
+          },
+          {
+            "name": "Clifford Brown",
+            "aliases": []
+          },
+          {
+            "name": "Freddie Hubbard",
+            "aliases": []
+          },
+          {
+            "name": "Clark Terry",
+            "aliases": []
+          },
+          {
+            "name": "Roy Eldridge",
+            "aliases": []
+          },
+          {
+            "name": "Bunk Johnson",
+            "aliases": []
+          },
+          {
+            "name": "King Oliver",
+            "aliases": [
+              "Joe Oliver"
+            ]
+          },
+          {
+            "name": "Jelly Roll Morton",
+            "aliases": []
+          },
+          {
+            "name": "Sidney Bechet",
+            "aliases": []
+          },
+          {
+            "name": "Fats Waller",
+            "aliases": []
+          },
+          {
+            "name": "Earl Hines",
+            "aliases": []
+          },
+          {
+            "name": "Art Tatum",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Thelonious Monk",
+            "aliases": []
+          },
+          {
+            "name": "Nina Simone",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Bix Beiderbecke",
+          "aliases": [
+            "Bix"
+          ]
+        },
+        "pearlBlurb": "This 1920s cornettist's gentle, bell-like tone made him jazz's first great white soloist, and he died at just 28.",
+        "validityRule": "Any musician or singer widely recognised as a jazz, blues, soul or R&B artist."
+      },
+      "deepCuts": [
+        {
+          "name": "Teddy Wilson",
+          "aliases": []
+        },
+        {
+          "name": "Bud Powell",
+          "aliases": []
+        },
+        {
+          "name": "Horace Silver",
+          "aliases": []
+        },
+        {
+          "name": "McCoy Tyner",
+          "aliases": []
+        },
+        {
+          "name": "Ahmad Jamal",
+          "aliases": []
+        },
+        {
+          "name": "Red Garland",
+          "aliases": []
+        },
+        {
+          "name": "Wynton Kelly",
+          "aliases": []
+        },
+        {
+          "name": "Tommy Flanagan",
+          "aliases": []
+        },
+        {
+          "name": "Hank Jones",
+          "aliases": []
+        },
+        {
+          "name": "Erroll Garner",
+          "aliases": []
+        },
+        {
+          "name": "Lennie Tristano",
+          "aliases": []
+        },
+        {
+          "name": "Lee Konitz",
+          "aliases": []
+        },
+        {
+          "name": "Gerry Mulligan",
+          "aliases": []
+        },
+        {
+          "name": "Paul Desmond",
+          "aliases": []
+        },
+        {
+          "name": "Art Pepper",
+          "aliases": []
+        },
+        {
+          "name": "Stan Kenton",
+          "aliases": []
+        },
+        {
+          "name": "Woody Herman",
+          "aliases": []
+        },
+        {
+          "name": "Artie Shaw",
+          "aliases": []
+        },
+        {
+          "name": "Cab Calloway",
+          "aliases": []
+        },
+        {
+          "name": "Lionel Hampton",
+          "aliases": []
+        },
+        {
+          "name": "Gene Krupa",
+          "aliases": []
+        },
+        {
+          "name": "Buddy Rich",
+          "aliases": []
+        },
+        {
+          "name": "Max Roach",
+          "aliases": []
+        },
+        {
+          "name": "Elvin Jones",
+          "aliases": []
+        },
+        {
+          "name": "Tony Williams",
+          "aliases": []
+        },
+        {
+          "name": "Jack DeJohnette",
+          "aliases": []
+        },
+        {
+          "name": "Roy Haynes",
+          "aliases": []
+        },
+        {
+          "name": "Philly Joe Jones",
+          "aliases": []
+        },
+        {
+          "name": "Billy Cobham",
+          "aliases": []
+        },
+        {
+          "name": "Joe Zawinul",
+          "aliases": []
+        },
+        {
+          "name": "Jan Hammer",
+          "aliases": []
+        },
+        {
+          "name": "Ramsey Lewis",
+          "aliases": []
+        },
+        {
+          "name": "Jimmy Smith",
+          "aliases": []
+        },
+        {
+          "name": "Jimmy McGriff",
+          "aliases": []
+        },
+        {
+          "name": "Jack McDuff",
+          "aliases": []
+        },
+        {
+          "name": "Shirley Scott",
+          "aliases": []
+        },
+        {
+          "name": "Lou Donaldson",
+          "aliases": []
+        },
+        {
+          "name": "Lena Horne",
+          "aliases": []
+        },
+        {
+          "name": "Josephine Baker",
+          "aliases": []
+        },
+        {
+          "name": "Ethel Waters",
+          "aliases": []
+        },
+        {
+          "name": "Ma Rainey",
+          "aliases": []
+        },
+        {
+          "name": "Big Mama Thornton",
+          "aliases": []
+        },
+        {
+          "name": "Koko Taylor",
+          "aliases": []
+        },
+        {
+          "name": "Memphis Minnie",
+          "aliases": []
+        },
+        {
+          "name": "Bobby Bland",
+          "aliases": []
+        },
+        {
+          "name": "Albert King",
+          "aliases": []
+        },
+        {
+          "name": "Freddie King",
+          "aliases": []
+        },
+        {
+          "name": "Buddy Guy",
+          "aliases": []
+        },
+        {
+          "name": "Lead Belly",
+          "aliases": [
+            "Leadbelly"
+          ]
+        },
+        {
+          "name": "Lightnin' Hopkins",
+          "aliases": []
+        },
+        {
+          "name": "Blind Lemon Jefferson",
+          "aliases": []
+        },
+        {
+          "name": "Blind Willie McTell",
+          "aliases": []
+        },
+        {
+          "name": "Big Bill Broonzy",
+          "aliases": []
+        },
+        {
+          "name": "Sonny Boy Williamson",
+          "aliases": []
+        },
+        {
+          "name": "Little Walter",
+          "aliases": []
+        },
+        {
+          "name": "Elmore James",
+          "aliases": []
+        },
+        {
+          "name": "T-Bone Walker",
+          "aliases": []
+        },
+        {
+          "name": "Mississippi John Hurt",
+          "aliases": []
+        },
+        {
+          "name": "Son House",
+          "aliases": []
+        },
+        {
+          "name": "Skip James",
+          "aliases": []
+        },
+        {
+          "name": "Taj Mahal",
+          "aliases": []
+        },
+        {
+          "name": "Robert Cray",
+          "aliases": []
+        },
+        {
+          "name": "Keb' Mo'",
+          "aliases": [
+            "Keb Mo"
+          ]
+        },
+        {
+          "name": "Joe Bonamassa",
+          "aliases": []
+        },
+        {
+          "name": "Gary Clark Jr.",
+          "aliases": []
+        },
+        {
+          "name": "Stevie Ray Vaughan",
+          "aliases": []
+        },
+        {
+          "name": "Eric Clapton",
+          "aliases": []
+        },
+        {
+          "name": "Johnny Winter",
+          "aliases": []
+        },
+        {
+          "name": "Jonny Lang",
+          "aliases": []
+        },
+        {
+          "name": "Kenny Wayne Shepherd",
+          "aliases": []
+        },
+        {
+          "name": "Bonnie Raitt",
+          "aliases": []
+        },
+        {
+          "name": "Susan Tedeschi",
+          "aliases": []
+        },
+        {
+          "name": "Aaron Neville",
+          "aliases": []
+        },
+        {
+          "name": "Dr. John",
+          "aliases": []
+        },
+        {
+          "name": "Professor Longhair",
+          "aliases": []
+        },
+        {
+          "name": "Fats Domino",
+          "aliases": []
+        },
+        {
+          "name": "Little Richard",
+          "aliases": []
+        },
+        {
+          "name": "Chuck Berry",
+          "aliases": []
+        },
+        {
+          "name": "Bo Diddley",
+          "aliases": []
+        },
+        {
+          "name": "Solomon Burke",
+          "aliases": []
+        },
+        {
+          "name": "Percy Sledge",
+          "aliases": []
+        },
+        {
+          "name": "Jackie Wilson",
+          "aliases": []
+        },
+        {
+          "name": "Clyde McPhatter",
+          "aliases": []
+        },
+        {
+          "name": "Ruth Brown",
+          "aliases": []
+        },
+        {
+          "name": "LaVern Baker",
+          "aliases": []
+        },
+        {
+          "name": "Dionne Warwick",
+          "aliases": []
+        },
+        {
+          "name": "Patti LaBelle",
+          "aliases": []
+        },
+        {
+          "name": "Chaka Khan",
+          "aliases": []
+        },
+        {
+          "name": "Mavis Staples",
+          "aliases": []
+        },
+        {
+          "name": "Tina Turner",
+          "aliases": []
+        },
+        {
+          "name": "Ike Turner",
+          "aliases": []
+        },
+        {
+          "name": "Roberta Flack",
+          "aliases": []
+        },
+        {
+          "name": "Donny Hathaway",
+          "aliases": []
+        },
+        {
+          "name": "Minnie Riperton",
+          "aliases": []
+        },
+        {
+          "name": "Anita Baker",
+          "aliases": []
+        },
+        {
+          "name": "Sade",
+          "aliases": []
+        },
+        {
+          "name": "Erykah Badu",
+          "aliases": []
+        },
+        {
+          "name": "Lauryn Hill",
+          "aliases": []
+        },
+        {
+          "name": "Jill Scott",
+          "aliases": []
+        },
+        {
+          "name": "Macy Gray",
+          "aliases": []
+        },
+        {
+          "name": "Joss Stone",
+          "aliases": []
+        },
+        {
+          "name": "Jamie Cullum",
+          "aliases": []
+        },
+        {
+          "name": "Jacob Collier",
+          "aliases": []
+        },
+        {
+          "name": "Cleo Laine",
+          "aliases": []
+        },
+        {
+          "name": "Annie Ross",
+          "aliases": []
+        },
+        {
+          "name": "Jon Hendricks",
+          "aliases": []
+        },
+        {
+          "name": "Mark Murphy",
+          "aliases": []
+        },
+        {
+          "name": "Bobby McFerrin",
+          "aliases": []
+        },
+        {
+          "name": "Al Jarreau",
+          "aliases": []
+        },
+        {
+          "name": "Kurt Elling",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a tennis player, golfer or cricketer",
+      "category": "Sport",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Roger Federer",
+            "aliases": []
+          },
+          {
+            "name": "Tiger Woods",
+            "aliases": []
+          },
+          {
+            "name": "Serena Williams",
+            "aliases": []
+          },
+          {
+            "name": "Rafael Nadal",
+            "aliases": [
+              "Rafa Nadal"
+            ]
+          },
+          {
+            "name": "Novak Djokovic",
+            "aliases": []
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Don Bradman",
+            "aliases": [
+              "Donald Bradman"
+            ]
+          },
+          {
+            "name": "Sachin Tendulkar",
+            "aliases": []
+          },
+          {
+            "name": "Virat Kohli",
+            "aliases": []
+          },
+          {
+            "name": "Andy Murray",
+            "aliases": []
+          },
+          {
+            "name": "Rory McIlroy",
+            "aliases": []
+          },
+          {
+            "name": "Jack Nicklaus",
+            "aliases": []
+          },
+          {
+            "name": "Venus Williams",
+            "aliases": []
+          },
+          {
+            "name": "Pete Sampras",
+            "aliases": []
+          },
+          {
+            "name": "Andre Agassi",
+            "aliases": []
+          },
+          {
+            "name": "Steffi Graf",
+            "aliases": []
+          },
+          {
+            "name": "Martina Navratilova",
+            "aliases": []
+          },
+          {
+            "name": "Bjorn Borg",
+            "aliases": [
+              "Björn Borg"
+            ]
+          },
+          {
+            "name": "John McEnroe",
+            "aliases": []
+          },
+          {
+            "name": "Arnold Palmer",
+            "aliases": []
+          },
+          {
+            "name": "Phil Mickelson",
+            "aliases": []
+          },
+          {
+            "name": "Shane Warne",
+            "aliases": []
+          },
+          {
+            "name": "Brian Lara",
+            "aliases": []
+          },
+          {
+            "name": "Ricky Ponting",
+            "aliases": []
+          },
+          {
+            "name": "MS Dhoni",
+            "aliases": [
+              "Mahendra Singh Dhoni"
+            ]
+          },
+          {
+            "name": "Chris Evert",
+            "aliases": []
+          }
+        ],
+        "rare": [
+          {
+            "name": "Jimmy Connors",
+            "aliases": []
+          },
+          {
+            "name": "Ivan Lendl",
+            "aliases": []
+          },
+          {
+            "name": "Boris Becker",
+            "aliases": []
+          },
+          {
+            "name": "Stefan Edberg",
+            "aliases": []
+          },
+          {
+            "name": "Rod Laver",
+            "aliases": []
+          },
+          {
+            "name": "Arthur Ashe",
+            "aliases": []
+          },
+          {
+            "name": "Billie Jean King",
+            "aliases": []
+          },
+          {
+            "name": "Monica Seles",
+            "aliases": []
+          },
+          {
+            "name": "Martina Hingis",
+            "aliases": []
+          },
+          {
+            "name": "Maria Sharapova",
+            "aliases": []
+          },
+          {
+            "name": "Naomi Osaka",
+            "aliases": []
+          },
+          {
+            "name": "Ashleigh Barty",
+            "aliases": []
+          },
+          {
+            "name": "Iga Swiatek",
+            "aliases": [
+              "Iga Świątek"
+            ]
+          },
+          {
+            "name": "Carlos Alcaraz",
+            "aliases": []
+          },
+          {
+            "name": "Jannik Sinner",
+            "aliases": []
+          },
+          {
+            "name": "Daniil Medvedev",
+            "aliases": []
+          },
+          {
+            "name": "Alexander Zverev",
+            "aliases": []
+          },
+          {
+            "name": "Stefanos Tsitsipas",
+            "aliases": []
+          },
+          {
+            "name": "Stan Wawrinka",
+            "aliases": []
+          },
+          {
+            "name": "Marin Cilic",
+            "aliases": [
+              "Marin Čilić"
+            ]
+          },
+          {
+            "name": "Juan Martin del Potro",
+            "aliases": []
+          },
+          {
+            "name": "Lleyton Hewitt",
+            "aliases": []
+          },
+          {
+            "name": "Goran Ivanisevic",
+            "aliases": [
+              "Goran Ivanišević"
+            ]
+          },
+          {
+            "name": "Patrick Rafter",
+            "aliases": []
+          },
+          {
+            "name": "Yevgeny Kafelnikov",
+            "aliases": []
+          },
+          {
+            "name": "Marat Safin",
+            "aliases": []
+          },
+          {
+            "name": "Gustavo Kuerten",
+            "aliases": [
+              "Guga"
+            ]
+          },
+          {
+            "name": "Andy Roddick",
+            "aliases": []
+          },
+          {
+            "name": "Kim Clijsters",
+            "aliases": []
+          },
+          {
+            "name": "Justine Henin",
+            "aliases": []
+          },
+          {
+            "name": "Lindsay Davenport",
+            "aliases": []
+          },
+          {
+            "name": "Jennifer Capriati",
+            "aliases": []
+          },
+          {
+            "name": "Gabriela Sabatini",
+            "aliases": []
+          },
+          {
+            "name": "Arantxa Sanchez Vicario",
+            "aliases": []
+          },
+          {
+            "name": "Conchita Martinez",
+            "aliases": []
+          },
+          {
+            "name": "Margaret Court",
+            "aliases": []
+          },
+          {
+            "name": "Evonne Goolagong",
+            "aliases": []
+          },
+          {
+            "name": "Maureen Connolly",
+            "aliases": []
+          },
+          {
+            "name": "Suzanne Lenglen",
+            "aliases": []
+          },
+          {
+            "name": "Helen Wills Moody",
+            "aliases": []
+          },
+          {
+            "name": "Fred Perry",
+            "aliases": []
+          },
+          {
+            "name": "Don Budge",
+            "aliases": []
+          },
+          {
+            "name": "Ken Rosewall",
+            "aliases": []
+          },
+          {
+            "name": "John Newcombe",
+            "aliases": []
+          },
+          {
+            "name": "Tony Roche",
+            "aliases": []
+          },
+          {
+            "name": "Roy Emerson",
+            "aliases": []
+          },
+          {
+            "name": "Guillermo Vilas",
+            "aliases": []
+          },
+          {
+            "name": "Mats Wilander",
+            "aliases": []
+          },
+          {
+            "name": "Michael Chang",
+            "aliases": []
+          },
+          {
+            "name": "Jim Courier",
+            "aliases": []
+          },
+          {
+            "name": "Thomas Muster",
+            "aliases": []
+          },
+          {
+            "name": "Gael Monfils",
+            "aliases": [
+              "Gaël Monfils"
+            ]
+          },
+          {
+            "name": "Jo-Wilfried Tsonga",
+            "aliases": []
+          },
+          {
+            "name": "Richard Gasquet",
+            "aliases": []
+          },
+          {
+            "name": "David Ferrer",
+            "aliases": []
+          },
+          {
+            "name": "Tomas Berdych",
+            "aliases": [
+              "Tomáš Berdych"
+            ]
+          },
+          {
+            "name": "Kei Nishikori",
+            "aliases": []
+          },
+          {
+            "name": "Milos Raonic",
+            "aliases": []
+          },
+          {
+            "name": "Nick Kyrgios",
+            "aliases": []
+          },
+          {
+            "name": "Dominic Thiem",
+            "aliases": []
+          },
+          {
+            "name": "Casper Ruud",
+            "aliases": []
+          },
+          {
+            "name": "Holger Rune",
+            "aliases": []
+          },
+          {
+            "name": "Taylor Fritz",
+            "aliases": []
+          },
+          {
+            "name": "Frances Tiafoe",
+            "aliases": []
+          },
+          {
+            "name": "Coco Gauff",
+            "aliases": []
+          },
+          {
+            "name": "Aryna Sabalenka",
+            "aliases": []
+          },
+          {
+            "name": "Elena Rybakina",
+            "aliases": []
+          },
+          {
+            "name": "Jessica Pegula",
+            "aliases": []
+          },
+          {
+            "name": "Ons Jabeur",
+            "aliases": []
+          },
+          {
+            "name": "Emma Raducanu",
+            "aliases": []
+          },
+          {
+            "name": "Caroline Wozniacki",
+            "aliases": []
+          },
+          {
+            "name": "Victoria Azarenka",
+            "aliases": []
+          },
+          {
+            "name": "Petra Kvitova",
+            "aliases": [
+              "Petra Kvitová"
+            ]
+          },
+          {
+            "name": "Angelique Kerber",
+            "aliases": []
+          },
+          {
+            "name": "Simona Halep",
+            "aliases": []
+          },
+          {
+            "name": "Garbine Muguruza",
+            "aliases": [
+              "Garbiñe Muguruza"
+            ]
+          },
+          {
+            "name": "Li Na",
+            "aliases": []
+          },
+          {
+            "name": "Ana Ivanovic",
+            "aliases": []
+          },
+          {
+            "name": "Jelena Jankovic",
+            "aliases": [
+              "Jelena Janković"
+            ]
+          },
+          {
+            "name": "Amelie Mauresmo",
+            "aliases": [
+              "Amélie Mauresmo"
+            ]
+          },
+          {
+            "name": "Marion Bartoli",
+            "aliases": []
+          },
+          {
+            "name": "Samantha Stosur",
+            "aliases": []
+          },
+          {
+            "name": "Flavia Pennetta",
+            "aliases": []
+          },
+          {
+            "name": "Jordan Spieth",
+            "aliases": []
+          },
+          {
+            "name": "Dustin Johnson",
+            "aliases": []
+          },
+          {
+            "name": "Brooks Koepka",
+            "aliases": []
+          },
+          {
+            "name": "Jon Rahm",
+            "aliases": []
+          },
+          {
+            "name": "Scottie Scheffler",
+            "aliases": []
+          },
+          {
+            "name": "Justin Thomas",
+            "aliases": []
+          },
+          {
+            "name": "Rickie Fowler",
+            "aliases": []
+          },
+          {
+            "name": "Adam Scott",
+            "aliases": []
+          },
+          {
+            "name": "Jason Day",
+            "aliases": []
+          },
+          {
+            "name": "Bubba Watson",
+            "aliases": []
+          },
+          {
+            "name": "Sergio Garcia",
+            "aliases": [
+              "Sergio García"
+            ]
+          },
+          {
+            "name": "Lee Westwood",
+            "aliases": []
+          },
+          {
+            "name": "Colin Montgomerie",
+            "aliases": [
+              "Monty"
+            ]
+          },
+          {
+            "name": "Ian Woosnam",
+            "aliases": []
+          },
+          {
+            "name": "Sandy Lyle",
+            "aliases": []
+          },
+          {
+            "name": "Bernhard Langer",
+            "aliases": []
+          },
+          {
+            "name": "Jose Maria Olazabal",
+            "aliases": [
+              "José María Olazábal"
+            ]
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Ilie Nastase",
+            "aliases": [
+              "Ilie Năstase"
+            ]
+          },
+          {
+            "name": "Gary Player",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Harry Vardon",
+          "aliases": []
+        },
+        "pearlBlurb": "The Jersey-born golfer won a record six Open Championships, and the overlapping grip most players use is named after him.",
+        "validityRule": "Any professional tennis player, golfer or cricketer, past or present, men's or women's game."
+      },
+      "deepCuts": [
+        {
+          "name": "Payne Stewart",
+          "aliases": []
+        },
+        {
+          "name": "Lee Trevino",
+          "aliases": []
+        },
+        {
+          "name": "Ben Hogan",
+          "aliases": []
+        },
+        {
+          "name": "Sam Snead",
+          "aliases": []
+        },
+        {
+          "name": "Byron Nelson",
+          "aliases": []
+        },
+        {
+          "name": "Bobby Jones",
+          "aliases": []
+        },
+        {
+          "name": "Walter Hagen",
+          "aliases": []
+        },
+        {
+          "name": "Gene Sarazen",
+          "aliases": []
+        },
+        {
+          "name": "Old Tom Morris",
+          "aliases": []
+        },
+        {
+          "name": "Young Tom Morris",
+          "aliases": []
+        },
+        {
+          "name": "Seve Ballesteros",
+          "aliases": [
+            "Severiano Ballesteros"
+          ]
+        },
+        {
+          "name": "Nick Faldo",
+          "aliases": []
+        },
+        {
+          "name": "Greg Norman",
+          "aliases": []
+        },
+        {
+          "name": "Ernie Els",
+          "aliases": []
+        },
+        {
+          "name": "Vijay Singh",
+          "aliases": []
+        },
+        {
+          "name": "Tom Watson",
+          "aliases": []
+        },
+        {
+          "name": "Annika Sorenstam",
+          "aliases": [
+            "Annika Sörenstam"
+          ]
+        },
+        {
+          "name": "Lorena Ochoa",
+          "aliases": []
+        },
+        {
+          "name": "Nelly Korda",
+          "aliases": []
+        },
+        {
+          "name": "Lydia Ko",
+          "aliases": []
+        },
+        {
+          "name": "Inbee Park",
+          "aliases": []
+        },
+        {
+          "name": "Karrie Webb",
+          "aliases": []
+        },
+        {
+          "name": "Laura Davies",
+          "aliases": []
+        },
+        {
+          "name": "Michelle Wie",
+          "aliases": []
+        },
+        {
+          "name": "Se Ri Pak",
+          "aliases": []
+        },
+        {
+          "name": "Babe Zaharias",
+          "aliases": [
+            "Babe Didrikson Zaharias"
+          ]
+        },
+        {
+          "name": "Nancy Lopez",
+          "aliases": []
+        },
+        {
+          "name": "Patty Berg",
+          "aliases": []
+        },
+        {
+          "name": "Mickey Wright",
+          "aliases": []
+        },
+        {
+          "name": "Louise Suggs",
+          "aliases": []
+        },
+        {
+          "name": "Collin Morikawa",
+          "aliases": []
+        },
+        {
+          "name": "Hideki Matsuyama",
+          "aliases": []
+        },
+        {
+          "name": "Xander Schauffele",
+          "aliases": []
+        },
+        {
+          "name": "Patrick Cantlay",
+          "aliases": []
+        },
+        {
+          "name": "Tommy Fleetwood",
+          "aliases": []
+        },
+        {
+          "name": "Matt Fitzpatrick",
+          "aliases": []
+        },
+        {
+          "name": "Viktor Hovland",
+          "aliases": []
+        },
+        {
+          "name": "Cameron Smith",
+          "aliases": []
+        },
+        {
+          "name": "Shane Lowry",
+          "aliases": []
+        },
+        {
+          "name": "Padraig Harrington",
+          "aliases": [
+            "Pádraig Harrington"
+          ]
+        },
+        {
+          "name": "Darren Clarke",
+          "aliases": []
+        },
+        {
+          "name": "Graeme McDowell",
+          "aliases": []
+        },
+        {
+          "name": "Henrik Stenson",
+          "aliases": []
+        },
+        {
+          "name": "Justin Rose",
+          "aliases": []
+        },
+        {
+          "name": "Zach Johnson",
+          "aliases": []
+        },
+        {
+          "name": "Davis Love III",
+          "aliases": []
+        },
+        {
+          "name": "Fred Couples",
+          "aliases": []
+        },
+        {
+          "name": "Corey Pavin",
+          "aliases": []
+        },
+        {
+          "name": "Curtis Strange",
+          "aliases": []
+        },
+        {
+          "name": "Hale Irwin",
+          "aliases": []
+        },
+        {
+          "name": "Raymond Floyd",
+          "aliases": []
+        },
+        {
+          "name": "Johnny Miller",
+          "aliases": []
+        },
+        {
+          "name": "Tom Kite",
+          "aliases": []
+        },
+        {
+          "name": "Ben Crenshaw",
+          "aliases": []
+        },
+        {
+          "name": "Craig Stadler",
+          "aliases": []
+        },
+        {
+          "name": "Mark O'Meara",
+          "aliases": []
+        },
+        {
+          "name": "Retief Goosen",
+          "aliases": []
+        },
+        {
+          "name": "Trevor Immelman",
+          "aliases": []
+        },
+        {
+          "name": "Louis Oosthuizen",
+          "aliases": []
+        },
+        {
+          "name": "Charl Schwartzel",
+          "aliases": []
+        },
+        {
+          "name": "Angel Cabrera",
+          "aliases": [
+            "Ángel Cabrera"
+          ]
+        },
+        {
+          "name": "Y.E. Yang",
+          "aliases": []
+        },
+        {
+          "name": "Keegan Bradley",
+          "aliases": []
+        },
+        {
+          "name": "Webb Simpson",
+          "aliases": []
+        },
+        {
+          "name": "Jim Furyk",
+          "aliases": []
+        },
+        {
+          "name": "Steve Stricker",
+          "aliases": []
+        },
+        {
+          "name": "Tony Jacklin",
+          "aliases": []
+        },
+        {
+          "name": "Peter Thomson",
+          "aliases": []
+        },
+        {
+          "name": "Kel Nagle",
+          "aliases": []
+        },
+        {
+          "name": "Bob Charles",
+          "aliases": []
+        },
+        {
+          "name": "Ken Venturi",
+          "aliases": []
+        },
+        {
+          "name": "Billy Casper",
+          "aliases": []
+        },
+        {
+          "name": "Gay Brewer",
+          "aliases": []
+        },
+        {
+          "name": "Jerry Pate",
+          "aliases": []
+        },
+        {
+          "name": "Larry Nelson",
+          "aliases": []
+        },
+        {
+          "name": "Lanny Wadkins",
+          "aliases": []
+        },
+        {
+          "name": "Paul Azinger",
+          "aliases": []
+        },
+        {
+          "name": "Mike Weir",
+          "aliases": []
+        },
+        {
+          "name": "Nick Price",
+          "aliases": []
+        },
+        {
+          "name": "Jesper Parnevik",
+          "aliases": []
+        },
+        {
+          "name": "Thomas Bjorn",
+          "aliases": [
+            "Thomas Bjørn"
+          ]
+        },
+        {
+          "name": "Paul Lawrie",
+          "aliases": []
+        },
+        {
+          "name": "Francesco Molinari",
+          "aliases": []
+        },
+        {
+          "name": "Danny Willett",
+          "aliases": []
+        },
+        {
+          "name": "Patrick Reed",
+          "aliases": []
+        },
+        {
+          "name": "Bryson DeChambeau",
+          "aliases": []
+        },
+        {
+          "name": "Max Homa",
+          "aliases": []
+        },
+        {
+          "name": "Sam Burns",
+          "aliases": []
+        },
+        {
+          "name": "Sahith Theegala",
+          "aliases": []
+        },
+        {
+          "name": "Tyrrell Hatton",
+          "aliases": []
+        },
+        {
+          "name": "Robert MacIntyre",
+          "aliases": []
+        },
+        {
+          "name": "Ludvig Aberg",
+          "aliases": [
+            "Ludvig Åberg"
+          ]
+        },
+        {
+          "name": "Glenn McGrath",
+          "aliases": []
+        },
+        {
+          "name": "Adam Gilchrist",
+          "aliases": []
+        },
+        {
+          "name": "Steve Waugh",
+          "aliases": []
+        },
+        {
+          "name": "Mark Waugh",
+          "aliases": []
+        },
+        {
+          "name": "Allan Border",
+          "aliases": []
+        },
+        {
+          "name": "Dennis Lillee",
+          "aliases": []
+        },
+        {
+          "name": "Jeff Thomson",
+          "aliases": []
+        },
+        {
+          "name": "Steve Smith",
+          "aliases": []
+        },
+        {
+          "name": "David Warner",
+          "aliases": []
+        },
+        {
+          "name": "Joe Root",
+          "aliases": []
+        },
+        {
+          "name": "Ben Stokes",
+          "aliases": []
+        },
+        {
+          "name": "Jimmy Anderson",
+          "aliases": [
+            "James Anderson"
+          ]
+        },
+        {
+          "name": "Stuart Broad",
+          "aliases": []
+        },
+        {
+          "name": "Alastair Cook",
+          "aliases": []
+        },
+        {
+          "name": "Kevin Pietersen",
+          "aliases": []
+        },
+        {
+          "name": "Andrew Flintoff",
+          "aliases": [
+            "Freddie Flintoff"
+          ]
+        },
+        {
+          "name": "Michael Vaughan",
+          "aliases": []
+        },
+        {
+          "name": "Graham Gooch",
+          "aliases": []
+        },
+        {
+          "name": "Geoffrey Boycott",
+          "aliases": []
+        },
+        {
+          "name": "W. G. Grace",
+          "aliases": [
+            "WG Grace"
+          ]
+        },
+        {
+          "name": "Jack Hobbs",
+          "aliases": []
+        },
+        {
+          "name": "Len Hutton",
+          "aliases": []
+        },
+        {
+          "name": "Denis Compton",
+          "aliases": []
+        },
+        {
+          "name": "Fred Trueman",
+          "aliases": []
+        },
+        {
+          "name": "Jim Laker",
+          "aliases": []
+        },
+        {
+          "name": "Ian Botham",
+          "aliases": [
+            "Beefy"
+          ]
+        },
+        {
+          "name": "Richard Hadlee",
+          "aliases": []
+        },
+        {
+          "name": "Kane Williamson",
+          "aliases": []
+        },
+        {
+          "name": "Brendon McCullum",
+          "aliases": []
+        },
+        {
+          "name": "Muttiah Muralitharan",
+          "aliases": [
+            "Murali"
+          ]
+        },
+        {
+          "name": "Wasim Akram",
+          "aliases": []
+        },
+        {
+          "name": "Imran Khan",
+          "aliases": []
+        },
+        {
+          "name": "Kapil Dev",
+          "aliases": []
+        },
+        {
+          "name": "Sunil Gavaskar",
+          "aliases": []
+        },
+        {
+          "name": "Rahul Dravid",
+          "aliases": []
+        },
+        {
+          "name": "Sourav Ganguly",
+          "aliases": []
+        },
+        {
+          "name": "Viv Richards",
+          "aliases": [
+            "Vivian Richards"
+          ]
+        },
+        {
+          "name": "Garfield Sobers",
+          "aliases": [
+            "Gary Sobers"
+          ]
+        },
+        {
+          "name": "Jacques Kallis",
+          "aliases": []
+        },
+        {
+          "name": "AB de Villiers",
+          "aliases": []
+        },
+        {
+          "name": "Shoaib Akhtar",
+          "aliases": []
+        },
+        {
+          "name": "Waqar Younis",
+          "aliases": []
+        },
+        {
+          "name": "Inzamam-ul-Haq",
+          "aliases": []
+        },
+        {
+          "name": "Javed Miandad",
+          "aliases": []
+        },
+        {
+          "name": "Babar Azam",
+          "aliases": []
+        },
+        {
+          "name": "Shahid Afridi",
+          "aliases": []
+        },
+        {
+          "name": "Kumar Sangakkara",
+          "aliases": []
+        },
+        {
+          "name": "Mahela Jayawardene",
+          "aliases": []
+        },
+        {
+          "name": "Sanath Jayasuriya",
+          "aliases": []
+        },
+        {
+          "name": "Lasith Malinga",
+          "aliases": []
+        },
+        {
+          "name": "Jasprit Bumrah",
+          "aliases": []
+        },
+        {
+          "name": "Rohit Sharma",
+          "aliases": []
+        },
+        {
+          "name": "Anil Kumble",
+          "aliases": []
+        },
+        {
+          "name": "Harbhajan Singh",
+          "aliases": []
+        },
+        {
+          "name": "Virender Sehwag",
+          "aliases": []
+        },
+        {
+          "name": "Yuvraj Singh",
+          "aliases": []
+        },
+        {
+          "name": "VVS Laxman",
+          "aliases": []
+        },
+        {
+          "name": "Chris Gayle",
+          "aliases": []
+        },
+        {
+          "name": "Courtney Walsh",
+          "aliases": []
+        },
+        {
+          "name": "Curtly Ambrose",
+          "aliases": []
+        },
+        {
+          "name": "Malcolm Marshall",
+          "aliases": []
+        },
+        {
+          "name": "Michael Holding",
+          "aliases": []
+        },
+        {
+          "name": "Clive Lloyd",
+          "aliases": []
+        },
+        {
+          "name": "Shivnarine Chanderpaul",
+          "aliases": []
+        },
+        {
+          "name": "Dale Steyn",
+          "aliases": []
+        },
+        {
+          "name": "Shaun Pollock",
+          "aliases": []
+        },
+        {
+          "name": "Graeme Smith",
+          "aliases": []
+        },
+        {
+          "name": "Hashim Amla",
+          "aliases": []
+        },
+        {
+          "name": "Pat Cummins",
+          "aliases": []
+        },
+        {
+          "name": "Mitchell Starc",
+          "aliases": []
+        },
+        {
+          "name": "Rashid Khan",
+          "aliases": []
+        },
+        {
+          "name": "Ellyse Perry",
+          "aliases": []
+        },
+        {
+          "name": "Mithali Raj",
+          "aliases": []
+        },
+        {
+          "name": "Meg Lanning",
+          "aliases": []
+        },
+        {
+          "name": "Charlotte Edwards",
+          "aliases": []
+        },
+        {
+          "name": "Heather Knight",
+          "aliases": []
+        },
+        {
+          "name": "Sophie Devine",
+          "aliases": []
+        },
+        {
+          "name": "Smriti Mandhana",
+          "aliases": []
+        },
+        {
+          "name": "Harmanpreet Kaur",
+          "aliases": []
+        },
+        {
+          "name": "Belinda Clark",
+          "aliases": []
+        },
+        {
+          "name": "Jhulan Goswami",
+          "aliases": []
+        },
+        {
+          "name": "Shane Watson",
+          "aliases": []
+        },
+        {
+          "name": "Michael Clarke",
+          "aliases": []
+        },
+        {
+          "name": "Matthew Hayden",
+          "aliases": []
+        },
+        {
+          "name": "Justin Langer",
+          "aliases": []
+        },
+        {
+          "name": "Damien Martyn",
+          "aliases": []
+        },
+        {
+          "name": "Michael Hussey",
+          "aliases": []
+        },
+        {
+          "name": "Brett Lee",
+          "aliases": []
+        },
+        {
+          "name": "Jason Gillespie",
+          "aliases": []
+        },
+        {
+          "name": "Merv Hughes",
+          "aliases": []
+        },
+        {
+          "name": "Rod Marsh",
+          "aliases": []
+        },
+        {
+          "name": "Ian Chappell",
+          "aliases": []
+        },
+        {
+          "name": "Greg Chappell",
+          "aliases": []
+        },
+        {
+          "name": "Trevor Chappell",
+          "aliases": []
+        },
+        {
+          "name": "Bill Lawry",
+          "aliases": []
+        },
+        {
+          "name": "Richie Benaud",
+          "aliases": []
+        },
+        {
+          "name": "Keith Miller",
+          "aliases": []
+        },
+        {
+          "name": "Ray Lindwall",
+          "aliases": []
+        },
+        {
+          "name": "Bob Willis",
+          "aliases": []
+        },
+        {
+          "name": "Derek Underwood",
+          "aliases": []
+        },
+        {
+          "name": "Graeme Swann",
+          "aliases": []
+        },
+        {
+          "name": "Monty Panesar",
+          "aliases": []
+        },
+        {
+          "name": "Jonny Bairstow",
+          "aliases": []
+        },
+        {
+          "name": "Jos Buttler",
+          "aliases": []
+        },
+        {
+          "name": "Eoin Morgan",
+          "aliases": []
+        },
+        {
+          "name": "Jofra Archer",
+          "aliases": []
+        },
+        {
+          "name": "Mark Wood",
+          "aliases": []
+        },
+        {
+          "name": "Chris Woakes",
+          "aliases": []
+        },
+        {
+          "name": "Moeen Ali",
+          "aliases": []
+        },
+        {
+          "name": "Adil Rashid",
+          "aliases": []
+        },
+        {
+          "name": "Harry Brook",
+          "aliases": []
+        },
+        {
+          "name": "Ollie Pope",
+          "aliases": []
+        },
+        {
+          "name": "Zak Crawley",
+          "aliases": []
+        },
+        {
+          "name": "Marcus Trescothick",
+          "aliases": []
+        },
+        {
+          "name": "Andrew Strauss",
+          "aliases": []
+        },
+        {
+          "name": "Nasser Hussain",
+          "aliases": []
+        },
+        {
+          "name": "Mike Atherton",
+          "aliases": []
+        },
+        {
+          "name": "Alec Stewart",
+          "aliases": []
+        },
+        {
+          "name": "Darren Gough",
+          "aliases": []
+        },
+        {
+          "name": "Phil Tufnell",
+          "aliases": []
+        },
+        {
+          "name": "Angus Fraser",
+          "aliases": []
+        },
+        {
+          "name": "Dominic Cork",
+          "aliases": []
+        },
+        {
+          "name": "Graham Thorpe",
+          "aliases": []
+        },
+        {
+          "name": "Mark Ramprakash",
+          "aliases": []
+        },
+        {
+          "name": "Ravichandran Ashwin",
+          "aliases": [
+            "R Ashwin"
+          ]
+        },
+        {
+          "name": "Ravindra Jadeja",
+          "aliases": []
+        },
+        {
+          "name": "Rishabh Pant",
+          "aliases": []
+        },
+        {
+          "name": "KL Rahul",
+          "aliases": []
+        },
+        {
+          "name": "Shubman Gill",
+          "aliases": []
+        },
+        {
+          "name": "Mohammed Shami",
+          "aliases": []
+        },
+        {
+          "name": "Mohammed Siraj",
+          "aliases": []
+        },
+        {
+          "name": "Zaheer Khan",
+          "aliases": []
+        },
+        {
+          "name": "Ishant Sharma",
+          "aliases": []
+        },
+        {
+          "name": "Gautam Gambhir",
+          "aliases": []
+        },
+        {
+          "name": "Sanjay Manjrekar",
+          "aliases": []
+        },
+        {
+          "name": "Dilip Vengsarkar",
+          "aliases": []
+        },
+        {
+          "name": "Kris Srikkanth",
+          "aliases": []
+        },
+        {
+          "name": "Mohinder Amarnath",
+          "aliases": []
+        },
+        {
+          "name": "Bishan Bedi",
+          "aliases": []
+        },
+        {
+          "name": "Bhagwat Chandrasekhar",
+          "aliases": []
+        },
+        {
+          "name": "Erapalli Prasanna",
+          "aliases": []
+        },
+        {
+          "name": "Srinivas Venkataraghavan",
+          "aliases": []
+        },
+        {
+          "name": "Lala Amarnath",
+          "aliases": []
+        },
+        {
+          "name": "Vijay Merchant",
+          "aliases": []
+        },
+        {
+          "name": "Vinoo Mankad",
+          "aliases": []
+        },
+        {
+          "name": "Ranjitsinhji",
+          "aliases": [
+            "Ranji"
+          ]
+        },
+        {
+          "name": "Duleepsinhji",
+          "aliases": []
+        },
+        {
+          "name": "Nawab of Pataudi",
+          "aliases": [
+            "Mansoor Ali Khan Pataudi"
+          ]
+        },
+        {
+          "name": "Farokh Engineer",
+          "aliases": []
+        },
+        {
+          "name": "Hanif Mohammad",
+          "aliases": []
+        },
+        {
+          "name": "Zaheer Abbas",
+          "aliases": []
+        },
+        {
+          "name": "Majid Khan",
+          "aliases": []
+        },
+        {
+          "name": "Abdul Qadir",
+          "aliases": []
+        },
+        {
+          "name": "Saqlain Mushtaq",
+          "aliases": []
+        },
+        {
+          "name": "Mushtaq Ahmed",
+          "aliases": []
+        },
+        {
+          "name": "Saeed Anwar",
+          "aliases": []
+        },
+        {
+          "name": "Mohammad Yousuf",
+          "aliases": []
+        },
+        {
+          "name": "Younis Khan",
+          "aliases": []
+        },
+        {
+          "name": "Misbah-ul-Haq",
+          "aliases": []
+        },
+        {
+          "name": "Mohammad Rizwan",
+          "aliases": []
+        },
+        {
+          "name": "Shaheen Afridi",
+          "aliases": []
+        },
+        {
+          "name": "Naseem Shah",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a thing you would pack for a camping trip or a holiday",
+      "category": "Everyday things",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Passport",
+            "aliases": []
+          },
+          {
+            "name": "Toothbrush",
+            "aliases": []
+          },
+          {
+            "name": "Sunscreen",
+            "aliases": [
+              "Sun Cream",
+              "Suncream",
+              "Sun Lotion"
+            ]
+          },
+          {
+            "name": "Towel",
+            "aliases": []
+          },
+          {
+            "name": "Swimsuit",
+            "aliases": [
+              "Swimming Costume",
+              "Bathing Suit",
+              "Swimwear"
+            ]
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Sleeping Bag",
+            "aliases": []
+          },
+          {
+            "name": "Tent",
+            "aliases": []
+          },
+          {
+            "name": "Torch",
+            "aliases": [
+              "Flashlight"
+            ]
+          },
+          {
+            "name": "Sunglasses",
+            "aliases": []
+          },
+          {
+            "name": "Camera",
+            "aliases": []
+          },
+          {
+            "name": "Hat",
+            "aliases": []
+          },
+          {
+            "name": "Shorts",
+            "aliases": []
+          },
+          {
+            "name": "T-Shirt",
+            "aliases": [
+              "Tee",
+              "Tee Shirt"
+            ]
+          },
+          {
+            "name": "Underwear",
+            "aliases": [
+              "Pants",
+              "Knickers"
+            ]
+          },
+          {
+            "name": "Socks",
+            "aliases": []
+          },
+          {
+            "name": "Sandals",
+            "aliases": []
+          },
+          {
+            "name": "Flip-Flops",
+            "aliases": [
+              "Flipflops",
+              "Thongs"
+            ]
+          },
+          {
+            "name": "Jacket",
+            "aliases": []
+          },
+          {
+            "name": "Raincoat",
+            "aliases": [
+              "Waterproof Jacket"
+            ]
+          },
+          {
+            "name": "Map",
+            "aliases": []
+          },
+          {
+            "name": "Water Bottle",
+            "aliases": []
+          },
+          {
+            "name": "Backpack",
+            "aliases": [
+              "Rucksack",
+              "Daypack"
+            ]
+          },
+          {
+            "name": "Matches",
+            "aliases": []
+          },
+          {
+            "name": "Book",
+            "aliases": []
+          },
+          {
+            "name": "Phone Charger",
+            "aliases": [
+              "Charger"
+            ]
+          }
+        ],
+        "rare": [
+          {
+            "name": "Toothpaste",
+            "aliases": []
+          },
+          {
+            "name": "Suitcase",
+            "aliases": [
+              "Luggage"
+            ]
+          },
+          {
+            "name": "Insect Repellent",
+            "aliases": [
+              "Bug Spray",
+              "Mosquito Repellent"
+            ]
+          },
+          {
+            "name": "First Aid Kit",
+            "aliases": []
+          },
+          {
+            "name": "Sleeping Mat",
+            "aliases": [
+              "Roll Mat",
+              "Camping Mat"
+            ]
+          },
+          {
+            "name": "Air Mattress",
+            "aliases": [
+              "Airbed",
+              "Air Bed"
+            ]
+          },
+          {
+            "name": "Camping Stove",
+            "aliases": [
+              "Gas Stove",
+              "Portable Stove"
+            ]
+          },
+          {
+            "name": "Gas Canister",
+            "aliases": []
+          },
+          {
+            "name": "Cool Box",
+            "aliases": [
+              "Cooler",
+              "Esky",
+              "Cooler Box"
+            ]
+          },
+          {
+            "name": "Lantern",
+            "aliases": [
+              "Camping Lantern"
+            ]
+          },
+          {
+            "name": "Head Torch",
+            "aliases": [
+              "Headlamp"
+            ]
+          },
+          {
+            "name": "Tent Pegs",
+            "aliases": [
+              "Pegs"
+            ]
+          },
+          {
+            "name": "Mallet",
+            "aliases": []
+          },
+          {
+            "name": "Guy Ropes",
+            "aliases": []
+          },
+          {
+            "name": "Groundsheet",
+            "aliases": [
+              "Ground Sheet"
+            ]
+          },
+          {
+            "name": "Tarpaulin",
+            "aliases": [
+              "Tarp"
+            ]
+          },
+          {
+            "name": "Pillow",
+            "aliases": []
+          },
+          {
+            "name": "Blanket",
+            "aliases": []
+          },
+          {
+            "name": "Camping Chair",
+            "aliases": [
+              "Folding Chair"
+            ]
+          },
+          {
+            "name": "Folding Table",
+            "aliases": [
+              "Camping Table"
+            ]
+          },
+          {
+            "name": "Cooking Pot",
+            "aliases": []
+          },
+          {
+            "name": "Frying Pan",
+            "aliases": []
+          },
+          {
+            "name": "Kettle",
+            "aliases": []
+          },
+          {
+            "name": "Mug",
+            "aliases": []
+          },
+          {
+            "name": "Plates",
+            "aliases": []
+          },
+          {
+            "name": "Bowls",
+            "aliases": []
+          },
+          {
+            "name": "Cutlery",
+            "aliases": []
+          },
+          {
+            "name": "Pocket Knife",
+            "aliases": [
+              "Swiss Army Knife",
+              "Penknife"
+            ]
+          },
+          {
+            "name": "Multi-tool",
+            "aliases": [
+              "Multitool"
+            ]
+          },
+          {
+            "name": "Tin Opener",
+            "aliases": [
+              "Can Opener"
+            ]
+          },
+          {
+            "name": "Bottle Opener",
+            "aliases": []
+          },
+          {
+            "name": "Corkscrew",
+            "aliases": []
+          },
+          {
+            "name": "Washing-Up Liquid",
+            "aliases": [
+              "Dish Soap"
+            ]
+          },
+          {
+            "name": "Sponge",
+            "aliases": []
+          },
+          {
+            "name": "Bin Bags",
+            "aliases": [
+              "Trash Bags",
+              "Rubbish Bags",
+              "Garbage Bags"
+            ]
+          },
+          {
+            "name": "Toilet Paper",
+            "aliases": [
+              "Loo Roll",
+              "Toilet Roll"
+            ]
+          },
+          {
+            "name": "Wet Wipes",
+            "aliases": [
+              "Baby Wipes"
+            ]
+          },
+          {
+            "name": "Hand Sanitiser",
+            "aliases": [
+              "Hand Sanitizer"
+            ]
+          },
+          {
+            "name": "Deodorant",
+            "aliases": []
+          },
+          {
+            "name": "Shampoo",
+            "aliases": []
+          },
+          {
+            "name": "Soap",
+            "aliases": []
+          },
+          {
+            "name": "Razor",
+            "aliases": []
+          },
+          {
+            "name": "Hairbrush",
+            "aliases": [
+              "Comb"
+            ]
+          },
+          {
+            "name": "Make-up",
+            "aliases": [
+              "Makeup"
+            ]
+          },
+          {
+            "name": "Contact Lenses",
+            "aliases": []
+          },
+          {
+            "name": "Glasses",
+            "aliases": [
+              "Spectacles"
+            ]
+          },
+          {
+            "name": "Medication",
+            "aliases": [
+              "Medicines",
+              "Tablets"
+            ]
+          },
+          {
+            "name": "Plasters",
+            "aliases": [
+              "Band-Aids",
+              "Sticking Plasters"
+            ]
+          },
+          {
+            "name": "Painkillers",
+            "aliases": [
+              "Paracetamol",
+              "Ibuprofen"
+            ]
+          },
+          {
+            "name": "Travel Adapter",
+            "aliases": [
+              "Plug Adapter"
+            ]
+          },
+          {
+            "name": "Power Bank",
+            "aliases": [
+              "Portable Charger"
+            ]
+          },
+          {
+            "name": "Headphones",
+            "aliases": [
+              "Earphones",
+              "Earbuds"
+            ]
+          },
+          {
+            "name": "Laptop",
+            "aliases": []
+          },
+          {
+            "name": "Tablet",
+            "aliases": [
+              "iPad"
+            ]
+          },
+          {
+            "name": "E-reader",
+            "aliases": [
+              "Kindle"
+            ]
+          },
+          {
+            "name": "Tickets",
+            "aliases": [
+              "Flight Tickets",
+              "Boarding Pass"
+            ]
+          },
+          {
+            "name": "Wallet",
+            "aliases": [
+              "Purse"
+            ]
+          },
+          {
+            "name": "Cash",
+            "aliases": [
+              "Money"
+            ]
+          },
+          {
+            "name": "Credit Card",
+            "aliases": [
+              "Debit Card"
+            ]
+          },
+          {
+            "name": "Keys",
+            "aliases": [
+              "House Keys"
+            ]
+          },
+          {
+            "name": "Guidebook",
+            "aliases": [
+              "Travel Guide"
+            ]
+          },
+          {
+            "name": "Phrasebook",
+            "aliases": []
+          },
+          {
+            "name": "Travel Pillow",
+            "aliases": [
+              "Neck Pillow"
+            ]
+          },
+          {
+            "name": "Eye Mask",
+            "aliases": [
+              "Sleep Mask"
+            ]
+          },
+          {
+            "name": "Earplugs",
+            "aliases": [
+              "Ear Plugs"
+            ]
+          },
+          {
+            "name": "Carry-On Bag",
+            "aliases": [
+              "Hand Luggage",
+              "Cabin Bag"
+            ]
+          },
+          {
+            "name": "Beach Bag",
+            "aliases": []
+          },
+          {
+            "name": "Beach Towel",
+            "aliases": []
+          },
+          {
+            "name": "Snorkel",
+            "aliases": []
+          },
+          {
+            "name": "Swimming Goggles",
+            "aliases": [
+              "Goggles"
+            ]
+          },
+          {
+            "name": "Flippers",
+            "aliases": [
+              "Fins"
+            ]
+          },
+          {
+            "name": "Frisbee",
+            "aliases": []
+          },
+          {
+            "name": "Beach Ball",
+            "aliases": []
+          },
+          {
+            "name": "Football",
+            "aliases": []
+          },
+          {
+            "name": "Playing Cards",
+            "aliases": [
+              "Deck of Cards",
+              "Pack of Cards"
+            ]
+          },
+          {
+            "name": "Board Game",
+            "aliases": []
+          },
+          {
+            "name": "Umbrella",
+            "aliases": []
+          },
+          {
+            "name": "Poncho",
+            "aliases": []
+          },
+          {
+            "name": "Waterproof Trousers",
+            "aliases": [
+              "Waterproof Pants"
+            ]
+          },
+          {
+            "name": "Fleece",
+            "aliases": []
+          },
+          {
+            "name": "Hoodie",
+            "aliases": [
+              "Hooded Top"
+            ]
+          },
+          {
+            "name": "Jumper",
+            "aliases": [
+              "Sweater",
+              "Sweatshirt"
+            ]
+          },
+          {
+            "name": "Jeans",
+            "aliases": []
+          },
+          {
+            "name": "Trousers",
+            "aliases": []
+          },
+          {
+            "name": "Dress",
+            "aliases": []
+          },
+          {
+            "name": "Skirt",
+            "aliases": []
+          },
+          {
+            "name": "Pyjamas",
+            "aliases": [
+              "Pajamas",
+              "PJs"
+            ]
+          },
+          {
+            "name": "Dressing Gown",
+            "aliases": [
+              "Bathrobe",
+              "Robe"
+            ]
+          },
+          {
+            "name": "Slippers",
+            "aliases": []
+          },
+          {
+            "name": "Walking Boots",
+            "aliases": [
+              "Hiking Boots"
+            ]
+          },
+          {
+            "name": "Trainers",
+            "aliases": [
+              "Sneakers",
+              "Running Shoes"
+            ]
+          },
+          {
+            "name": "Gloves",
+            "aliases": []
+          },
+          {
+            "name": "Scarf",
+            "aliases": []
+          },
+          {
+            "name": "Beanie",
+            "aliases": [
+              "Woolly Hat",
+              "Bobble Hat"
+            ]
+          },
+          {
+            "name": "Sun Hat",
+            "aliases": []
+          },
+          {
+            "name": "Baseball Cap",
+            "aliases": [
+              "Cap"
+            ]
+          },
+          {
+            "name": "Bandana",
+            "aliases": []
+          },
+          {
+            "name": "Belt",
+            "aliases": []
+          },
+          {
+            "name": "Thermals",
+            "aliases": [
+              "Thermal Underwear"
+            ]
+          },
+          {
+            "name": "Gaiters",
+            "aliases": []
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Compass",
+            "aliases": []
+          },
+          {
+            "name": "Hammock",
+            "aliases": []
+          }
+        ],
+        "pearl": {
+          "name": "Spork",
+          "aliases": []
+        },
+        "pearlBlurb": "This spoon-and-fork hybrid saves one utensil's worth of weight, which is why backpackers swear by it.",
+        "validityRule": "Any item people commonly pack or take with them on a camping trip or a holiday."
+      },
+      "deepCuts": [
+        {
+          "name": "Walking Poles",
+          "aliases": [
+            "Trekking Poles"
+          ]
+        },
+        {
+          "name": "Binoculars",
+          "aliases": []
+        },
+        {
+          "name": "Whistle",
+          "aliases": []
+        },
+        {
+          "name": "Rope",
+          "aliases": [
+            "Paracord"
+          ]
+        },
+        {
+          "name": "Duct Tape",
+          "aliases": [
+            "Gaffer Tape"
+          ]
+        },
+        {
+          "name": "Safety Pins",
+          "aliases": []
+        },
+        {
+          "name": "Sewing Kit",
+          "aliases": []
+        },
+        {
+          "name": "Firelighters",
+          "aliases": [
+            "Fire Starter"
+          ]
+        },
+        {
+          "name": "Lighter",
+          "aliases": []
+        },
+        {
+          "name": "Firewood",
+          "aliases": []
+        },
+        {
+          "name": "Marshmallows",
+          "aliases": []
+        },
+        {
+          "name": "Snacks",
+          "aliases": []
+        },
+        {
+          "name": "Tea Bags",
+          "aliases": []
+        },
+        {
+          "name": "Coffee",
+          "aliases": []
+        },
+        {
+          "name": "Aluminium Foil",
+          "aliases": [
+            "Tin Foil",
+            "Aluminum Foil"
+          ]
+        },
+        {
+          "name": "Zip Bags",
+          "aliases": [
+            "Ziplock Bags"
+          ]
+        },
+        {
+          "name": "Dry Bag",
+          "aliases": []
+        },
+        {
+          "name": "Waterproof Bag",
+          "aliases": []
+        },
+        {
+          "name": "Mosquito Net",
+          "aliases": []
+        },
+        {
+          "name": "Sleeping Bag Liner",
+          "aliases": []
+        },
+        {
+          "name": "Solar Charger",
+          "aliases": []
+        },
+        {
+          "name": "Radio",
+          "aliases": []
+        },
+        {
+          "name": "Notebook",
+          "aliases": [
+            "Journal",
+            "Diary"
+          ]
+        },
+        {
+          "name": "Pen",
+          "aliases": [
+            "Pencil"
+          ]
+        },
+        {
+          "name": "Sketchbook",
+          "aliases": []
+        },
+        {
+          "name": "Fishing Rod",
+          "aliases": []
+        },
+        {
+          "name": "Kite",
+          "aliases": []
+        },
+        {
+          "name": "Bucket and Spade",
+          "aliases": []
+        },
+        {
+          "name": "Windbreak",
+          "aliases": []
+        },
+        {
+          "name": "Beach Umbrella",
+          "aliases": [
+            "Parasol"
+          ]
+        },
+        {
+          "name": "Lip Balm",
+          "aliases": [
+            "Chapstick"
+          ]
+        },
+        {
+          "name": "After Sun",
+          "aliases": [
+            "Aloe Vera"
+          ]
+        },
+        {
+          "name": "Hair Ties",
+          "aliases": [
+            "Bobbles",
+            "Scrunchies"
+          ]
+        },
+        {
+          "name": "Hair Dryer",
+          "aliases": [
+            "Hairdryer"
+          ]
+        },
+        {
+          "name": "Hair Straighteners",
+          "aliases": [
+            "Straighteners"
+          ]
+        },
+        {
+          "name": "Perfume",
+          "aliases": [
+            "Cologne",
+            "Aftershave"
+          ]
+        },
+        {
+          "name": "Jewellery",
+          "aliases": [
+            "Jewelry"
+          ]
+        },
+        {
+          "name": "Watch",
+          "aliases": []
+        },
+        {
+          "name": "Foreign Currency",
+          "aliases": [
+            "Travel Money"
+          ]
+        },
+        {
+          "name": "SIM Card",
+          "aliases": []
+        },
+        {
+          "name": "Money Belt",
+          "aliases": []
+        },
+        {
+          "name": "Padlock",
+          "aliases": []
+        },
+        {
+          "name": "Water Purification Tablets",
+          "aliases": [
+            "Water Filter"
+          ]
+        },
+        {
+          "name": "Thermos",
+          "aliases": [
+            "Flask"
+          ]
+        },
+        {
+          "name": "Hydration Pack",
+          "aliases": []
+        },
+        {
+          "name": "Travel Towel",
+          "aliases": [
+            "Microfibre Towel"
+          ]
+        },
+        {
+          "name": "Wash Bag",
+          "aliases": [
+            "Toiletry Bag",
+            "Toiletries"
+          ]
+        },
+        {
+          "name": "Nail Clippers",
+          "aliases": []
+        },
+        {
+          "name": "Tweezers",
+          "aliases": []
+        },
+        {
+          "name": "Cotton Buds",
+          "aliases": [
+            "Q-Tips"
+          ]
+        },
+        {
+          "name": "Tissues",
+          "aliases": []
+        },
+        {
+          "name": "Antihistamines",
+          "aliases": []
+        },
+        {
+          "name": "Travel Sickness Tablets",
+          "aliases": [
+            "Motion Sickness Tablets"
+          ]
+        },
+        {
+          "name": "Rehydration Salts",
+          "aliases": []
+        },
+        {
+          "name": "Bandages",
+          "aliases": []
+        },
+        {
+          "name": "Blister Plasters",
+          "aliases": []
+        },
+        {
+          "name": "Thermometer",
+          "aliases": []
+        },
+        {
+          "name": "Beach Shoes",
+          "aliases": [
+            "Water Shoes"
+          ]
+        },
+        {
+          "name": "Wetsuit",
+          "aliases": []
+        },
+        {
+          "name": "Rash Vest",
+          "aliases": []
+        },
+        {
+          "name": "Life Jacket",
+          "aliases": [
+            "Lifejacket"
+          ]
+        },
+        {
+          "name": "Bivvy Bag",
+          "aliases": [
+            "Bivvy"
+          ]
+        },
+        {
+          "name": "Tent Repair Kit",
+          "aliases": []
+        },
+        {
+          "name": "Hand Warmers",
+          "aliases": []
+        },
+        {
+          "name": "Enamel Mug",
+          "aliases": []
+        },
+        {
+          "name": "Percolator",
+          "aliases": []
+        },
+        {
+          "name": "Moka Pot",
+          "aliases": []
+        },
+        {
+          "name": "French Press",
+          "aliases": [
+            "Cafetiere"
+          ]
+        },
+        {
+          "name": "Chopping Board",
+          "aliases": []
+        },
+        {
+          "name": "Washing Line",
+          "aliases": []
+        },
+        {
+          "name": "Clothes Pegs",
+          "aliases": []
+        },
+        {
+          "name": "Travel Iron",
+          "aliases": []
+        },
+        {
+          "name": "Laundry Bag",
+          "aliases": []
+        },
+        {
+          "name": "Dry Shampoo",
+          "aliases": []
+        },
+        {
+          "name": "Conditioner",
+          "aliases": []
+        },
+        {
+          "name": "Moisturiser",
+          "aliases": [
+            "Moisturizer"
+          ]
+        },
+        {
+          "name": "Face Wash",
+          "aliases": []
+        },
+        {
+          "name": "Nail Polish",
+          "aliases": []
+        },
+        {
+          "name": "Hair Gel",
+          "aliases": []
+        },
+        {
+          "name": "Hair Spray",
+          "aliases": [
+            "Hairspray"
+          ]
+        },
+        {
+          "name": "Shower Gel",
+          "aliases": [
+            "Body Wash"
+          ]
+        },
+        {
+          "name": "Flannel",
+          "aliases": [
+            "Face Cloth",
+            "Washcloth"
+          ]
+        },
+        {
+          "name": "Quick-Dry Towel",
+          "aliases": []
+        },
+        {
+          "name": "Snack Bars",
+          "aliases": [
+            "Energy Bars"
+          ]
+        },
+        {
+          "name": "Trail Mix",
+          "aliases": []
+        },
+        {
+          "name": "Instant Noodles",
+          "aliases": []
+        },
+        {
+          "name": "Powdered Milk",
+          "aliases": []
+        },
+        {
+          "name": "Jerky",
+          "aliases": []
+        },
+        {
+          "name": "Biscuits",
+          "aliases": [
+            "Cookies"
+          ]
+        },
+        {
+          "name": "Crisps",
+          "aliases": [
+            "Chips"
+          ]
+        },
+        {
+          "name": "Sandwiches",
+          "aliases": []
+        },
+        {
+          "name": "Fruit",
+          "aliases": []
+        },
+        {
+          "name": "Water",
+          "aliases": []
+        },
+        {
+          "name": "Wine",
+          "aliases": []
+        },
+        {
+          "name": "Beer",
+          "aliases": []
+        },
+        {
+          "name": "Bin Liners",
+          "aliases": []
+        },
+        {
+          "name": "Lighter Fluid",
+          "aliases": []
+        },
+        {
+          "name": "Bug Net",
+          "aliases": []
+        },
+        {
+          "name": "Citronella Candles",
+          "aliases": [
+            "Citronella"
+          ]
+        },
+        {
+          "name": "Candles",
+          "aliases": []
+        },
+        {
+          "name": "Fairy Lights",
+          "aliases": [
+            "String Lights"
+          ]
+        },
+        {
+          "name": "Ukulele",
+          "aliases": []
+        },
+        {
+          "name": "Guitar",
+          "aliases": []
+        },
+        {
+          "name": "Speaker",
+          "aliases": [
+            "Bluetooth Speaker"
+          ]
+        },
+        {
+          "name": "Selfie Stick",
+          "aliases": []
+        },
+        {
+          "name": "GoPro",
+          "aliases": [
+            "Action Camera"
+          ]
+        },
+        {
+          "name": "Tripod",
+          "aliases": []
+        },
+        {
+          "name": "Drone",
+          "aliases": []
+        },
+        {
+          "name": "Memory Card",
+          "aliases": [
+            "SD Card"
+          ]
+        },
+        {
+          "name": "Spare Batteries",
+          "aliases": [
+            "Batteries"
+          ]
+        },
+        {
+          "name": "Extension Lead",
+          "aliases": [
+            "Extension Cord"
+          ]
+        },
+        {
+          "name": "Walkie-Talkies",
+          "aliases": [
+            "Walkie Talkies"
+          ]
+        },
+        {
+          "name": "GPS",
+          "aliases": [
+            "Satnav"
+          ]
+        },
+        {
+          "name": "Stuff Sack",
+          "aliases": []
+        },
+        {
+          "name": "Packing Cubes",
+          "aliases": []
+        },
+        {
+          "name": "Luggage Scale",
+          "aliases": []
+        },
+        {
+          "name": "Luggage Lock",
+          "aliases": [
+            "Suitcase Lock"
+          ]
+        },
+        {
+          "name": "Luggage Tag",
+          "aliases": []
+        },
+        {
+          "name": "Passport Holder",
+          "aliases": []
+        },
+        {
+          "name": "Travel Documents",
+          "aliases": []
+        },
+        {
+          "name": "Visa",
+          "aliases": []
+        },
+        {
+          "name": "Driving Licence",
+          "aliases": [
+            "Driver's License"
+          ]
+        }
+      ]
+    },
+    {
+      "prompt": "Name an ancient people, civilisation or historical tribe",
+      "category": "History",
+      "answers": {
+        "shallows": [
+          {
+            "name": "Romans",
+            "aliases": [
+              "Roman"
+            ]
+          },
+          {
+            "name": "Greeks",
+            "aliases": [
+              "Greek",
+              "Ancient Greeks"
+            ]
+          },
+          {
+            "name": "Egyptians",
+            "aliases": [
+              "Ancient Egyptians",
+              "Egyptian"
+            ]
+          },
+          {
+            "name": "Vikings",
+            "aliases": [
+              "Viking",
+              "Norse",
+              "Norsemen"
+            ]
+          },
+          {
+            "name": "Aztecs",
+            "aliases": [
+              "Aztec",
+              "Mexica"
+            ]
+          }
+        ],
+        "schooler": [
+          {
+            "name": "Maya",
+            "aliases": [
+              "Mayans",
+              "Mayan"
+            ]
+          },
+          {
+            "name": "Inca",
+            "aliases": [
+              "Incas",
+              "Incan"
+            ]
+          },
+          {
+            "name": "Celts",
+            "aliases": [
+              "Celt",
+              "Celtic"
+            ]
+          },
+          {
+            "name": "Babylonians",
+            "aliases": [
+              "Babylonian"
+            ]
+          },
+          {
+            "name": "Persians",
+            "aliases": [
+              "Persian"
+            ]
+          },
+          {
+            "name": "Mongols",
+            "aliases": [
+              "Mongol"
+            ]
+          },
+          {
+            "name": "Phoenicians",
+            "aliases": [
+              "Phoenician"
+            ]
+          },
+          {
+            "name": "Assyrians",
+            "aliases": [
+              "Assyrian"
+            ]
+          },
+          {
+            "name": "Etruscans",
+            "aliases": [
+              "Etruscan"
+            ]
+          },
+          {
+            "name": "Hittites",
+            "aliases": [
+              "Hittite"
+            ]
+          },
+          {
+            "name": "Spartans",
+            "aliases": [
+              "Spartan"
+            ]
+          },
+          {
+            "name": "Normans",
+            "aliases": [
+              "Norman"
+            ]
+          },
+          {
+            "name": "Anglo-Saxons",
+            "aliases": [
+              "Saxons",
+              "Saxon"
+            ]
+          },
+          {
+            "name": "Huns",
+            "aliases": [
+              "Hun"
+            ]
+          },
+          {
+            "name": "Goths",
+            "aliases": [
+              "Goth"
+            ]
+          },
+          {
+            "name": "Carthaginians",
+            "aliases": [
+              "Carthaginian"
+            ]
+          },
+          {
+            "name": "Minoans",
+            "aliases": [
+              "Minoan"
+            ]
+          },
+          {
+            "name": "Byzantines",
+            "aliases": [
+              "Byzantine"
+            ]
+          },
+          {
+            "name": "Mycenaeans",
+            "aliases": [
+              "Mycenaean"
+            ]
+          },
+          {
+            "name": "Olmecs",
+            "aliases": [
+              "Olmec"
+            ]
+          }
+        ],
+        "rare": [
+          {
+            "name": "Toltecs",
+            "aliases": [
+              "Toltec"
+            ]
+          },
+          {
+            "name": "Zapotecs",
+            "aliases": [
+              "Zapotec"
+            ]
+          },
+          {
+            "name": "Mixtecs",
+            "aliases": [
+              "Mixtec"
+            ]
+          },
+          {
+            "name": "Nazca",
+            "aliases": [
+              "Nasca"
+            ]
+          },
+          {
+            "name": "Moche",
+            "aliases": [
+              "Mochica"
+            ]
+          },
+          {
+            "name": "Chimu",
+            "aliases": [
+              "Chimú"
+            ]
+          },
+          {
+            "name": "Tiwanaku",
+            "aliases": [
+              "Tiahuanaco"
+            ]
+          },
+          {
+            "name": "Wari",
+            "aliases": [
+              "Huari"
+            ]
+          },
+          {
+            "name": "Muisca",
+            "aliases": [
+              "Chibcha"
+            ]
+          },
+          {
+            "name": "Taino",
+            "aliases": [
+              "Taíno"
+            ]
+          },
+          {
+            "name": "Ancestral Puebloans",
+            "aliases": [
+              "Anasazi"
+            ]
+          },
+          {
+            "name": "Hohokam",
+            "aliases": []
+          },
+          {
+            "name": "Mississippians",
+            "aliases": []
+          },
+          {
+            "name": "Hopewell",
+            "aliases": []
+          },
+          {
+            "name": "Clovis",
+            "aliases": []
+          },
+          {
+            "name": "Inuit",
+            "aliases": []
+          },
+          {
+            "name": "Sioux",
+            "aliases": [
+              "Lakota"
+            ]
+          },
+          {
+            "name": "Apache",
+            "aliases": []
+          },
+          {
+            "name": "Navajo",
+            "aliases": [
+              "Diné"
+            ]
+          },
+          {
+            "name": "Cherokee",
+            "aliases": []
+          },
+          {
+            "name": "Cheyenne",
+            "aliases": []
+          },
+          {
+            "name": "Comanche",
+            "aliases": []
+          },
+          {
+            "name": "Iroquois",
+            "aliases": [
+              "Haudenosaunee"
+            ]
+          },
+          {
+            "name": "Mohawk",
+            "aliases": []
+          },
+          {
+            "name": "Seminole",
+            "aliases": []
+          },
+          {
+            "name": "Cree",
+            "aliases": []
+          },
+          {
+            "name": "Blackfoot",
+            "aliases": []
+          },
+          {
+            "name": "Pawnee",
+            "aliases": []
+          },
+          {
+            "name": "Shoshone",
+            "aliases": []
+          },
+          {
+            "name": "Crow",
+            "aliases": []
+          },
+          {
+            "name": "Choctaw",
+            "aliases": []
+          },
+          {
+            "name": "Chickasaw",
+            "aliases": []
+          },
+          {
+            "name": "Creek",
+            "aliases": [
+              "Muscogee"
+            ]
+          },
+          {
+            "name": "Ojibwe",
+            "aliases": [
+              "Ojibwa",
+              "Chippewa"
+            ]
+          },
+          {
+            "name": "Huron",
+            "aliases": [
+              "Wyandot"
+            ]
+          },
+          {
+            "name": "Algonquin",
+            "aliases": []
+          },
+          {
+            "name": "Mohegan",
+            "aliases": []
+          },
+          {
+            "name": "Pequot",
+            "aliases": []
+          },
+          {
+            "name": "Wampanoag",
+            "aliases": []
+          },
+          {
+            "name": "Haida",
+            "aliases": []
+          },
+          {
+            "name": "Tlingit",
+            "aliases": []
+          },
+          {
+            "name": "Kwakiutl",
+            "aliases": []
+          },
+          {
+            "name": "Nootka",
+            "aliases": []
+          },
+          {
+            "name": "Chinook",
+            "aliases": []
+          },
+          {
+            "name": "Nez Perce",
+            "aliases": []
+          },
+          {
+            "name": "Ute",
+            "aliases": []
+          },
+          {
+            "name": "Paiute",
+            "aliases": []
+          },
+          {
+            "name": "Zuni",
+            "aliases": []
+          },
+          {
+            "name": "Hopi",
+            "aliases": []
+          },
+          {
+            "name": "Yaqui",
+            "aliases": []
+          },
+          {
+            "name": "Tarahumara",
+            "aliases": []
+          },
+          {
+            "name": "Mapuche",
+            "aliases": [
+              "Araucanians"
+            ]
+          },
+          {
+            "name": "Guarani",
+            "aliases": [
+              "Guaraní"
+            ]
+          },
+          {
+            "name": "Tupi",
+            "aliases": []
+          },
+          {
+            "name": "Quechua",
+            "aliases": []
+          },
+          {
+            "name": "Aymara",
+            "aliases": []
+          },
+          {
+            "name": "Nubians",
+            "aliases": [
+              "Nubian"
+            ]
+          },
+          {
+            "name": "Kushites",
+            "aliases": [
+              "Kingdom of Kush"
+            ]
+          },
+          {
+            "name": "Aksumites",
+            "aliases": [
+              "Axumites"
+            ]
+          },
+          {
+            "name": "Berbers",
+            "aliases": [
+              "Amazigh"
+            ]
+          },
+          {
+            "name": "Numidians",
+            "aliases": [
+              "Numidian"
+            ]
+          },
+          {
+            "name": "Ashanti",
+            "aliases": [
+              "Asante"
+            ]
+          },
+          {
+            "name": "Zulu",
+            "aliases": []
+          },
+          {
+            "name": "Xhosa",
+            "aliases": []
+          },
+          {
+            "name": "Maasai",
+            "aliases": []
+          },
+          {
+            "name": "Fulani",
+            "aliases": []
+          },
+          {
+            "name": "Yoruba",
+            "aliases": []
+          },
+          {
+            "name": "Igbo",
+            "aliases": []
+          },
+          {
+            "name": "Hausa",
+            "aliases": []
+          },
+          {
+            "name": "Songhai",
+            "aliases": []
+          },
+          {
+            "name": "Bantu",
+            "aliases": []
+          },
+          {
+            "name": "Khoikhoi",
+            "aliases": []
+          },
+          {
+            "name": "San",
+            "aliases": []
+          },
+          {
+            "name": "Akkadians",
+            "aliases": [
+              "Akkadian"
+            ]
+          },
+          {
+            "name": "Amorites",
+            "aliases": [
+              "Amorite"
+            ]
+          },
+          {
+            "name": "Kassites",
+            "aliases": [
+              "Kassite"
+            ]
+          },
+          {
+            "name": "Elamites",
+            "aliases": [
+              "Elamite"
+            ]
+          },
+          {
+            "name": "Chaldeans",
+            "aliases": [
+              "Chaldean"
+            ]
+          },
+          {
+            "name": "Medes",
+            "aliases": [
+              "Median"
+            ]
+          },
+          {
+            "name": "Parthians",
+            "aliases": [
+              "Parthian"
+            ]
+          },
+          {
+            "name": "Sassanians",
+            "aliases": [
+              "Sasanians",
+              "Sassanid"
+            ]
+          },
+          {
+            "name": "Achaemenids",
+            "aliases": [
+              "Achaemenid"
+            ]
+          },
+          {
+            "name": "Sarmatians",
+            "aliases": [
+              "Sarmatian"
+            ]
+          },
+          {
+            "name": "Cimmerians",
+            "aliases": [
+              "Cimmerian"
+            ]
+          },
+          {
+            "name": "Hurrians",
+            "aliases": [
+              "Hurrian"
+            ]
+          },
+          {
+            "name": "Mitanni",
+            "aliases": []
+          },
+          {
+            "name": "Urartians",
+            "aliases": [
+              "Urartu"
+            ]
+          },
+          {
+            "name": "Lydians",
+            "aliases": [
+              "Lydian"
+            ]
+          },
+          {
+            "name": "Phrygians",
+            "aliases": [
+              "Phrygian"
+            ]
+          },
+          {
+            "name": "Philistines",
+            "aliases": [
+              "Philistine"
+            ]
+          },
+          {
+            "name": "Canaanites",
+            "aliases": [
+              "Canaanite"
+            ]
+          },
+          {
+            "name": "Hebrews",
+            "aliases": [
+              "Israelites"
+            ]
+          },
+          {
+            "name": "Moabites",
+            "aliases": [
+              "Moabite"
+            ]
+          },
+          {
+            "name": "Edomites",
+            "aliases": [
+              "Edomite"
+            ]
+          },
+          {
+            "name": "Ammonites",
+            "aliases": [
+              "Ammonite"
+            ]
+          },
+          {
+            "name": "Arameans",
+            "aliases": [
+              "Aramaeans"
+            ]
+          },
+          {
+            "name": "Nabataeans",
+            "aliases": [
+              "Nabateans"
+            ]
+          },
+          {
+            "name": "Sabaeans",
+            "aliases": [
+              "Sabeans"
+            ]
+          }
+        ],
+        "redHerring": [
+          {
+            "name": "Scythians",
+            "aliases": [
+              "Scythian"
+            ]
+          },
+          {
+            "name": "Sumerians",
+            "aliases": [
+              "Sumerian"
+            ]
+          }
+        ],
+        "pearl": {
+          "name": "Garamantes",
+          "aliases": [
+            "Garamantians"
+          ]
+        },
+        "pearlBlurb": "These Saharan farmers built hundreds of underground water channels to grow crops in the desert, and rivalled Rome.",
+        "validityRule": "Any people, civilisation, nation or tribe of the ancient or pre-modern world, or a long-established indigenous nation."
+      },
+      "deepCuts": [
+        {
+          "name": "Himyarites",
+          "aliases": []
+        },
+        {
+          "name": "Gauls",
+          "aliases": [
+            "Gaul"
+          ]
+        },
+        {
+          "name": "Britons",
+          "aliases": [
+            "Ancient Britons"
+          ]
+        },
+        {
+          "name": "Picts",
+          "aliases": [
+            "Pict"
+          ]
+        },
+        {
+          "name": "Angles",
+          "aliases": [
+            "Angle"
+          ]
+        },
+        {
+          "name": "Jutes",
+          "aliases": [
+            "Jute"
+          ]
+        },
+        {
+          "name": "Frisians",
+          "aliases": [
+            "Frisian"
+          ]
+        },
+        {
+          "name": "Franks",
+          "aliases": [
+            "Frank"
+          ]
+        },
+        {
+          "name": "Visigoths",
+          "aliases": [
+            "Visigoth"
+          ]
+        },
+        {
+          "name": "Ostrogoths",
+          "aliases": [
+            "Ostrogoth"
+          ]
+        },
+        {
+          "name": "Vandals",
+          "aliases": [
+            "Vandal"
+          ]
+        },
+        {
+          "name": "Lombards",
+          "aliases": [
+            "Lombard"
+          ]
+        },
+        {
+          "name": "Burgundians",
+          "aliases": [
+            "Burgundian"
+          ]
+        },
+        {
+          "name": "Alemanni",
+          "aliases": []
+        },
+        {
+          "name": "Suebi",
+          "aliases": [
+            "Suevi"
+          ]
+        },
+        {
+          "name": "Alans",
+          "aliases": [
+            "Alan"
+          ]
+        },
+        {
+          "name": "Gepids",
+          "aliases": []
+        },
+        {
+          "name": "Heruli",
+          "aliases": []
+        },
+        {
+          "name": "Cimbri",
+          "aliases": []
+        },
+        {
+          "name": "Teutones",
+          "aliases": []
+        },
+        {
+          "name": "Belgae",
+          "aliases": []
+        },
+        {
+          "name": "Iceni",
+          "aliases": []
+        },
+        {
+          "name": "Brigantes",
+          "aliases": []
+        },
+        {
+          "name": "Trinovantes",
+          "aliases": []
+        },
+        {
+          "name": "Catuvellauni",
+          "aliases": []
+        },
+        {
+          "name": "Silures",
+          "aliases": []
+        },
+        {
+          "name": "Ordovices",
+          "aliases": []
+        },
+        {
+          "name": "Dacians",
+          "aliases": [
+            "Dacian"
+          ]
+        },
+        {
+          "name": "Thracians",
+          "aliases": [
+            "Thracian"
+          ]
+        },
+        {
+          "name": "Illyrians",
+          "aliases": [
+            "Illyrian"
+          ]
+        },
+        {
+          "name": "Iberians",
+          "aliases": [
+            "Iberian"
+          ]
+        },
+        {
+          "name": "Celtiberians",
+          "aliases": []
+        },
+        {
+          "name": "Lusitanians",
+          "aliases": []
+        },
+        {
+          "name": "Ligurians",
+          "aliases": []
+        },
+        {
+          "name": "Samnites",
+          "aliases": [
+            "Samnite"
+          ]
+        },
+        {
+          "name": "Sabines",
+          "aliases": [
+            "Sabine"
+          ]
+        },
+        {
+          "name": "Umbrians",
+          "aliases": []
+        },
+        {
+          "name": "Oscans",
+          "aliases": []
+        },
+        {
+          "name": "Volsci",
+          "aliases": []
+        },
+        {
+          "name": "Veneti",
+          "aliases": []
+        },
+        {
+          "name": "Helvetii",
+          "aliases": []
+        },
+        {
+          "name": "Rhaetians",
+          "aliases": []
+        },
+        {
+          "name": "Slavs",
+          "aliases": [
+            "Slavic"
+          ]
+        },
+        {
+          "name": "Balts",
+          "aliases": []
+        },
+        {
+          "name": "Avars",
+          "aliases": [
+            "Avar"
+          ]
+        },
+        {
+          "name": "Magyars",
+          "aliases": []
+        },
+        {
+          "name": "Bulgars",
+          "aliases": []
+        },
+        {
+          "name": "Khazars",
+          "aliases": [
+            "Khazar"
+          ]
+        },
+        {
+          "name": "Pechenegs",
+          "aliases": []
+        },
+        {
+          "name": "Cumans",
+          "aliases": [
+            "Polovtsians"
+          ]
+        },
+        {
+          "name": "Rus",
+          "aliases": [
+            "Kievan Rus"
+          ]
+        },
+        {
+          "name": "Varangians",
+          "aliases": []
+        },
+        {
+          "name": "Sami",
+          "aliases": [
+            "Lapps"
+          ]
+        },
+        {
+          "name": "Xiongnu",
+          "aliases": []
+        },
+        {
+          "name": "Yuezhi",
+          "aliases": []
+        },
+        {
+          "name": "Kushans",
+          "aliases": [
+            "Kushan"
+          ]
+        },
+        {
+          "name": "Saka",
+          "aliases": []
+        },
+        {
+          "name": "Khmer",
+          "aliases": []
+        },
+        {
+          "name": "Cham",
+          "aliases": []
+        },
+        {
+          "name": "Harappans",
+          "aliases": [
+            "Indus Valley Civilisation",
+            "Indus Valley Civilization"
+          ]
+        },
+        {
+          "name": "Mauryans",
+          "aliases": []
+        },
+        {
+          "name": "Ainu",
+          "aliases": []
+        },
+        {
+          "name": "Jomon",
+          "aliases": []
+        },
+        {
+          "name": "Yayoi",
+          "aliases": []
+        },
+        {
+          "name": "Tocharians",
+          "aliases": []
+        },
+        {
+          "name": "Sogdians",
+          "aliases": [
+            "Sogdian"
+          ]
+        },
+        {
+          "name": "Bactrians",
+          "aliases": [
+            "Bactrian"
+          ]
+        },
+        {
+          "name": "Lapita",
+          "aliases": []
+        },
+        {
+          "name": "Maori",
+          "aliases": [
+            "Māori"
+          ]
+        },
+        {
+          "name": "Polynesians",
+          "aliases": []
+        },
+        {
+          "name": "Athenians",
+          "aliases": [
+            "Athenian"
+          ]
+        },
+        {
+          "name": "Corinthians",
+          "aliases": []
+        },
+        {
+          "name": "Thebans",
+          "aliases": []
+        },
+        {
+          "name": "Macedonians",
+          "aliases": [
+            "Macedonian"
+          ]
+        },
+        {
+          "name": "Ionians",
+          "aliases": []
+        },
+        {
+          "name": "Dorians",
+          "aliases": []
+        },
+        {
+          "name": "Aeolians",
+          "aliases": []
+        },
+        {
+          "name": "Arcadians",
+          "aliases": []
+        },
+        {
+          "name": "Cretans",
+          "aliases": []
+        },
+        {
+          "name": "Lycians",
+          "aliases": []
+        },
+        {
+          "name": "Carians",
+          "aliases": []
+        },
+        {
+          "name": "Galatians",
+          "aliases": []
+        },
+        {
+          "name": "Nok",
+          "aliases": []
+        },
+        {
+          "name": "Benin",
+          "aliases": [
+            "Edo"
+          ]
+        },
+        {
+          "name": "Kongo",
+          "aliases": []
+        },
+        {
+          "name": "Ndebele",
+          "aliases": []
+        },
+        {
+          "name": "Shona",
+          "aliases": []
+        },
+        {
+          "name": "Tswana",
+          "aliases": []
+        },
+        {
+          "name": "Sotho",
+          "aliases": []
+        },
+        {
+          "name": "Kikuyu",
+          "aliases": []
+        },
+        {
+          "name": "Luo",
+          "aliases": []
+        },
+        {
+          "name": "Dinka",
+          "aliases": []
+        },
+        {
+          "name": "Nuer",
+          "aliases": []
+        },
+        {
+          "name": "Tuareg",
+          "aliases": []
+        },
+        {
+          "name": "Moors",
+          "aliases": [
+            "Moor"
+          ]
+        },
+        {
+          "name": "Basques",
+          "aliases": [
+            "Basque"
+          ]
+        },
+        {
+          "name": "Saracens",
+          "aliases": [
+            "Saracen"
+          ]
+        },
+        {
+          "name": "Seljuks",
+          "aliases": [
+            "Seljuk"
+          ]
+        },
+        {
+          "name": "Ottomans",
+          "aliases": [
+            "Ottoman"
+          ]
+        },
+        {
+          "name": "Mamluks",
+          "aliases": [
+            "Mamluk"
+          ]
+        },
+        {
+          "name": "Fatimids",
+          "aliases": []
+        },
+        {
+          "name": "Abbasids",
+          "aliases": []
+        },
+        {
+          "name": "Umayyads",
+          "aliases": []
+        },
+        {
+          "name": "Hyksos",
+          "aliases": []
+        },
+        {
+          "name": "Libyans",
+          "aliases": []
+        },
+        {
+          "name": "Amalekites",
+          "aliases": []
+        },
+        {
+          "name": "Midianites",
+          "aliases": []
+        },
+        {
+          "name": "Pelasgians",
+          "aliases": []
+        },
+        {
+          "name": "Thessalians",
+          "aliases": []
+        },
+        {
+          "name": "Helots",
+          "aliases": []
+        }
+      ]
+    }
+  ]
+}
