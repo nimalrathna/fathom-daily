@@ -1,0 +1,10922 @@
+{
+ "date": "2027-01-02",
+ "number": 30,
+ "rounds": [
+  {
+   "prompt": "Name a variety of apple or pear",
+   "category": "Food",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Granny Smith",
+      "aliases": []
+     },
+     {
+      "name": "Gala",
+      "aliases": [
+       "Royal Gala"
+      ]
+     },
+     {
+      "name": "Fuji",
+      "aliases": []
+     },
+     {
+      "name": "Red Delicious",
+      "aliases": [
+       "Delicious"
+      ]
+     },
+     {
+      "name": "Braeburn",
+      "aliases": []
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Golden Delicious",
+      "aliases": []
+     },
+     {
+      "name": "Pink Lady",
+      "aliases": [
+       "Cripps Pink"
+      ]
+     },
+     {
+      "name": "Honeycrisp",
+      "aliases": []
+     },
+     {
+      "name": "McIntosh",
+      "aliases": [
+       "Mac"
+      ]
+     },
+     {
+      "name": "Bramley",
+      "aliases": [
+       "Bramley's Seedling"
+      ]
+     },
+     {
+      "name": "Cox's Orange Pippin",
+      "aliases": [
+       "Cox",
+       "Cox Orange"
+      ]
+     },
+     {
+      "name": "Jazz",
+      "aliases": []
+     },
+     {
+      "name": "Empire",
+      "aliases": []
+     },
+     {
+      "name": "Conference",
+      "aliases": [
+       "Conference Pear"
+      ]
+     },
+     {
+      "name": "Bartlett",
+      "aliases": [
+       "Williams Pear",
+       "Williams' Bon Chrétien",
+       "Williams Bon Chretien"
+      ]
+     },
+     {
+      "name": "Anjou",
+      "aliases": [
+       "D'Anjou",
+       "Beurré d'Anjou",
+       "Beurre d'Anjou"
+      ]
+     },
+     {
+      "name": "Bosc",
+      "aliases": [
+       "Beurre Bosc",
+       "Beurré Bosc",
+       "Kaiser Alexander"
+      ]
+     },
+     {
+      "name": "Comice",
+      "aliases": [
+       "Doyenné du Comice",
+       "Doyenne du Comice"
+      ]
+     },
+     {
+      "name": "Cortland",
+      "aliases": []
+     },
+     {
+      "name": "Jonagold",
+      "aliases": []
+     },
+     {
+      "name": "Jonathan",
+      "aliases": []
+     },
+     {
+      "name": "Rome Beauty",
+      "aliases": [
+       "Rome"
+      ]
+     },
+     {
+      "name": "Worcester Pearmain",
+      "aliases": []
+     },
+     {
+      "name": "Discovery",
+      "aliases": []
+     },
+     {
+      "name": "Forelle",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Elstar",
+      "aliases": []
+     },
+     {
+      "name": "Gloster",
+      "aliases": []
+     },
+     {
+      "name": "Idared",
+      "aliases": []
+     },
+     {
+      "name": "Spartan",
+      "aliases": []
+     },
+     {
+      "name": "Katy",
+      "aliases": [
+       "Katja"
+      ]
+     },
+     {
+      "name": "James Grieve",
+      "aliases": []
+     },
+     {
+      "name": "Egremont Russet",
+      "aliases": []
+     },
+     {
+      "name": "Ashmead's Kernel",
+      "aliases": []
+     },
+     {
+      "name": "Blenheim Orange",
+      "aliases": []
+     },
+     {
+      "name": "Beauty of Bath",
+      "aliases": []
+     },
+     {
+      "name": "Lord Lambourne",
+      "aliases": []
+     },
+     {
+      "name": "Laxton's Superb",
+      "aliases": []
+     },
+     {
+      "name": "Northern Spy",
+      "aliases": []
+     },
+     {
+      "name": "Newtown Pippin",
+      "aliases": []
+     },
+     {
+      "name": "Winesap",
+      "aliases": []
+     },
+     {
+      "name": "Baldwin",
+      "aliases": []
+     },
+     {
+      "name": "Macoun",
+      "aliases": []
+     },
+     {
+      "name": "Mutsu",
+      "aliases": [
+       "Crispin"
+      ]
+     },
+     {
+      "name": "Cameo",
+      "aliases": []
+     },
+     {
+      "name": "Envy",
+      "aliases": []
+     },
+     {
+      "name": "Kanzi",
+      "aliases": []
+     },
+     {
+      "name": "Rubens",
+      "aliases": []
+     },
+     {
+      "name": "Pinova",
+      "aliases": [
+       "Sunrise"
+      ]
+     },
+     {
+      "name": "Topaz",
+      "aliases": []
+     },
+     {
+      "name": "Santana",
+      "aliases": []
+     },
+     {
+      "name": "Boskoop",
+      "aliases": [
+       "Belle de Boskoop"
+      ]
+     },
+     {
+      "name": "Reine des Reinettes",
+      "aliases": [
+       "King of the Pippins"
+      ]
+     },
+     {
+      "name": "Gravenstein",
+      "aliases": []
+     },
+     {
+      "name": "Red Astrachan",
+      "aliases": []
+     },
+     {
+      "name": "Wealthy",
+      "aliases": []
+     },
+     {
+      "name": "Liberty",
+      "aliases": []
+     },
+     {
+      "name": "Freedom",
+      "aliases": []
+     },
+     {
+      "name": "SweeTango",
+      "aliases": []
+     },
+     {
+      "name": "Zestar",
+      "aliases": []
+     },
+     {
+      "name": "Paula Red",
+      "aliases": []
+     },
+     {
+      "name": "Haralson",
+      "aliases": []
+     },
+     {
+      "name": "Regent",
+      "aliases": []
+     },
+     {
+      "name": "Splendour",
+      "aliases": []
+     },
+     {
+      "name": "Pacific Rose",
+      "aliases": []
+     },
+     {
+      "name": "Cripps Red",
+      "aliases": []
+     },
+     {
+      "name": "Lady Williams",
+      "aliases": []
+     },
+     {
+      "name": "Stayman",
+      "aliases": []
+     },
+     {
+      "name": "Arkansas Black",
+      "aliases": []
+     },
+     {
+      "name": "Rhode Island Greening",
+      "aliases": [
+       "Greening"
+      ]
+     },
+     {
+      "name": "Golden Russet",
+      "aliases": []
+     },
+     {
+      "name": "Seckel",
+      "aliases": []
+     },
+     {
+      "name": "Concorde",
+      "aliases": []
+     },
+     {
+      "name": "Packham's Triumph",
+      "aliases": [
+       "Packham"
+      ]
+     },
+     {
+      "name": "Beurré Hardy",
+      "aliases": [
+       "Beurre Hardy"
+      ]
+     },
+     {
+      "name": "Rocha",
+      "aliases": []
+     },
+     {
+      "name": "Abate Fetel",
+      "aliases": [
+       "Abbé Fétel",
+       "Abate"
+      ]
+     },
+     {
+      "name": "Passe Crassane",
+      "aliases": []
+     },
+     {
+      "name": "Louise Bonne of Jersey",
+      "aliases": [
+       "Louise Bonne"
+      ]
+     },
+     {
+      "name": "Clapp's Favorite",
+      "aliases": []
+     },
+     {
+      "name": "Starkrimson",
+      "aliases": []
+     },
+     {
+      "name": "Nashi",
+      "aliases": [
+       "Asian Pear",
+       "Nashi Pear"
+      ]
+     },
+     {
+      "name": "Hosui",
+      "aliases": []
+     },
+     {
+      "name": "Kosui",
+      "aliases": []
+     },
+     {
+      "name": "Shinseiki",
+      "aliases": []
+     },
+     {
+      "name": "Nijisseiki",
+      "aliases": [
+       "20th Century Pear"
+      ]
+     },
+     {
+      "name": "Chojuro",
+      "aliases": []
+     },
+     {
+      "name": "Ya Li",
+      "aliases": [
+       "Yali"
+      ]
+     },
+     {
+      "name": "Jargonelle",
+      "aliases": []
+     },
+     {
+      "name": "Warden",
+      "aliases": [
+       "Warden Pear"
+      ]
+     },
+     {
+      "name": "Catillac",
+      "aliases": []
+     },
+     {
+      "name": "Vicar of Winkfield",
+      "aliases": []
+     },
+     {
+      "name": "Black Worcester",
+      "aliases": []
+     },
+     {
+      "name": "Winter Nelis",
+      "aliases": []
+     },
+     {
+      "name": "Josephine de Malines",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Cosmic Crisp",
+      "aliases": []
+     },
+     {
+      "name": "Ambrosia",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Calville Blanc d'Hiver",
+     "aliases": [
+      "Calville Blanc",
+      "White Winter Calville"
+     ]
+    },
+    "pearlBlurb": "This 17th-century French apple has more vitamin C than an orange and was a favourite of royal tables.",
+    "validityRule": "Any named cultivar of apple or pear (including cider apples and Asian pears)."
+   },
+   "deepCuts": [
+    {
+     "name": "Tydeman's Early Worcester",
+     "aliases": [
+      "Tydeman's Early"
+     ]
+    },
+    {
+     "name": "Scrumptious",
+     "aliases": []
+    },
+    {
+     "name": "Falstaff",
+     "aliases": [
+      "Red Falstaff"
+     ]
+    },
+    {
+     "name": "Fiesta",
+     "aliases": [
+      "Red Pippin"
+     ]
+    },
+    {
+     "name": "Red Windsor",
+     "aliases": []
+    },
+    {
+     "name": "Kidd's Orange Red",
+     "aliases": []
+    },
+    {
+     "name": "Sunset",
+     "aliases": []
+    },
+    {
+     "name": "Merton Worcester",
+     "aliases": []
+    },
+    {
+     "name": "Howgate Wonder",
+     "aliases": []
+    },
+    {
+     "name": "Peasgood's Nonsuch",
+     "aliases": []
+    },
+    {
+     "name": "Grenadier",
+     "aliases": []
+    },
+    {
+     "name": "Arthur Turner",
+     "aliases": []
+    },
+    {
+     "name": "Lane's Prince Albert",
+     "aliases": []
+    },
+    {
+     "name": "Newton Wonder",
+     "aliases": []
+    },
+    {
+     "name": "Warner's King",
+     "aliases": []
+    },
+    {
+     "name": "Keswick Codlin",
+     "aliases": []
+    },
+    {
+     "name": "Annie Elizabeth",
+     "aliases": []
+    },
+    {
+     "name": "Crawley Beauty",
+     "aliases": []
+    },
+    {
+     "name": "Charles Ross",
+     "aliases": []
+    },
+    {
+     "name": "Court Pendu Plat",
+     "aliases": []
+    },
+    {
+     "name": "Pitmaston Pineapple",
+     "aliases": []
+    },
+    {
+     "name": "Orleans Reinette",
+     "aliases": [
+      "Orléans Reinette"
+     ]
+    },
+    {
+     "name": "D'Arcy Spice",
+     "aliases": []
+    },
+    {
+     "name": "Claygate Pearmain",
+     "aliases": []
+    },
+    {
+     "name": "Adams's Pearmain",
+     "aliases": []
+    },
+    {
+     "name": "Allington Pippin",
+     "aliases": []
+    },
+    {
+     "name": "Bountiful",
+     "aliases": []
+    },
+    {
+     "name": "Cornish Gilliflower",
+     "aliases": []
+    },
+    {
+     "name": "Devonshire Quarrenden",
+     "aliases": []
+    },
+    {
+     "name": "Ribston Pippin",
+     "aliases": []
+    },
+    {
+     "name": "Kingston Black",
+     "aliases": []
+    },
+    {
+     "name": "Dabinett",
+     "aliases": []
+    },
+    {
+     "name": "Yarlington Mill",
+     "aliases": []
+    },
+    {
+     "name": "Tremlett's Bitter",
+     "aliases": []
+    },
+    {
+     "name": "Michelin",
+     "aliases": []
+    },
+    {
+     "name": "Foxwhelp",
+     "aliases": []
+    },
+    {
+     "name": "Somerset Redstreak",
+     "aliases": []
+    },
+    {
+     "name": "Brown Snout",
+     "aliases": []
+    },
+    {
+     "name": "Sweet Coppin",
+     "aliases": []
+    },
+    {
+     "name": "Stoke Red",
+     "aliases": []
+    },
+    {
+     "name": "Harry Masters Jersey",
+     "aliases": []
+    },
+    {
+     "name": "Ellis Bitter",
+     "aliases": []
+    },
+    {
+     "name": "Chisel Jersey",
+     "aliases": []
+    },
+    {
+     "name": "Vilberie",
+     "aliases": []
+    },
+    {
+     "name": "Bulmer's Norman",
+     "aliases": [
+      "Norman"
+     ]
+    },
+    {
+     "name": "Medaille d'Or",
+     "aliases": [
+      "Médaille d'Or"
+     ]
+    },
+    {
+     "name": "Slack-ma-Girdle",
+     "aliases": [
+      "Slack ma Girdle"
+     ]
+    },
+    {
+     "name": "Ten Commandments",
+     "aliases": []
+    },
+    {
+     "name": "Hokuto",
+     "aliases": []
+    },
+    {
+     "name": "Sansa",
+     "aliases": []
+    },
+    {
+     "name": "Shinano Gold",
+     "aliases": [
+      "Shinano Gōrudo"
+     ]
+    },
+    {
+     "name": "Orin",
+     "aliases": []
+    },
+    {
+     "name": "Tsugaru",
+     "aliases": []
+    },
+    {
+     "name": "Akane",
+     "aliases": []
+    },
+    {
+     "name": "Kiku",
+     "aliases": []
+    },
+    {
+     "name": "Koru",
+     "aliases": []
+    },
+    {
+     "name": "Pazazz",
+     "aliases": []
+    },
+    {
+     "name": "Smitten",
+     "aliases": []
+    },
+    {
+     "name": "Rave",
+     "aliases": []
+    },
+    {
+     "name": "Evercrisp",
+     "aliases": []
+    },
+    {
+     "name": "Ruby Frost",
+     "aliases": [
+      "RubyFrost"
+     ]
+    },
+    {
+     "name": "Pixie Crunch",
+     "aliases": []
+    },
+    {
+     "name": "Honeygold",
+     "aliases": []
+    },
+    {
+     "name": "Fireside",
+     "aliases": []
+    },
+    {
+     "name": "Snapdragon",
+     "aliases": []
+    },
+    {
+     "name": "GoldRush",
+     "aliases": [
+      "Goldrush"
+     ]
+    },
+    {
+     "name": "Enterprise",
+     "aliases": []
+    },
+    {
+     "name": "Sundowner",
+     "aliases": []
+    },
+    {
+     "name": "Sturmer Pippin",
+     "aliases": [
+      "Sturmer"
+     ]
+    },
+    {
+     "name": "Democrat",
+     "aliases": []
+    },
+    {
+     "name": "Granny Smith Early",
+     "aliases": []
+    },
+    {
+     "name": "Cox's Pomona",
+     "aliases": []
+    },
+    {
+     "name": "Gala Mondial",
+     "aliases": []
+    },
+    {
+     "name": "Galaxy",
+     "aliases": []
+    },
+    {
+     "name": "Mondial Gala",
+     "aliases": []
+    },
+    {
+     "name": "Jonamac",
+     "aliases": []
+    },
+    {
+     "name": "Jerseymac",
+     "aliases": []
+    },
+    {
+     "name": "Lodi",
+     "aliases": []
+    },
+    {
+     "name": "Melrose",
+     "aliases": []
+    },
+    {
+     "name": "Priscilla",
+     "aliases": []
+    },
+    {
+     "name": "Redfree",
+     "aliases": []
+    },
+    {
+     "name": "Sir Prize",
+     "aliases": []
+    },
+    {
+     "name": "Williams' Pride",
+     "aliases": []
+    },
+    {
+     "name": "Dayton",
+     "aliases": []
+    },
+    {
+     "name": "Pristine",
+     "aliases": []
+    },
+    {
+     "name": "Summer Rambo",
+     "aliases": []
+    },
+    {
+     "name": "Yellow Transparent",
+     "aliases": [
+      "Transparent Blanche"
+     ]
+    },
+    {
+     "name": "Duchess of Oldenburg",
+     "aliases": [
+      "Oldenburg"
+     ]
+    },
+    {
+     "name": "Antonovka",
+     "aliases": []
+    },
+    {
+     "name": "Astrachan",
+     "aliases": []
+    },
+    {
+     "name": "Maiden's Blush",
+     "aliases": []
+    },
+    {
+     "name": "Smokehouse",
+     "aliases": []
+    },
+    {
+     "name": "Grimes Golden",
+     "aliases": []
+    },
+    {
+     "name": "Black Twig",
+     "aliases": []
+    },
+    {
+     "name": "Esopus Spitzenburg",
+     "aliases": [
+      "Spitzenburg"
+     ]
+    },
+    {
+     "name": "Roxbury Russet",
+     "aliases": []
+    },
+    {
+     "name": "Hubbardston Nonesuch",
+     "aliases": []
+    },
+    {
+     "name": "Westfield Seek-No-Further",
+     "aliases": []
+    },
+    {
+     "name": "Calville Rouge d'Hiver",
+     "aliases": []
+    },
+    {
+     "name": "Api Étoile",
+     "aliases": [
+      "Api Etoile"
+     ]
+    },
+    {
+     "name": "Api Rose",
+     "aliases": [
+      "Lady Apple",
+      "Api"
+     ]
+    },
+    {
+     "name": "Court of Wick",
+     "aliases": []
+    },
+    {
+     "name": "Reinette du Canada",
+     "aliases": [
+      "Canada Reinette"
+     ]
+    },
+    {
+     "name": "Reinette Clochard",
+     "aliases": []
+    },
+    {
+     "name": "Reinette Grise",
+     "aliases": []
+    },
+    {
+     "name": "Golden Noble",
+     "aliases": []
+    },
+    {
+     "name": "Bismarck",
+     "aliases": []
+    },
+    {
+     "name": "Cellini",
+     "aliases": []
+    },
+    {
+     "name": "Egremont",
+     "aliases": []
+    },
+    {
+     "name": "Fortune",
+     "aliases": []
+    },
+    {
+     "name": "Lady Sudeley",
+     "aliases": []
+    },
+    {
+     "name": "Lord Derby",
+     "aliases": []
+    },
+    {
+     "name": "Lord Suffield",
+     "aliases": []
+    },
+    {
+     "name": "Rev. W. Wilks",
+     "aliases": [
+      "Reverend W. Wilks"
+     ]
+    },
+    {
+     "name": "Stirling Castle",
+     "aliases": []
+    },
+    {
+     "name": "Sunrise Apple",
+     "aliases": []
+    },
+    {
+     "name": "Tom Putt",
+     "aliases": []
+    },
+    {
+     "name": "Wagener",
+     "aliases": []
+    },
+    {
+     "name": "Wolf River",
+     "aliases": []
+    },
+    {
+     "name": "Zabergäu Reinette",
+     "aliases": []
+    },
+    {
+     "name": "Gala Schnitzer",
+     "aliases": []
+    },
+    {
+     "name": "Jazz Apple",
+     "aliases": []
+    },
+    {
+     "name": "Opal",
+     "aliases": []
+    },
+    {
+     "name": "Ariane",
+     "aliases": []
+    },
+    {
+     "name": "Dalinette",
+     "aliases": []
+    },
+    {
+     "name": "Delbard Estivale",
+     "aliases": []
+    },
+    {
+     "name": "Chantecler",
+     "aliases": []
+    },
+    {
+     "name": "Belchard",
+     "aliases": []
+    },
+    {
+     "name": "Juliet",
+     "aliases": []
+    },
+    {
+     "name": "Ginger Gold",
+     "aliases": []
+    },
+    {
+     "name": "Shamrock",
+     "aliases": []
+    },
+    {
+     "name": "Sweet Sixteen",
+     "aliases": []
+    },
+    {
+     "name": "Spigold",
+     "aliases": []
+    },
+    {
+     "name": "Blushing Golden",
+     "aliases": []
+    },
+    {
+     "name": "Mollie's Delicious",
+     "aliases": []
+    },
+    {
+     "name": "Sansa Gala",
+     "aliases": []
+    },
+    {
+     "name": "Maypole",
+     "aliases": []
+    },
+    {
+     "name": "Garden Delight",
+     "aliases": []
+    },
+    {
+     "name": "Bonza",
+     "aliases": []
+    },
+    {
+     "name": "Aroma",
+     "aliases": []
+    },
+    {
+     "name": "Alkmene",
+     "aliases": []
+    },
+    {
+     "name": "Berlepsch",
+     "aliases": [
+      "Freiherr von Berlepsch"
+     ]
+    },
+    {
+     "name": "Cox Selecta",
+     "aliases": []
+    },
+    {
+     "name": "Ontario",
+     "aliases": []
+    },
+    {
+     "name": "Gelbe Schleswiger",
+     "aliases": []
+    },
+    {
+     "name": "Ingrid Marie",
+     "aliases": []
+    },
+    {
+     "name": "Gråsten",
+     "aliases": [
+      "Gravenstein Danish"
+     ]
+    },
+    {
+     "name": "Ananas Reinette",
+     "aliases": []
+    },
+    {
+     "name": "Ananasrenett",
+     "aliases": []
+    },
+    {
+     "name": "Kaiser Wilhelm",
+     "aliases": []
+    },
+    {
+     "name": "Jakob Fischer",
+     "aliases": []
+    },
+    {
+     "name": "Weisser Klarapfel",
+     "aliases": [
+      "Klarapfel"
+     ]
+    },
+    {
+     "name": "Rubinette",
+     "aliases": []
+    },
+    {
+     "name": "Pilot",
+     "aliases": []
+    },
+    {
+     "name": "Wellant",
+     "aliases": []
+    },
+    {
+     "name": "Santana Apple",
+     "aliases": []
+    },
+    {
+     "name": "Rubinola",
+     "aliases": []
+    },
+    {
+     "name": "Red Prince",
+     "aliases": []
+    },
+    {
+     "name": "Roter Boskoop",
+     "aliases": []
+    },
+    {
+     "name": "Topaz Apple",
+     "aliases": []
+    },
+    {
+     "name": "Dolgo",
+     "aliases": []
+    },
+    {
+     "name": "Whitney",
+     "aliases": []
+    },
+    {
+     "name": "Hyslop",
+     "aliases": []
+    },
+    {
+     "name": "Beurré Giffard",
+     "aliases": [
+      "Beurre Giffard"
+     ]
+    },
+    {
+     "name": "Beurré Superfin",
+     "aliases": [
+      "Beurre Superfin"
+     ]
+    },
+    {
+     "name": "Marguerite Marillat",
+     "aliases": []
+    },
+    {
+     "name": "Précoce de Trévoux",
+     "aliases": [
+      "Precoce de Trevoux"
+     ]
+    },
+    {
+     "name": "Dr Jules Guyot",
+     "aliases": [
+      "Docteur Jules Guyot"
+     ]
+    },
+    {
+     "name": "Tosca",
+     "aliases": []
+    },
+    {
+     "name": "Santa Maria",
+     "aliases": [
+      "Santa Maria Pear"
+     ]
+    },
+    {
+     "name": "Coscia",
+     "aliases": []
+    },
+    {
+     "name": "Blanquilla",
+     "aliases": []
+    },
+    {
+     "name": "Ercolini",
+     "aliases": []
+    },
+    {
+     "name": "Spadona",
+     "aliases": []
+    },
+    {
+     "name": "Decana del Comizio",
+     "aliases": [
+      "Decana"
+     ]
+    },
+    {
+     "name": "Kieffer",
+     "aliases": []
+    },
+    {
+     "name": "Magness",
+     "aliases": []
+    },
+    {
+     "name": "Moonglow",
+     "aliases": []
+    },
+    {
+     "name": "Harrow Delight",
+     "aliases": []
+    },
+    {
+     "name": "Harrow Sweet",
+     "aliases": []
+    },
+    {
+     "name": "Gorham",
+     "aliases": []
+    },
+    {
+     "name": "Blake's Pride",
+     "aliases": []
+    },
+    {
+     "name": "Beth",
+     "aliases": []
+    },
+    {
+     "name": "Onward",
+     "aliases": []
+    },
+    {
+     "name": "Merton Pride",
+     "aliases": []
+    },
+    {
+     "name": "Durondeau",
+     "aliases": []
+    },
+    {
+     "name": "Bergamotte Esperen",
+     "aliases": [
+      "Bergamotte"
+     ]
+    },
+    {
+     "name": "Beurré Clairgeau",
+     "aliases": [
+      "Beurre Clairgeau"
+     ]
+    },
+    {
+     "name": "Fondante d'Automne",
+     "aliases": []
+    },
+    {
+     "name": "Triomphe de Vienne",
+     "aliases": []
+    },
+    {
+     "name": "Bonne Louise d'Avranches",
+     "aliases": []
+    },
+    {
+     "name": "General Leclerc",
+     "aliases": []
+    },
+    {
+     "name": "Glou Morceau",
+     "aliases": [
+      "Glou Morceau Pear"
+     ]
+    },
+    {
+     "name": "Olivier de Serres",
+     "aliases": []
+    },
+    {
+     "name": "Nec Plus Meuris",
+     "aliases": []
+    },
+    {
+     "name": "Zephirin Gregoire",
+     "aliases": [
+      "Zéphirin Grégoire"
+     ]
+    },
+    {
+     "name": "Beurré Alexandre Lucas",
+     "aliases": [
+      "Alexandre Lucas"
+     ]
+    },
+    {
+     "name": "Doyenné d'Hiver",
+     "aliases": [
+      "Doyenne d'Hiver"
+     ]
+    },
+    {
+     "name": "Easter Beurré",
+     "aliases": [
+      "Easter Beurre"
+     ]
+    },
+    {
+     "name": "Pitmaston Duchess",
+     "aliases": []
+    },
+    {
+     "name": "Duchesse d'Angoulême",
+     "aliases": [
+      "Duchess d'Angouleme"
+     ]
+    },
+    {
+     "name": "Fertility",
+     "aliases": []
+    },
+    {
+     "name": "Thompson's",
+     "aliases": []
+    },
+    {
+     "name": "Williams Bon Chrétien Rouge",
+     "aliases": [
+      "Red Williams"
+     ]
+    },
+    {
+     "name": "Max Red Bartlett",
+     "aliases": [
+      "Red Bartlett"
+     ]
+    },
+    {
+     "name": "Sensation Red Bartlett",
+     "aliases": []
+    },
+    {
+     "name": "Sweet Sensation",
+     "aliases": []
+    },
+    {
+     "name": "Harovin Sundown",
+     "aliases": [
+      "Sundown"
+     ]
+    },
+    {
+     "name": "Rosemarie",
+     "aliases": []
+    },
+    {
+     "name": "Early Seckel",
+     "aliases": []
+    },
+    {
+     "name": "Bonne de Montrouge",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a city or town in Canada, Mexico or South America",
+   "category": "Geography",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Toronto",
+      "aliases": []
+     },
+     {
+      "name": "Rio de Janeiro",
+      "aliases": [
+       "Rio"
+      ]
+     },
+     {
+      "name": "Buenos Aires",
+      "aliases": []
+     },
+     {
+      "name": "Mexico City",
+      "aliases": [
+       "Ciudad de México",
+       "CDMX",
+       "Mexico DF"
+      ]
+     },
+     {
+      "name": "Vancouver",
+      "aliases": []
+     }
+    ],
+    "schooler": [
+     {
+      "name": "São Paulo",
+      "aliases": [
+       "Sao Paulo"
+      ]
+     },
+     {
+      "name": "Montreal",
+      "aliases": [
+       "Montréal"
+      ]
+     },
+     {
+      "name": "Lima",
+      "aliases": []
+     },
+     {
+      "name": "Bogotá",
+      "aliases": [
+       "Bogota"
+      ]
+     },
+     {
+      "name": "Santiago",
+      "aliases": []
+     },
+     {
+      "name": "Caracas",
+      "aliases": []
+     },
+     {
+      "name": "Quito",
+      "aliases": []
+     },
+     {
+      "name": "Brasília",
+      "aliases": [
+       "Brasilia"
+      ]
+     },
+     {
+      "name": "Calgary",
+      "aliases": []
+     },
+     {
+      "name": "Ottawa",
+      "aliases": []
+     },
+     {
+      "name": "Montevideo",
+      "aliases": []
+     },
+     {
+      "name": "Cancún",
+      "aliases": [
+       "Cancun"
+      ]
+     },
+     {
+      "name": "Guadalajara",
+      "aliases": []
+     },
+     {
+      "name": "Medellín",
+      "aliases": [
+       "Medellin"
+      ]
+     },
+     {
+      "name": "La Paz",
+      "aliases": []
+     },
+     {
+      "name": "Cusco",
+      "aliases": [
+       "Cuzco"
+      ]
+     },
+     {
+      "name": "Salvador",
+      "aliases": []
+     },
+     {
+      "name": "Edmonton",
+      "aliases": []
+     },
+     {
+      "name": "Quebec City",
+      "aliases": [
+       "Québec",
+       "Quebec"
+      ]
+     },
+     {
+      "name": "Monterrey",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Winnipeg",
+      "aliases": []
+     },
+     {
+      "name": "Halifax",
+      "aliases": []
+     },
+     {
+      "name": "Victoria",
+      "aliases": []
+     },
+     {
+      "name": "Regina",
+      "aliases": []
+     },
+     {
+      "name": "Saskatoon",
+      "aliases": []
+     },
+     {
+      "name": "Hamilton",
+      "aliases": []
+     },
+     {
+      "name": "London Ontario",
+      "aliases": [
+       "London"
+      ]
+     },
+     {
+      "name": "Kitchener",
+      "aliases": []
+     },
+     {
+      "name": "Windsor",
+      "aliases": []
+     },
+     {
+      "name": "Kingston",
+      "aliases": []
+     },
+     {
+      "name": "St. John's",
+      "aliases": [
+       "Saint John's",
+       "St Johns"
+      ]
+     },
+     {
+      "name": "Fredericton",
+      "aliases": []
+     },
+     {
+      "name": "Charlottetown",
+      "aliases": []
+     },
+     {
+      "name": "Whitehorse",
+      "aliases": []
+     },
+     {
+      "name": "Yellowknife",
+      "aliases": []
+     },
+     {
+      "name": "Banff",
+      "aliases": []
+     },
+     {
+      "name": "Whistler",
+      "aliases": []
+     },
+     {
+      "name": "Niagara Falls",
+      "aliases": []
+     },
+     {
+      "name": "Thunder Bay",
+      "aliases": []
+     },
+     {
+      "name": "Sudbury",
+      "aliases": []
+     },
+     {
+      "name": "Moncton",
+      "aliases": []
+     },
+     {
+      "name": "Saint John",
+      "aliases": []
+     },
+     {
+      "name": "Brampton",
+      "aliases": []
+     },
+     {
+      "name": "Mississauga",
+      "aliases": []
+     },
+     {
+      "name": "Surrey",
+      "aliases": []
+     },
+     {
+      "name": "Laval",
+      "aliases": []
+     },
+     {
+      "name": "Gatineau",
+      "aliases": []
+     },
+     {
+      "name": "Sherbrooke",
+      "aliases": []
+     },
+     {
+      "name": "Trois-Rivières",
+      "aliases": [
+       "Trois Rivieres"
+      ]
+     },
+     {
+      "name": "Lethbridge",
+      "aliases": []
+     },
+     {
+      "name": "Red Deer",
+      "aliases": []
+     },
+     {
+      "name": "Kelowna",
+      "aliases": []
+     },
+     {
+      "name": "Nanaimo",
+      "aliases": []
+     },
+     {
+      "name": "Puebla",
+      "aliases": []
+     },
+     {
+      "name": "Tijuana",
+      "aliases": []
+     },
+     {
+      "name": "Mérida",
+      "aliases": [
+       "Merida"
+      ]
+     },
+     {
+      "name": "Oaxaca",
+      "aliases": []
+     },
+     {
+      "name": "Veracruz",
+      "aliases": []
+     },
+     {
+      "name": "Acapulco",
+      "aliases": []
+     },
+     {
+      "name": "Cuernavaca",
+      "aliases": []
+     },
+     {
+      "name": "León",
+      "aliases": [
+       "Leon"
+      ]
+     },
+     {
+      "name": "Querétaro",
+      "aliases": [
+       "Queretaro"
+      ]
+     },
+     {
+      "name": "San Miguel de Allende",
+      "aliases": []
+     },
+     {
+      "name": "Tulum",
+      "aliases": []
+     },
+     {
+      "name": "Playa del Carmen",
+      "aliases": []
+     },
+     {
+      "name": "Cabo San Lucas",
+      "aliases": [
+       "Los Cabos"
+      ]
+     },
+     {
+      "name": "Puerto Vallarta",
+      "aliases": []
+     },
+     {
+      "name": "Mazatlán",
+      "aliases": [
+       "Mazatlan"
+      ]
+     },
+     {
+      "name": "Guanajuato",
+      "aliases": []
+     },
+     {
+      "name": "Morelia",
+      "aliases": []
+     },
+     {
+      "name": "Toluca",
+      "aliases": []
+     },
+     {
+      "name": "Chihuahua",
+      "aliases": []
+     },
+     {
+      "name": "Hermosillo",
+      "aliases": []
+     },
+     {
+      "name": "Culiacán",
+      "aliases": [
+       "Culiacan"
+      ]
+     },
+     {
+      "name": "Cali",
+      "aliases": []
+     },
+     {
+      "name": "Barranquilla",
+      "aliases": []
+     },
+     {
+      "name": "Bucaramanga",
+      "aliases": []
+     },
+     {
+      "name": "Cúcuta",
+      "aliases": [
+       "Cucuta"
+      ]
+     },
+     {
+      "name": "Valparaíso",
+      "aliases": [
+       "Valparaiso"
+      ]
+     },
+     {
+      "name": "Viña del Mar",
+      "aliases": [
+       "Vina del Mar"
+      ]
+     },
+     {
+      "name": "Concepción",
+      "aliases": [
+       "Concepcion"
+      ]
+     },
+     {
+      "name": "Antofagasta",
+      "aliases": []
+     },
+     {
+      "name": "Punta Arenas",
+      "aliases": []
+     },
+     {
+      "name": "Arequipa",
+      "aliases": []
+     },
+     {
+      "name": "Trujillo",
+      "aliases": []
+     },
+     {
+      "name": "Iquitos",
+      "aliases": []
+     },
+     {
+      "name": "Guayaquil",
+      "aliases": []
+     },
+     {
+      "name": "Cuenca",
+      "aliases": []
+     },
+     {
+      "name": "Asunción",
+      "aliases": [
+       "Asuncion"
+      ]
+     },
+     {
+      "name": "Córdoba",
+      "aliases": [
+       "Cordoba"
+      ]
+     },
+     {
+      "name": "Rosario",
+      "aliases": []
+     },
+     {
+      "name": "Mendoza",
+      "aliases": []
+     },
+     {
+      "name": "Mar del Plata",
+      "aliases": []
+     },
+     {
+      "name": "Bariloche",
+      "aliases": [
+       "San Carlos de Bariloche"
+      ]
+     },
+     {
+      "name": "Salta",
+      "aliases": []
+     },
+     {
+      "name": "Fortaleza",
+      "aliases": []
+     },
+     {
+      "name": "Recife",
+      "aliases": []
+     },
+     {
+      "name": "Belo Horizonte",
+      "aliases": []
+     },
+     {
+      "name": "Curitiba",
+      "aliases": []
+     },
+     {
+      "name": "Porto Alegre",
+      "aliases": []
+     },
+     {
+      "name": "Manaus",
+      "aliases": []
+     },
+     {
+      "name": "Belém",
+      "aliases": [
+       "Belem"
+      ]
+     },
+     {
+      "name": "Florianópolis",
+      "aliases": [
+       "Florianopolis"
+      ]
+     },
+     {
+      "name": "Santa Cruz de la Sierra",
+      "aliases": [
+       "Santa Cruz"
+      ]
+     },
+     {
+      "name": "Sucre",
+      "aliases": []
+     },
+     {
+      "name": "Cochabamba",
+      "aliases": []
+     },
+     {
+      "name": "Georgetown",
+      "aliases": []
+     },
+     {
+      "name": "Paramaribo",
+      "aliases": []
+     },
+     {
+      "name": "Cayenne",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Cartagena",
+      "aliases": []
+     },
+     {
+      "name": "Ushuaia",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Iqaluit",
+     "aliases": []
+    },
+    "pearlBlurb": "Iqaluit is the capital of Nunavut and was known as Frobisher Bay until 1987.",
+    "validityRule": "Any city or town located in Canada, Mexico or a South American country."
+   },
+   "deepCuts": [
+    {
+     "name": "Barrie",
+     "aliases": []
+    },
+    {
+     "name": "Oshawa",
+     "aliases": []
+    },
+    {
+     "name": "Guelph",
+     "aliases": []
+    },
+    {
+     "name": "Peterborough",
+     "aliases": []
+    },
+    {
+     "name": "Belleville",
+     "aliases": []
+    },
+    {
+     "name": "Brantford",
+     "aliases": []
+    },
+    {
+     "name": "Cambridge Ontario",
+     "aliases": []
+    },
+    {
+     "name": "Oakville",
+     "aliases": []
+    },
+    {
+     "name": "Burlington",
+     "aliases": []
+    },
+    {
+     "name": "Markham",
+     "aliases": []
+    },
+    {
+     "name": "Vaughan",
+     "aliases": []
+    },
+    {
+     "name": "Richmond Hill",
+     "aliases": []
+    },
+    {
+     "name": "Brandon",
+     "aliases": []
+    },
+    {
+     "name": "Medicine Hat",
+     "aliases": []
+    },
+    {
+     "name": "Grande Prairie",
+     "aliases": []
+    },
+    {
+     "name": "Fort McMurray",
+     "aliases": []
+    },
+    {
+     "name": "Moose Jaw",
+     "aliases": []
+    },
+    {
+     "name": "Prince Albert",
+     "aliases": []
+    },
+    {
+     "name": "Swift Current",
+     "aliases": []
+    },
+    {
+     "name": "Prince George",
+     "aliases": []
+    },
+    {
+     "name": "Kamloops",
+     "aliases": []
+    },
+    {
+     "name": "Vernon",
+     "aliases": []
+    },
+    {
+     "name": "Penticton",
+     "aliases": []
+    },
+    {
+     "name": "Abbotsford",
+     "aliases": []
+    },
+    {
+     "name": "Burnaby",
+     "aliases": []
+    },
+    {
+     "name": "Richmond",
+     "aliases": []
+    },
+    {
+     "name": "Coquitlam",
+     "aliases": []
+    },
+    {
+     "name": "Squamish",
+     "aliases": []
+    },
+    {
+     "name": "Tofino",
+     "aliases": []
+    },
+    {
+     "name": "Dawson City",
+     "aliases": []
+    },
+    {
+     "name": "Inuvik",
+     "aliases": []
+    },
+    {
+     "name": "Churchill",
+     "aliases": []
+    },
+    {
+     "name": "Rankin Inlet",
+     "aliases": []
+    },
+    {
+     "name": "Nuuk",
+     "aliases": []
+    },
+    {
+     "name": "Sydney Nova Scotia",
+     "aliases": [
+      "Sydney"
+     ]
+    },
+    {
+     "name": "Truro",
+     "aliases": []
+    },
+    {
+     "name": "Yarmouth",
+     "aliases": []
+    },
+    {
+     "name": "Lunenburg",
+     "aliases": []
+    },
+    {
+     "name": "Antigonish",
+     "aliases": []
+    },
+    {
+     "name": "Summerside",
+     "aliases": []
+    },
+    {
+     "name": "Corner Brook",
+     "aliases": []
+    },
+    {
+     "name": "Gander",
+     "aliases": []
+    },
+    {
+     "name": "Happy Valley-Goose Bay",
+     "aliases": [
+      "Goose Bay"
+     ]
+    },
+    {
+     "name": "Rimouski",
+     "aliases": []
+    },
+    {
+     "name": "Chicoutimi",
+     "aliases": []
+    },
+    {
+     "name": "Saguenay",
+     "aliases": []
+    },
+    {
+     "name": "Drummondville",
+     "aliases": []
+    },
+    {
+     "name": "Granby",
+     "aliases": []
+    },
+    {
+     "name": "Saint-Jean-sur-Richelieu",
+     "aliases": []
+    },
+    {
+     "name": "Longueuil",
+     "aliases": []
+    },
+    {
+     "name": "Timmins",
+     "aliases": []
+    },
+    {
+     "name": "Sault Ste. Marie",
+     "aliases": [
+      "Sault Ste Marie"
+     ]
+    },
+    {
+     "name": "North Bay",
+     "aliases": []
+    },
+    {
+     "name": "Kenora",
+     "aliases": []
+    },
+    {
+     "name": "Stratford",
+     "aliases": []
+    },
+    {
+     "name": "Sarnia",
+     "aliases": []
+    },
+    {
+     "name": "Chatham",
+     "aliases": []
+    },
+    {
+     "name": "Orillia",
+     "aliases": []
+    },
+    {
+     "name": "Cobourg",
+     "aliases": []
+    },
+    {
+     "name": "Whitby",
+     "aliases": []
+    },
+    {
+     "name": "Ajax",
+     "aliases": []
+    },
+    {
+     "name": "Pickering",
+     "aliases": []
+    },
+    {
+     "name": "Saint-Hyacinthe",
+     "aliases": []
+    },
+    {
+     "name": "Victoriaville",
+     "aliases": []
+    },
+    {
+     "name": "Rouyn-Noranda",
+     "aliases": []
+    },
+    {
+     "name": "Val-d'Or",
+     "aliases": []
+    },
+    {
+     "name": "Baie-Comeau",
+     "aliases": []
+    },
+    {
+     "name": "Sept-Îles",
+     "aliases": [
+      "Sept-Iles"
+     ]
+    },
+    {
+     "name": "Matane",
+     "aliases": []
+    },
+    {
+     "name": "Gaspé",
+     "aliases": [
+      "Gaspe"
+     ]
+    },
+    {
+     "name": "Mont-Tremblant",
+     "aliases": [
+      "Tremblant"
+     ]
+    },
+    {
+     "name": "Orizaba",
+     "aliases": []
+    },
+    {
+     "name": "Córdoba Veracruz",
+     "aliases": [
+      "Cordoba Veracruz"
+     ]
+    },
+    {
+     "name": "Xalapa",
+     "aliases": [
+      "Jalapa"
+     ]
+    },
+    {
+     "name": "Tampico",
+     "aliases": []
+    },
+    {
+     "name": "Reynosa",
+     "aliases": []
+    },
+    {
+     "name": "Matamoros",
+     "aliases": []
+    },
+    {
+     "name": "Nuevo Laredo",
+     "aliases": []
+    },
+    {
+     "name": "Ciudad Juárez",
+     "aliases": [
+      "Ciudad Juarez",
+      "Juárez"
+     ]
+    },
+    {
+     "name": "Mexicali",
+     "aliases": []
+    },
+    {
+     "name": "Ensenada",
+     "aliases": []
+    },
+    {
+     "name": "La Paz Baja California Sur",
+     "aliases": []
+    },
+    {
+     "name": "Torreón",
+     "aliases": [
+      "Torreon"
+     ]
+    },
+    {
+     "name": "Saltillo",
+     "aliases": []
+    },
+    {
+     "name": "Durango",
+     "aliases": []
+    },
+    {
+     "name": "Zacatecas",
+     "aliases": []
+    },
+    {
+     "name": "Aguascalientes",
+     "aliases": [
+      "Aguas Calientes"
+     ]
+    },
+    {
+     "name": "San Luis Potosí",
+     "aliases": [
+      "San Luis Potosi"
+     ]
+    },
+    {
+     "name": "Pachuca",
+     "aliases": []
+    },
+    {
+     "name": "Tlaxcala",
+     "aliases": []
+    },
+    {
+     "name": "Cholula",
+     "aliases": []
+    },
+    {
+     "name": "Taxco",
+     "aliases": []
+    },
+    {
+     "name": "Tepic",
+     "aliases": []
+    },
+    {
+     "name": "Colima",
+     "aliases": []
+    },
+    {
+     "name": "Manzanillo",
+     "aliases": []
+    },
+    {
+     "name": "Zihuatanejo",
+     "aliases": []
+    },
+    {
+     "name": "Ixtapa",
+     "aliases": []
+    },
+    {
+     "name": "Tuxtla Gutiérrez",
+     "aliases": [
+      "Tuxtla Gutierrez"
+     ]
+    },
+    {
+     "name": "San Cristóbal de las Casas",
+     "aliases": [
+      "San Cristobal de las Casas"
+     ]
+    },
+    {
+     "name": "Palenque",
+     "aliases": []
+    },
+    {
+     "name": "Campeche",
+     "aliases": []
+    },
+    {
+     "name": "Villahermosa",
+     "aliases": []
+    },
+    {
+     "name": "Chetumal",
+     "aliases": []
+    },
+    {
+     "name": "Cozumel",
+     "aliases": []
+    },
+    {
+     "name": "Isla Mujeres",
+     "aliases": []
+    },
+    {
+     "name": "Bacalar",
+     "aliases": []
+    },
+    {
+     "name": "Valladolid Yucatan",
+     "aliases": []
+    },
+    {
+     "name": "Progreso",
+     "aliases": []
+    },
+    {
+     "name": "Tapachula",
+     "aliases": []
+    },
+    {
+     "name": "Huatulco",
+     "aliases": []
+    },
+    {
+     "name": "Puerto Escondido",
+     "aliases": []
+    },
+    {
+     "name": "Mazunte",
+     "aliases": []
+    },
+    {
+     "name": "Ciudad Obregón",
+     "aliases": [
+      "Ciudad Obregon"
+     ]
+    },
+    {
+     "name": "Los Mochis",
+     "aliases": []
+    },
+    {
+     "name": "Guaymas",
+     "aliases": []
+    },
+    {
+     "name": "Nogales",
+     "aliases": []
+    },
+    {
+     "name": "San Felipe",
+     "aliases": []
+    },
+    {
+     "name": "Loreto",
+     "aliases": []
+    },
+    {
+     "name": "Todos Santos",
+     "aliases": []
+    },
+    {
+     "name": "Tecate",
+     "aliases": []
+    },
+    {
+     "name": "Rosarito",
+     "aliases": []
+    },
+    {
+     "name": "Cartago",
+     "aliases": []
+    },
+    {
+     "name": "Pereira",
+     "aliases": []
+    },
+    {
+     "name": "Manizales",
+     "aliases": []
+    },
+    {
+     "name": "Armenia Colombia",
+     "aliases": [
+      "Armenia"
+     ]
+    },
+    {
+     "name": "Santa Marta",
+     "aliases": []
+    },
+    {
+     "name": "Popayán",
+     "aliases": [
+      "Popayan"
+     ]
+    },
+    {
+     "name": "Pasto",
+     "aliases": []
+    },
+    {
+     "name": "Villavicencio",
+     "aliases": []
+    },
+    {
+     "name": "Ibagué",
+     "aliases": [
+      "Ibague"
+     ]
+    },
+    {
+     "name": "Neiva",
+     "aliases": []
+    },
+    {
+     "name": "Tunja",
+     "aliases": []
+    },
+    {
+     "name": "Leticia",
+     "aliases": []
+    },
+    {
+     "name": "Riohacha",
+     "aliases": []
+    },
+    {
+     "name": "Montería",
+     "aliases": [
+      "Monteria"
+     ]
+    },
+    {
+     "name": "Sincelejo",
+     "aliases": []
+    },
+    {
+     "name": "Valledupar",
+     "aliases": []
+    },
+    {
+     "name": "Maracaibo",
+     "aliases": []
+    },
+    {
+     "name": "Valencia Venezuela",
+     "aliases": [
+      "Valencia"
+     ]
+    },
+    {
+     "name": "Barquisimeto",
+     "aliases": []
+    },
+    {
+     "name": "Maracay",
+     "aliases": []
+    },
+    {
+     "name": "Mérida Venezuela",
+     "aliases": []
+    },
+    {
+     "name": "Ciudad Bolívar",
+     "aliases": [
+      "Ciudad Bolivar"
+     ]
+    },
+    {
+     "name": "Puerto La Cruz",
+     "aliases": []
+    },
+    {
+     "name": "Cumaná",
+     "aliases": [
+      "Cumana"
+     ]
+    },
+    {
+     "name": "Maturín",
+     "aliases": [
+      "Maturin"
+     ]
+    },
+    {
+     "name": "Coro",
+     "aliases": []
+    },
+    {
+     "name": "San Cristóbal Venezuela",
+     "aliases": [
+      "San Cristobal"
+     ]
+    },
+    {
+     "name": "Loja",
+     "aliases": []
+    },
+    {
+     "name": "Ambato",
+     "aliases": []
+    },
+    {
+     "name": "Riobamba",
+     "aliases": []
+    },
+    {
+     "name": "Machala",
+     "aliases": []
+    },
+    {
+     "name": "Manta",
+     "aliases": []
+    },
+    {
+     "name": "Esmeraldas",
+     "aliases": []
+    },
+    {
+     "name": "Ibarra",
+     "aliases": []
+    },
+    {
+     "name": "Otavalo",
+     "aliases": []
+    },
+    {
+     "name": "Baños",
+     "aliases": [
+      "Banos"
+     ]
+    },
+    {
+     "name": "Puyo",
+     "aliases": []
+    },
+    {
+     "name": "Tena",
+     "aliases": []
+    },
+    {
+     "name": "Piura",
+     "aliases": []
+    },
+    {
+     "name": "Chiclayo",
+     "aliases": []
+    },
+    {
+     "name": "Cajamarca",
+     "aliases": []
+    },
+    {
+     "name": "Huaraz",
+     "aliases": []
+    },
+    {
+     "name": "Ayacucho",
+     "aliases": []
+    },
+    {
+     "name": "Huancayo",
+     "aliases": []
+    },
+    {
+     "name": "Puno",
+     "aliases": []
+    },
+    {
+     "name": "Tacna",
+     "aliases": []
+    },
+    {
+     "name": "Ica",
+     "aliases": []
+    },
+    {
+     "name": "Nazca",
+     "aliases": [
+      "Nasca"
+     ]
+    },
+    {
+     "name": "Pucallpa",
+     "aliases": []
+    },
+    {
+     "name": "Tarapoto",
+     "aliases": []
+    },
+    {
+     "name": "Chimbote",
+     "aliases": []
+    },
+    {
+     "name": "Juliaca",
+     "aliases": []
+    },
+    {
+     "name": "Chavín",
+     "aliases": [
+      "Chavin"
+     ]
+    },
+    {
+     "name": "Ollantaytambo",
+     "aliases": []
+    },
+    {
+     "name": "El Alto",
+     "aliases": []
+    },
+    {
+     "name": "Potosí",
+     "aliases": [
+      "Potosi"
+     ]
+    },
+    {
+     "name": "Oruro",
+     "aliases": []
+    },
+    {
+     "name": "Tarija",
+     "aliases": []
+    },
+    {
+     "name": "Uyuni",
+     "aliases": []
+    },
+    {
+     "name": "Trinidad Bolivia",
+     "aliases": []
+    },
+    {
+     "name": "Copacabana",
+     "aliases": []
+    },
+    {
+     "name": "Rurrenabaque",
+     "aliases": []
+    },
+    {
+     "name": "Iquique",
+     "aliases": []
+    },
+    {
+     "name": "Arica",
+     "aliases": []
+    },
+    {
+     "name": "Calama",
+     "aliases": []
+    },
+    {
+     "name": "San Pedro de Atacama",
+     "aliases": []
+    },
+    {
+     "name": "La Serena",
+     "aliases": []
+    },
+    {
+     "name": "Coquimbo",
+     "aliases": []
+    },
+    {
+     "name": "Rancagua",
+     "aliases": []
+    },
+    {
+     "name": "Talca",
+     "aliases": []
+    },
+    {
+     "name": "Chillán",
+     "aliases": [
+      "Chillan"
+     ]
+    },
+    {
+     "name": "Temuco",
+     "aliases": []
+    },
+    {
+     "name": "Valdivia",
+     "aliases": []
+    },
+    {
+     "name": "Osorno",
+     "aliases": []
+    },
+    {
+     "name": "Puerto Montt",
+     "aliases": []
+    },
+    {
+     "name": "Puerto Varas",
+     "aliases": []
+    },
+    {
+     "name": "Castro",
+     "aliases": []
+    },
+    {
+     "name": "Coyhaique",
+     "aliases": []
+    },
+    {
+     "name": "Puerto Natales",
+     "aliases": []
+    },
+    {
+     "name": "Porvenir",
+     "aliases": []
+    },
+    {
+     "name": "Puerto Williams",
+     "aliases": []
+    },
+    {
+     "name": "Colonia del Sacramento",
+     "aliases": [
+      "Colonia"
+     ]
+    },
+    {
+     "name": "Punta del Este",
+     "aliases": []
+    },
+    {
+     "name": "Salto",
+     "aliases": []
+    },
+    {
+     "name": "Paysandú",
+     "aliases": [
+      "Paysandu"
+     ]
+    },
+    {
+     "name": "Rivera",
+     "aliases": []
+    },
+    {
+     "name": "Maldonado",
+     "aliases": []
+    },
+    {
+     "name": "Tacuarembó",
+     "aliases": [
+      "Tacuarembo"
+     ]
+    },
+    {
+     "name": "Ciudad del Este",
+     "aliases": []
+    },
+    {
+     "name": "Encarnación",
+     "aliases": [
+      "Encarnacion"
+     ]
+    },
+    {
+     "name": "Pedro Juan Caballero",
+     "aliases": []
+    },
+    {
+     "name": "Villarrica",
+     "aliases": []
+    },
+    {
+     "name": "San Miguel de Tucumán",
+     "aliases": [
+      "Tucumán",
+      "Tucuman"
+     ]
+    },
+    {
+     "name": "San Juan",
+     "aliases": []
+    },
+    {
+     "name": "San Luis",
+     "aliases": []
+    },
+    {
+     "name": "Neuquén",
+     "aliases": [
+      "Neuquen"
+     ]
+    },
+    {
+     "name": "Bahía Blanca",
+     "aliases": [
+      "Bahia Blanca"
+     ]
+    },
+    {
+     "name": "La Plata",
+     "aliases": []
+    },
+    {
+     "name": "Santa Fe",
+     "aliases": []
+    },
+    {
+     "name": "Paraná",
+     "aliases": [
+      "Parana"
+     ]
+    },
+    {
+     "name": "Resistencia",
+     "aliases": []
+    },
+    {
+     "name": "Corrientes",
+     "aliases": []
+    },
+    {
+     "name": "Posadas",
+     "aliases": []
+    },
+    {
+     "name": "Jujuy",
+     "aliases": [
+      "San Salvador de Jujuy"
+     ]
+    },
+    {
+     "name": "Ushuaia Tierra del Fuego",
+     "aliases": []
+    },
+    {
+     "name": "El Calafate",
+     "aliases": []
+    },
+    {
+     "name": "Puerto Madryn",
+     "aliases": []
+    },
+    {
+     "name": "Trelew",
+     "aliases": []
+    },
+    {
+     "name": "Comodoro Rivadavia",
+     "aliases": []
+    },
+    {
+     "name": "Río Gallegos",
+     "aliases": [
+      "Rio Gallegos"
+     ]
+    },
+    {
+     "name": "Esquel",
+     "aliases": []
+    },
+    {
+     "name": "Santiago del Estero",
+     "aliases": []
+    },
+    {
+     "name": "La Rioja",
+     "aliases": []
+    },
+    {
+     "name": "Catamarca",
+     "aliases": []
+    },
+    {
+     "name": "Goiânia",
+     "aliases": [
+      "Goiania"
+     ]
+    },
+    {
+     "name": "Campinas",
+     "aliases": []
+    },
+    {
+     "name": "Santos",
+     "aliases": []
+    },
+    {
+     "name": "Guarulhos",
+     "aliases": []
+    },
+    {
+     "name": "Niterói",
+     "aliases": [
+      "Niteroi"
+     ]
+    },
+    {
+     "name": "Petrópolis",
+     "aliases": [
+      "Petropolis"
+     ]
+    },
+    {
+     "name": "Paraty",
+     "aliases": [
+      "Parati"
+     ]
+    },
+    {
+     "name": "Búzios",
+     "aliases": [
+      "Buzios"
+     ]
+    },
+    {
+     "name": "Ouro Preto",
+     "aliases": []
+    },
+    {
+     "name": "Salvador da Bahia",
+     "aliases": []
+    },
+    {
+     "name": "Natal",
+     "aliases": []
+    },
+    {
+     "name": "João Pessoa",
+     "aliases": [
+      "Joao Pessoa"
+     ]
+    },
+    {
+     "name": "Maceió",
+     "aliases": [
+      "Maceio"
+     ]
+    },
+    {
+     "name": "Aracaju",
+     "aliases": []
+    },
+    {
+     "name": "São Luís",
+     "aliases": [
+      "Sao Luis"
+     ]
+    },
+    {
+     "name": "Teresina",
+     "aliases": []
+    },
+    {
+     "name": "Olinda",
+     "aliases": []
+    },
+    {
+     "name": "Vitória",
+     "aliases": [
+      "Vitoria"
+     ]
+    },
+    {
+     "name": "Londrina",
+     "aliases": []
+    },
+    {
+     "name": "Maringá",
+     "aliases": [
+      "Maringa"
+     ]
+    },
+    {
+     "name": "Foz do Iguaçu",
+     "aliases": [
+      "Foz do Iguacu"
+     ]
+    },
+    {
+     "name": "Joinville",
+     "aliases": []
+    },
+    {
+     "name": "Blumenau",
+     "aliases": []
+    },
+    {
+     "name": "Caxias do Sul",
+     "aliases": []
+    },
+    {
+     "name": "Pelotas",
+     "aliases": []
+    },
+    {
+     "name": "Campo Grande",
+     "aliases": []
+    },
+    {
+     "name": "Cuiabá",
+     "aliases": [
+      "Cuiaba"
+     ]
+    },
+    {
+     "name": "Porto Velho",
+     "aliases": []
+    },
+    {
+     "name": "Rio Branco",
+     "aliases": []
+    },
+    {
+     "name": "Macapá",
+     "aliases": [
+      "Macapa"
+     ]
+    },
+    {
+     "name": "Boa Vista",
+     "aliases": []
+    },
+    {
+     "name": "Palmas",
+     "aliases": []
+    },
+    {
+     "name": "Santarém",
+     "aliases": [
+      "Santarem"
+     ]
+    },
+    {
+     "name": "Bonito",
+     "aliases": []
+    },
+    {
+     "name": "Gramado",
+     "aliases": []
+    },
+    {
+     "name": "Uberlândia",
+     "aliases": [
+      "Uberlandia"
+     ]
+    },
+    {
+     "name": "Juiz de Fora",
+     "aliases": []
+    },
+    {
+     "name": "Sorocaba",
+     "aliases": []
+    },
+    {
+     "name": "Ribeirão Preto",
+     "aliases": [
+      "Ribeirao Preto"
+     ]
+    },
+    {
+     "name": "São José dos Campos",
+     "aliases": [
+      "Sao Jose dos Campos"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Name a type of shark, ray, whale, dolphin or seal",
+   "category": "Animals",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Great White Shark",
+      "aliases": [
+       "Great White",
+       "White Shark"
+      ]
+     },
+     {
+      "name": "Hammerhead Shark",
+      "aliases": [
+       "Hammerhead"
+      ]
+     },
+     {
+      "name": "Blue Whale",
+      "aliases": []
+     },
+     {
+      "name": "Orca",
+      "aliases": [
+       "Killer Whale"
+      ]
+     },
+     {
+      "name": "Bottlenose Dolphin",
+      "aliases": [
+       "Bottlenose"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Tiger Shark",
+      "aliases": []
+     },
+     {
+      "name": "Bull Shark",
+      "aliases": []
+     },
+     {
+      "name": "Whale Shark",
+      "aliases": []
+     },
+     {
+      "name": "Humpback Whale",
+      "aliases": [
+       "Humpback"
+      ]
+     },
+     {
+      "name": "Manta Ray",
+      "aliases": [
+       "Manta"
+      ]
+     },
+     {
+      "name": "Stingray",
+      "aliases": [
+       "Sting Ray"
+      ]
+     },
+     {
+      "name": "Sperm Whale",
+      "aliases": []
+     },
+     {
+      "name": "Beluga",
+      "aliases": [
+       "Beluga Whale"
+      ]
+     },
+     {
+      "name": "Narwhal",
+      "aliases": []
+     },
+     {
+      "name": "Walrus",
+      "aliases": []
+     },
+     {
+      "name": "Harbor Seal",
+      "aliases": [
+       "Harbour Seal",
+       "Common Seal"
+      ]
+     },
+     {
+      "name": "Grey Seal",
+      "aliases": [
+       "Gray Seal"
+      ]
+     },
+     {
+      "name": "Sea Lion",
+      "aliases": []
+     },
+     {
+      "name": "Basking Shark",
+      "aliases": []
+     },
+     {
+      "name": "Mako Shark",
+      "aliases": [
+       "Mako"
+      ]
+     },
+     {
+      "name": "Nurse Shark",
+      "aliases": []
+     },
+     {
+      "name": "Leopard Seal",
+      "aliases": []
+     },
+     {
+      "name": "Elephant Seal",
+      "aliases": []
+     },
+     {
+      "name": "Fin Whale",
+      "aliases": []
+     },
+     {
+      "name": "Minke Whale",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Lemon Shark",
+      "aliases": []
+     },
+     {
+      "name": "Blacktip Shark",
+      "aliases": [
+       "Blacktip Reef Shark"
+      ]
+     },
+     {
+      "name": "Whitetip Reef Shark",
+      "aliases": [
+       "Whitetip Shark"
+      ]
+     },
+     {
+      "name": "Oceanic Whitetip Shark",
+      "aliases": [
+       "Oceanic Whitetip"
+      ]
+     },
+     {
+      "name": "Thresher Shark",
+      "aliases": [
+       "Thresher"
+      ]
+     },
+     {
+      "name": "Blue Shark",
+      "aliases": []
+     },
+     {
+      "name": "Porbeagle",
+      "aliases": []
+     },
+     {
+      "name": "Greenland Shark",
+      "aliases": []
+     },
+     {
+      "name": "Great Hammerhead",
+      "aliases": []
+     },
+     {
+      "name": "Scalloped Hammerhead",
+      "aliases": []
+     },
+     {
+      "name": "Wobbegong",
+      "aliases": []
+     },
+     {
+      "name": "Zebra Shark",
+      "aliases": []
+     },
+     {
+      "name": "Leopard Shark",
+      "aliases": []
+     },
+     {
+      "name": "Cookiecutter Shark",
+      "aliases": [
+       "Cookie Cutter Shark"
+      ]
+     },
+     {
+      "name": "Frilled Shark",
+      "aliases": []
+     },
+     {
+      "name": "Angel Shark",
+      "aliases": []
+     },
+     {
+      "name": "Dogfish",
+      "aliases": [
+       "Spiny Dogfish"
+      ]
+     },
+     {
+      "name": "Catshark",
+      "aliases": [
+       "Cat Shark"
+      ]
+     },
+     {
+      "name": "Epaulette Shark",
+      "aliases": []
+     },
+     {
+      "name": "Sandbar Shark",
+      "aliases": []
+     },
+     {
+      "name": "Silky Shark",
+      "aliases": []
+     },
+     {
+      "name": "Spinner Shark",
+      "aliases": []
+     },
+     {
+      "name": "Sixgill Shark",
+      "aliases": [
+       "Bluntnose Sixgill Shark"
+      ]
+     },
+     {
+      "name": "Bamboo Shark",
+      "aliases": []
+     },
+     {
+      "name": "Horn Shark",
+      "aliases": []
+     },
+     {
+      "name": "Port Jackson Shark",
+      "aliases": []
+     },
+     {
+      "name": "Carpet Shark",
+      "aliases": []
+     },
+     {
+      "name": "Saw Shark",
+      "aliases": [
+       "Sawshark"
+      ]
+     },
+     {
+      "name": "Megamouth Shark",
+      "aliases": [
+       "Megamouth"
+      ]
+     },
+     {
+      "name": "Eagle Ray",
+      "aliases": [
+       "Spotted Eagle Ray"
+      ]
+     },
+     {
+      "name": "Cownose Ray",
+      "aliases": [
+       "Cow-nosed Ray"
+      ]
+     },
+     {
+      "name": "Electric Ray",
+      "aliases": [
+       "Torpedo Ray"
+      ]
+     },
+     {
+      "name": "Sawfish",
+      "aliases": []
+     },
+     {
+      "name": "Guitarfish",
+      "aliases": []
+     },
+     {
+      "name": "Skate",
+      "aliases": []
+     },
+     {
+      "name": "Thornback Ray",
+      "aliases": [
+       "Thornback"
+      ]
+     },
+     {
+      "name": "Devil Ray",
+      "aliases": [
+       "Mobula"
+      ]
+     },
+     {
+      "name": "Blue-spotted Stingray",
+      "aliases": [
+       "Bluespotted Ribbontail Ray"
+      ]
+     },
+     {
+      "name": "Southern Stingray",
+      "aliases": []
+     },
+     {
+      "name": "Round Stingray",
+      "aliases": []
+     },
+     {
+      "name": "Gray Whale",
+      "aliases": [
+       "Grey Whale"
+      ]
+     },
+     {
+      "name": "Right Whale",
+      "aliases": [
+       "North Atlantic Right Whale"
+      ]
+     },
+     {
+      "name": "Bowhead Whale",
+      "aliases": [
+       "Bowhead"
+      ]
+     },
+     {
+      "name": "Sei Whale",
+      "aliases": []
+     },
+     {
+      "name": "Bryde's Whale",
+      "aliases": [
+       "Brydes Whale"
+      ]
+     },
+     {
+      "name": "Pilot Whale",
+      "aliases": []
+     },
+     {
+      "name": "Pygmy Sperm Whale",
+      "aliases": []
+     },
+     {
+      "name": "Beaked Whale",
+      "aliases": []
+     },
+     {
+      "name": "Cuvier's Beaked Whale",
+      "aliases": [
+       "Goose-beaked Whale"
+      ]
+     },
+     {
+      "name": "Bottlenose Whale",
+      "aliases": []
+     },
+     {
+      "name": "False Killer Whale",
+      "aliases": []
+     },
+     {
+      "name": "Melon-headed Whale",
+      "aliases": []
+     },
+     {
+      "name": "Common Dolphin",
+      "aliases": []
+     },
+     {
+      "name": "Spinner Dolphin",
+      "aliases": []
+     },
+     {
+      "name": "Spotted Dolphin",
+      "aliases": [
+       "Atlantic Spotted Dolphin"
+      ]
+     },
+     {
+      "name": "Striped Dolphin",
+      "aliases": []
+     },
+     {
+      "name": "Dusky Dolphin",
+      "aliases": []
+     },
+     {
+      "name": "Risso's Dolphin",
+      "aliases": [
+       "Rissos Dolphin"
+      ]
+     },
+     {
+      "name": "Amazon River Dolphin",
+      "aliases": [
+       "Boto",
+       "Pink River Dolphin"
+      ]
+     },
+     {
+      "name": "Irrawaddy Dolphin",
+      "aliases": []
+     },
+     {
+      "name": "Hector's Dolphin",
+      "aliases": []
+     },
+     {
+      "name": "Maui Dolphin",
+      "aliases": []
+     },
+     {
+      "name": "Commerson's Dolphin",
+      "aliases": []
+     },
+     {
+      "name": "Harbour Porpoise",
+      "aliases": [
+       "Harbor Porpoise"
+      ]
+     },
+     {
+      "name": "Dall's Porpoise",
+      "aliases": [
+       "Dalls Porpoise"
+      ]
+     },
+     {
+      "name": "Vaquita",
+      "aliases": []
+     },
+     {
+      "name": "Fur Seal",
+      "aliases": []
+     },
+     {
+      "name": "Harp Seal",
+      "aliases": []
+     },
+     {
+      "name": "Hooded Seal",
+      "aliases": []
+     },
+     {
+      "name": "Ringed Seal",
+      "aliases": []
+     },
+     {
+      "name": "Bearded Seal",
+      "aliases": []
+     },
+     {
+      "name": "Monk Seal",
+      "aliases": [
+       "Hawaiian Monk Seal"
+      ]
+     },
+     {
+      "name": "Weddell Seal",
+      "aliases": []
+     },
+     {
+      "name": "Crabeater Seal",
+      "aliases": []
+     },
+     {
+      "name": "Ross Seal",
+      "aliases": []
+     },
+     {
+      "name": "Ribbon Seal",
+      "aliases": []
+     },
+     {
+      "name": "Spotted Seal",
+      "aliases": [
+       "Largha Seal"
+      ]
+     },
+     {
+      "name": "Baikal Seal",
+      "aliases": [
+       "Nerpa"
+      ]
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Megalodon",
+      "aliases": []
+     },
+     {
+      "name": "Loch Ness Seal",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Goblin Shark",
+     "aliases": []
+    },
+    "pearlBlurb": "The goblin shark's jaw can shoot forward out of its face to snatch prey.",
+    "validityRule": "Any recognised species or common type of shark, ray, skate, whale, dolphin, porpoise or seal."
+   },
+   "deepCuts": [
+    {
+     "name": "Galápagos Shark",
+     "aliases": [
+      "Galapagos Shark"
+     ]
+    },
+    {
+     "name": "Caribbean Reef Shark",
+     "aliases": []
+    },
+    {
+     "name": "Grey Reef Shark",
+     "aliases": [
+      "Gray Reef Shark"
+     ]
+    },
+    {
+     "name": "Blacknose Shark",
+     "aliases": []
+    },
+    {
+     "name": "Dusky Shark",
+     "aliases": []
+    },
+    {
+     "name": "Bignose Shark",
+     "aliases": []
+    },
+    {
+     "name": "Sand Tiger Shark",
+     "aliases": [
+      "Grey Nurse Shark",
+      "Ragged-tooth Shark"
+     ]
+    },
+    {
+     "name": "Smalltooth Sand Tiger",
+     "aliases": []
+    },
+    {
+     "name": "Crocodile Shark",
+     "aliases": []
+    },
+    {
+     "name": "Bigeye Thresher Shark",
+     "aliases": [
+      "Bigeye Thresher"
+     ]
+    },
+    {
+     "name": "Pelagic Thresher Shark",
+     "aliases": [
+      "Pelagic Thresher"
+     ]
+    },
+    {
+     "name": "Shortfin Mako",
+     "aliases": [
+      "Shortfin Mako Shark"
+     ]
+    },
+    {
+     "name": "Longfin Mako",
+     "aliases": []
+    },
+    {
+     "name": "Salmon Shark",
+     "aliases": []
+    },
+    {
+     "name": "Sleeper Shark",
+     "aliases": [
+      "Pacific Sleeper Shark"
+     ]
+    },
+    {
+     "name": "Kitefin Shark",
+     "aliases": []
+    },
+    {
+     "name": "Gulper Shark",
+     "aliases": []
+    },
+    {
+     "name": "Lantern Shark",
+     "aliases": []
+    },
+    {
+     "name": "Velvet Belly Lanternshark",
+     "aliases": [
+      "Velvet Belly"
+     ]
+    },
+    {
+     "name": "Blackbelly Lanternshark",
+     "aliases": []
+    },
+    {
+     "name": "Pygmy Shark",
+     "aliases": []
+    },
+    {
+     "name": "Smalleye Pygmy Shark",
+     "aliases": []
+    },
+    {
+     "name": "Dwarf Lanternshark",
+     "aliases": []
+    },
+    {
+     "name": "Prickly Shark",
+     "aliases": []
+    },
+    {
+     "name": "Bramble Shark",
+     "aliases": []
+    },
+    {
+     "name": "Rough Shark",
+     "aliases": []
+    },
+    {
+     "name": "Sicklefin Lemon Shark",
+     "aliases": []
+    },
+    {
+     "name": "Tope Shark",
+     "aliases": [
+      "Tope"
+     ]
+    },
+    {
+     "name": "Smooth-hound",
+     "aliases": [
+      "Smoothhound"
+     ]
+    },
+    {
+     "name": "Starry Smooth-hound",
+     "aliases": []
+    },
+    {
+     "name": "Gummy Shark",
+     "aliases": []
+    },
+    {
+     "name": "School Shark",
+     "aliases": []
+    },
+    {
+     "name": "Whiskery Shark",
+     "aliases": []
+    },
+    {
+     "name": "Bronze Whaler",
+     "aliases": [
+      "Copper Shark"
+     ]
+    },
+    {
+     "name": "Dusky Whaler",
+     "aliases": []
+    },
+    {
+     "name": "Finetooth Shark",
+     "aliases": []
+    },
+    {
+     "name": "Atlantic Sharpnose Shark",
+     "aliases": [
+      "Sharpnose Shark"
+     ]
+    },
+    {
+     "name": "Bonnethead Shark",
+     "aliases": [
+      "Bonnethead"
+     ]
+    },
+    {
+     "name": "Winghead Shark",
+     "aliases": []
+    },
+    {
+     "name": "Smooth Hammerhead",
+     "aliases": []
+    },
+    {
+     "name": "Smalleye Hammerhead",
+     "aliases": []
+    },
+    {
+     "name": "Scoophead",
+     "aliases": []
+    },
+    {
+     "name": "Whitetip Weasel Shark",
+     "aliases": []
+    },
+    {
+     "name": "Hardnose Shark",
+     "aliases": []
+    },
+    {
+     "name": "Tawny Nurse Shark",
+     "aliases": []
+    },
+    {
+     "name": "Short-tail Nurse Shark",
+     "aliases": []
+    },
+    {
+     "name": "Longtail Carpet Shark",
+     "aliases": []
+    },
+    {
+     "name": "Blind Shark",
+     "aliases": []
+    },
+    {
+     "name": "Ornate Wobbegong",
+     "aliases": []
+    },
+    {
+     "name": "Tasselled Wobbegong",
+     "aliases": [
+      "Tasseled Wobbegong"
+     ]
+    },
+    {
+     "name": "Spotted Wobbegong",
+     "aliases": []
+    },
+    {
+     "name": "Collared Carpet Shark",
+     "aliases": []
+    },
+    {
+     "name": "Brownbanded Bamboo Shark",
+     "aliases": []
+    },
+    {
+     "name": "Whitespotted Bamboo Shark",
+     "aliases": []
+    },
+    {
+     "name": "Draughtsboard Shark",
+     "aliases": [
+      "Draughtsboard"
+     ]
+    },
+    {
+     "name": "Swell Shark",
+     "aliases": []
+    },
+    {
+     "name": "Coral Catshark",
+     "aliases": []
+    },
+    {
+     "name": "Small-spotted Catshark",
+     "aliases": [
+      "Lesser Spotted Dogfish",
+      "Dogfish Small-spotted"
+     ]
+    },
+    {
+     "name": "Nursehound",
+     "aliases": [
+      "Greater Spotted Dogfish"
+     ]
+    },
+    {
+     "name": "Blackmouth Catshark",
+     "aliases": []
+    },
+    {
+     "name": "Cloudy Catshark",
+     "aliases": []
+    },
+    {
+     "name": "Filetail Catshark",
+     "aliases": []
+    },
+    {
+     "name": "Tiger Catshark",
+     "aliases": []
+    },
+    {
+     "name": "Banded Wobbegong",
+     "aliases": []
+    },
+    {
+     "name": "Zebra Bullhead Shark",
+     "aliases": []
+    },
+    {
+     "name": "Crested Bullhead Shark",
+     "aliases": []
+    },
+    {
+     "name": "Mexican Hornshark",
+     "aliases": []
+    },
+    {
+     "name": "Great Lanternshark",
+     "aliases": []
+    },
+    {
+     "name": "Cuban Dogfish",
+     "aliases": []
+    },
+    {
+     "name": "Longnose Spiny Dogfish",
+     "aliases": []
+    },
+    {
+     "name": "Piked Dogfish",
+     "aliases": []
+    },
+    {
+     "name": "Shortspine Spurdog",
+     "aliases": [
+      "Spurdog"
+     ]
+    },
+    {
+     "name": "Rabbitfish",
+     "aliases": [
+      "Ratfish"
+     ]
+    },
+    {
+     "name": "Chimaera",
+     "aliases": [
+      "Ghost Shark",
+      "Elephant Fish"
+     ]
+    },
+    {
+     "name": "Elephantfish",
+     "aliases": []
+    },
+    {
+     "name": "Spotted Ratfish",
+     "aliases": []
+    },
+    {
+     "name": "Bat Ray",
+     "aliases": []
+    },
+    {
+     "name": "Giant Manta Ray",
+     "aliases": [
+      "Giant Oceanic Manta"
+     ]
+    },
+    {
+     "name": "Reef Manta Ray",
+     "aliases": []
+    },
+    {
+     "name": "Spinetail Devil Ray",
+     "aliases": [
+      "Spinetail Mobula"
+     ]
+    },
+    {
+     "name": "Munk's Devil Ray",
+     "aliases": [
+      "Munks Devil Ray"
+     ]
+    },
+    {
+     "name": "Chilean Devil Ray",
+     "aliases": []
+    },
+    {
+     "name": "Smoothtail Mobula",
+     "aliases": []
+    },
+    {
+     "name": "Bullray",
+     "aliases": [
+      "Bull Ray"
+     ]
+    },
+    {
+     "name": "Australian Cownose Ray",
+     "aliases": []
+    },
+    {
+     "name": "Pacific Cownose Ray",
+     "aliases": []
+    },
+    {
+     "name": "Golden Cownose Ray",
+     "aliases": []
+    },
+    {
+     "name": "Whiptail Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Giant Freshwater Stingray",
+     "aliases": [
+      "Giant Freshwater Whipray"
+     ]
+    },
+    {
+     "name": "Porcupine Ray",
+     "aliases": []
+    },
+    {
+     "name": "Ocellate River Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Marbled Freshwater Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Blackspotted Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Thorntail Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Roughtail Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Pelagic Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Diamond Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Yellow Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Cortez Round Ray",
+     "aliases": []
+    },
+    {
+     "name": "Smooth Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Cowtail Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Blue-spotted Maskray",
+     "aliases": [
+      "Bluespotted Maskray"
+     ]
+    },
+    {
+     "name": "Coachwhip Ray",
+     "aliases": []
+    },
+    {
+     "name": "Painted Maskray",
+     "aliases": []
+    },
+    {
+     "name": "Kuhl's Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Brown Stingray",
+     "aliases": []
+    },
+    {
+     "name": "Shorttail Electric Ray",
+     "aliases": []
+    },
+    {
+     "name": "Pacific Electric Ray",
+     "aliases": []
+    },
+    {
+     "name": "Atlantic Torpedo",
+     "aliases": []
+    },
+    {
+     "name": "Marbled Electric Ray",
+     "aliases": []
+    },
+    {
+     "name": "Lesser Electric Ray",
+     "aliases": []
+    },
+    {
+     "name": "Numbfish",
+     "aliases": []
+    },
+    {
+     "name": "Blind Electric Ray",
+     "aliases": []
+    },
+    {
+     "name": "Largetooth Sawfish",
+     "aliases": []
+    },
+    {
+     "name": "Smalltooth Sawfish",
+     "aliases": []
+    },
+    {
+     "name": "Dwarf Sawfish",
+     "aliases": []
+    },
+    {
+     "name": "Green Sawfish",
+     "aliases": [
+      "Narrowsnout Sawfish"
+     ]
+    },
+    {
+     "name": "Longcomb Sawfish",
+     "aliases": []
+    },
+    {
+     "name": "Giant Guitarfish",
+     "aliases": []
+    },
+    {
+     "name": "Shovelnose Guitarfish",
+     "aliases": []
+    },
+    {
+     "name": "Blackchin Guitarfish",
+     "aliases": []
+    },
+    {
+     "name": "Common Guitarfish",
+     "aliases": [
+      "Violin Ray"
+     ]
+    },
+    {
+     "name": "Bowmouth Guitarfish",
+     "aliases": [
+      "Shark Ray"
+     ]
+    },
+    {
+     "name": "Banded Guitarfish",
+     "aliases": []
+    },
+    {
+     "name": "Atlantic Guitarfish",
+     "aliases": []
+    },
+    {
+     "name": "Common Skate",
+     "aliases": []
+    },
+    {
+     "name": "Flapper Skate",
+     "aliases": []
+    },
+    {
+     "name": "Blue Skate",
+     "aliases": []
+    },
+    {
+     "name": "Longnose Skate",
+     "aliases": []
+    },
+    {
+     "name": "Big Skate",
+     "aliases": []
+    },
+    {
+     "name": "Barndoor Skate",
+     "aliases": []
+    },
+    {
+     "name": "Little Skate",
+     "aliases": []
+    },
+    {
+     "name": "Winter Skate",
+     "aliases": []
+    },
+    {
+     "name": "Clearnose Skate",
+     "aliases": []
+    },
+    {
+     "name": "Starry Ray",
+     "aliases": [
+      "Starry Skate"
+     ]
+    },
+    {
+     "name": "Cuckoo Ray",
+     "aliases": []
+    },
+    {
+     "name": "Blonde Ray",
+     "aliases": []
+    },
+    {
+     "name": "Spotted Ray",
+     "aliases": []
+    },
+    {
+     "name": "Undulate Ray",
+     "aliases": []
+    },
+    {
+     "name": "Small-eyed Ray",
+     "aliases": []
+    },
+    {
+     "name": "Painted Ray",
+     "aliases": []
+    },
+    {
+     "name": "Shagreen Ray",
+     "aliases": []
+    },
+    {
+     "name": "Sandy Ray",
+     "aliases": []
+    },
+    {
+     "name": "Mottled Skate",
+     "aliases": []
+    },
+    {
+     "name": "Smooth Skate",
+     "aliases": []
+    },
+    {
+     "name": "Spinytail Skate",
+     "aliases": []
+    },
+    {
+     "name": "Roughtail Skate",
+     "aliases": []
+    },
+    {
+     "name": "Longnose Eagle Ray",
+     "aliases": []
+    },
+    {
+     "name": "Ocellated Eagle Ray",
+     "aliases": []
+    },
+    {
+     "name": "White-spotted Eagle Ray",
+     "aliases": []
+    },
+    {
+     "name": "Pantropical Spotted Dolphin",
+     "aliases": [
+      "Pantropical Dolphin"
+     ]
+    },
+    {
+     "name": "Clymene Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Fraser's Dolphin",
+     "aliases": [
+      "Frasers Dolphin"
+     ]
+    },
+    {
+     "name": "Rough-toothed Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "White-beaked Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Atlantic White-sided Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Pacific White-sided Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Peale's Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Hourglass Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Southern Right Whale Dolphin",
+     "aliases": [
+      "Right Whale Dolphin"
+     ]
+    },
+    {
+     "name": "Northern Right Whale Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Heaviside's Dolphin",
+     "aliases": [
+      "Haviside's Dolphin"
+     ]
+    },
+    {
+     "name": "Chilean Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Burrunan Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Australian Humpback Dolphin",
+     "aliases": [
+      "Humpback Dolphin"
+     ]
+    },
+    {
+     "name": "Indo-Pacific Humpback Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Atlantic Humpback Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Tucuxi",
+     "aliases": []
+    },
+    {
+     "name": "Guiana Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Indo-Pacific Bottlenose Dolphin",
+     "aliases": []
+    },
+    {
+     "name": "Australian Snubfin Dolphin",
+     "aliases": [
+      "Snubfin Dolphin"
+     ]
+    },
+    {
+     "name": "Franciscana",
+     "aliases": [
+      "La Plata Dolphin"
+     ]
+    },
+    {
+     "name": "Ganges River Dolphin",
+     "aliases": [
+      "Susu",
+      "Ganges Dolphin"
+     ]
+    },
+    {
+     "name": "Indus River Dolphin",
+     "aliases": [
+      "Bhulan"
+     ]
+    },
+    {
+     "name": "Yangtze River Dolphin",
+     "aliases": [
+      "Baiji"
+     ]
+    },
+    {
+     "name": "Finless Porpoise",
+     "aliases": []
+    },
+    {
+     "name": "Burmeister's Porpoise",
+     "aliases": []
+    },
+    {
+     "name": "Spectacled Porpoise",
+     "aliases": []
+    },
+    {
+     "name": "Pygmy Right Whale",
+     "aliases": []
+    },
+    {
+     "name": "Omura's Whale",
+     "aliases": [
+      "Omuras Whale"
+     ]
+    },
+    {
+     "name": "Rice's Whale",
+     "aliases": [
+      "Gulf of Mexico Whale"
+     ]
+    },
+    {
+     "name": "Eden's Whale",
+     "aliases": [
+      "Edens Whale"
+     ]
+    },
+    {
+     "name": "Pygmy Killer Whale",
+     "aliases": []
+    },
+    {
+     "name": "Long-finned Pilot Whale",
+     "aliases": []
+    },
+    {
+     "name": "Short-finned Pilot Whale",
+     "aliases": []
+    },
+    {
+     "name": "Dwarf Sperm Whale",
+     "aliases": []
+    },
+    {
+     "name": "Baird's Beaked Whale",
+     "aliases": [
+      "Bairds Beaked Whale"
+     ]
+    },
+    {
+     "name": "Arnoux's Beaked Whale",
+     "aliases": []
+    },
+    {
+     "name": "Sowerby's Beaked Whale",
+     "aliases": []
+    },
+    {
+     "name": "Blainville's Beaked Whale",
+     "aliases": []
+    },
+    {
+     "name": "Gervais' Beaked Whale",
+     "aliases": []
+    },
+    {
+     "name": "Northern Bottlenose Whale",
+     "aliases": []
+    },
+    {
+     "name": "Southern Bottlenose Whale",
+     "aliases": []
+    },
+    {
+     "name": "Longman's Beaked Whale",
+     "aliases": [
+      "Indo-Pacific Beaked Whale"
+     ]
+    },
+    {
+     "name": "Shepherd's Beaked Whale",
+     "aliases": []
+    },
+    {
+     "name": "Hubbs' Beaked Whale",
+     "aliases": []
+    },
+    {
+     "name": "Stejneger's Beaked Whale",
+     "aliases": []
+    },
+    {
+     "name": "Northern Fur Seal",
+     "aliases": []
+    },
+    {
+     "name": "Antarctic Fur Seal",
+     "aliases": []
+    },
+    {
+     "name": "Galápagos Fur Seal",
+     "aliases": [
+      "Galapagos Fur Seal"
+     ]
+    },
+    {
+     "name": "South American Fur Seal",
+     "aliases": []
+    },
+    {
+     "name": "New Zealand Fur Seal",
+     "aliases": []
+    },
+    {
+     "name": "Cape Fur Seal",
+     "aliases": []
+    },
+    {
+     "name": "Guadalupe Fur Seal",
+     "aliases": []
+    },
+    {
+     "name": "Steller Sea Lion",
+     "aliases": [
+      "Northern Sea Lion"
+     ]
+    },
+    {
+     "name": "California Sea Lion",
+     "aliases": []
+    },
+    {
+     "name": "Australian Sea Lion",
+     "aliases": []
+    },
+    {
+     "name": "New Zealand Sea Lion",
+     "aliases": [
+      "Hooker's Sea Lion"
+     ]
+    },
+    {
+     "name": "South American Sea Lion",
+     "aliases": [
+      "Southern Sea Lion"
+     ]
+    },
+    {
+     "name": "Galápagos Sea Lion",
+     "aliases": [
+      "Galapagos Sea Lion"
+     ]
+    },
+    {
+     "name": "Southern Elephant Seal",
+     "aliases": []
+    },
+    {
+     "name": "Northern Elephant Seal",
+     "aliases": []
+    },
+    {
+     "name": "Mediterranean Monk Seal",
+     "aliases": []
+    },
+    {
+     "name": "Caribbean Monk Seal",
+     "aliases": []
+    },
+    {
+     "name": "Caspian Seal",
+     "aliases": []
+    },
+    {
+     "name": "Saimaa Ringed Seal",
+     "aliases": [
+      "Saimaa Seal"
+     ]
+    },
+    {
+     "name": "Atlantic Walrus",
+     "aliases": []
+    },
+    {
+     "name": "Pacific Walrus",
+     "aliases": []
+    },
+    {
+     "name": "Ladoga Ringed Seal",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name an anime or manga series",
+   "category": "Arts",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Naruto",
+      "aliases": []
+     },
+     {
+      "name": "One Piece",
+      "aliases": []
+     },
+     {
+      "name": "Dragon Ball",
+      "aliases": [
+       "Dragon Ball Z",
+       "Dragonball"
+      ]
+     },
+     {
+      "name": "Pokémon",
+      "aliases": [
+       "Pokemon"
+      ]
+     },
+     {
+      "name": "Attack on Titan",
+      "aliases": [
+       "Shingeki no Kyojin"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Death Note",
+      "aliases": []
+     },
+     {
+      "name": "My Hero Academia",
+      "aliases": [
+       "Boku no Hero Academia"
+      ]
+     },
+     {
+      "name": "Demon Slayer",
+      "aliases": [
+       "Kimetsu no Yaiba"
+      ]
+     },
+     {
+      "name": "Bleach",
+      "aliases": []
+     },
+     {
+      "name": "Fullmetal Alchemist",
+      "aliases": [
+       "Fullmetal Alchemist Brotherhood"
+      ]
+     },
+     {
+      "name": "Sailor Moon",
+      "aliases": [
+       "Pretty Guardian Sailor Moon"
+      ]
+     },
+     {
+      "name": "Spirited Away",
+      "aliases": []
+     },
+     {
+      "name": "One-Punch Man",
+      "aliases": [
+       "One Punch Man"
+      ]
+     },
+     {
+      "name": "Tokyo Ghoul",
+      "aliases": []
+     },
+     {
+      "name": "Cowboy Bebop",
+      "aliases": []
+     },
+     {
+      "name": "Neon Genesis Evangelion",
+      "aliases": [
+       "Evangelion"
+      ]
+     },
+     {
+      "name": "Hunter x Hunter",
+      "aliases": [
+       "Hunter × Hunter"
+      ]
+     },
+     {
+      "name": "Jujutsu Kaisen",
+      "aliases": []
+     },
+     {
+      "name": "Sword Art Online",
+      "aliases": []
+     },
+     {
+      "name": "Fairy Tail",
+      "aliases": []
+     },
+     {
+      "name": "Doraemon",
+      "aliases": []
+     },
+     {
+      "name": "Akira",
+      "aliases": []
+     },
+     {
+      "name": "Yu-Gi-Oh!",
+      "aliases": [
+       "Yu-Gi-Oh",
+       "Yugioh"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "Black Clover",
+      "aliases": []
+     },
+     {
+      "name": "Fire Force",
+      "aliases": [
+       "Enen no Shouboutai"
+      ]
+     },
+     {
+      "name": "Soul Eater",
+      "aliases": []
+     },
+     {
+      "name": "Fruits Basket",
+      "aliases": []
+     },
+     {
+      "name": "Ouran High School Host Club",
+      "aliases": [
+       "Ouran Koukou Host Club"
+      ]
+     },
+     {
+      "name": "Cardcaptor Sakura",
+      "aliases": []
+     },
+     {
+      "name": "Inuyasha",
+      "aliases": []
+     },
+     {
+      "name": "Ranma 1/2",
+      "aliases": [
+       "Ranma ½"
+      ]
+     },
+     {
+      "name": "Rurouni Kenshin",
+      "aliases": [
+       "Samurai X"
+      ]
+     },
+     {
+      "name": "Yu Yu Hakusho",
+      "aliases": []
+     },
+     {
+      "name": "Slam Dunk",
+      "aliases": []
+     },
+     {
+      "name": "Haikyuu!!",
+      "aliases": [
+       "Haikyu!!",
+       "Haikyu"
+      ]
+     },
+     {
+      "name": "Kuroko's Basketball",
+      "aliases": [
+       "Kuroko no Basket"
+      ]
+     },
+     {
+      "name": "Initial D",
+      "aliases": []
+     },
+     {
+      "name": "Berserk",
+      "aliases": []
+     },
+     {
+      "name": "Vinland Saga",
+      "aliases": []
+     },
+     {
+      "name": "Trigun",
+      "aliases": []
+     },
+     {
+      "name": "Gintama",
+      "aliases": []
+     },
+     {
+      "name": "Code Geass",
+      "aliases": []
+     },
+     {
+      "name": "Steins",
+      "aliases": []
+     },
+     {
+      "name": "Gate",
+      "aliases": [
+       "Steins Gate"
+      ]
+     },
+     {
+      "name": "Psycho-Pass",
+      "aliases": [
+       "Psycho Pass"
+      ]
+     },
+     {
+      "name": "Ghost in the Shell",
+      "aliases": []
+     },
+     {
+      "name": "Princess Mononoke",
+      "aliases": []
+     },
+     {
+      "name": "My Neighbor Totoro",
+      "aliases": [
+       "My Neighbour Totoro",
+       "Tonari no Totoro"
+      ]
+     },
+     {
+      "name": "Howl's Moving Castle",
+      "aliases": []
+     },
+     {
+      "name": "Kiki's Delivery Service",
+      "aliases": []
+     },
+     {
+      "name": "Your Name",
+      "aliases": [
+       "Kimi no Na wa"
+      ]
+     },
+     {
+      "name": "Weathering with You",
+      "aliases": []
+     },
+     {
+      "name": "A Silent Voice",
+      "aliases": [
+       "Koe no Katachi"
+      ]
+     },
+     {
+      "name": "Grave of the Fireflies",
+      "aliases": []
+     },
+     {
+      "name": "Ponyo",
+      "aliases": []
+     },
+     {
+      "name": "Nausicaä of the Valley of the Wind",
+      "aliases": [
+       "Nausicaa"
+      ]
+     },
+     {
+      "name": "Castle in the Sky",
+      "aliases": [
+       "Laputa"
+      ]
+     },
+     {
+      "name": "Spy x Family",
+      "aliases": [
+       "Spy × Family"
+      ]
+     },
+     {
+      "name": "Chainsaw Man",
+      "aliases": []
+     },
+     {
+      "name": "Mob Psycho 100",
+      "aliases": []
+     },
+     {
+      "name": "Dr. Stone",
+      "aliases": [
+       "Dr Stone"
+      ]
+     },
+     {
+      "name": "The Promised Neverland",
+      "aliases": [
+       "Yakusoku no Neverland"
+      ]
+     },
+     {
+      "name": "Blue Exorcist",
+      "aliases": [
+       "Ao no Exorcist"
+      ]
+     },
+     {
+      "name": "Assassination Classroom",
+      "aliases": [
+       "Ansatsu Kyoushitsu"
+      ]
+     },
+     {
+      "name": "Toradora!",
+      "aliases": [
+       "Toradora"
+      ]
+     },
+     {
+      "name": "Clannad",
+      "aliases": []
+     },
+     {
+      "name": "Angel Beats!",
+      "aliases": [
+       "Angel Beats"
+      ]
+     },
+     {
+      "name": "Your Lie in April",
+      "aliases": [
+       "Shigatsu wa Kimi no Uso"
+      ]
+     },
+     {
+      "name": "Violet Evergarden",
+      "aliases": []
+     },
+     {
+      "name": "Re:Zero",
+      "aliases": [
+       "Re Zero",
+       "Re:Zero − Starting Life in Another World"
+      ]
+     },
+     {
+      "name": "Konosuba",
+      "aliases": [
+       "KonoSuba"
+      ]
+     },
+     {
+      "name": "Overlord",
+      "aliases": []
+     },
+     {
+      "name": "That Time I Got Reincarnated as a Slime",
+      "aliases": [
+       "Tensei Shitara Slime Datta Ken",
+       "Slime"
+      ]
+     },
+     {
+      "name": "Mushoku Tensei",
+      "aliases": []
+     },
+     {
+      "name": "Made in Abyss",
+      "aliases": []
+     },
+     {
+      "name": "Dororo",
+      "aliases": []
+     },
+     {
+      "name": "Fate/Zero",
+      "aliases": [
+       "Fate Zero"
+      ]
+     },
+     {
+      "name": "Fate/stay night",
+      "aliases": [
+       "Fate Stay Night"
+      ]
+     },
+     {
+      "name": "Cyberpunk Edgerunners",
+      "aliases": []
+     },
+     {
+      "name": "Lupin III",
+      "aliases": [
+       "Lupin the Third"
+      ]
+     },
+     {
+      "name": "Speed Racer",
+      "aliases": [
+       "Mach GoGoGo"
+      ]
+     },
+     {
+      "name": "Astro Boy",
+      "aliases": [
+       "Tetsuwan Atom"
+      ]
+     },
+     {
+      "name": "Gundam",
+      "aliases": [
+       "Mobile Suit Gundam"
+      ]
+     },
+     {
+      "name": "Macross",
+      "aliases": [
+       "Robotech"
+      ]
+     },
+     {
+      "name": "Voltron",
+      "aliases": []
+     },
+     {
+      "name": "Captain Tsubasa",
+      "aliases": [
+       "Captain Majid",
+       "Flash Kicker"
+      ]
+     },
+     {
+      "name": "Saint Seiya",
+      "aliases": [
+       "Knights of the Zodiac"
+      ]
+     },
+     {
+      "name": "Fist of the North Star",
+      "aliases": [
+       "Hokuto no Ken"
+      ]
+     },
+     {
+      "name": "City Hunter",
+      "aliases": []
+     },
+     {
+      "name": "Great Teacher Onizuka",
+      "aliases": [
+       "GTO"
+      ]
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Digimon",
+      "aliases": []
+     },
+     {
+      "name": "Detective Conan",
+      "aliases": [
+       "Case Closed",
+       "Meitantei Conan"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Mushishi",
+     "aliases": []
+    },
+    "pearlBlurb": "Mushishi follows a wandering healer who studies mysterious life forms called mushi in rural Japan.",
+    "validityRule": "Any anime or manga series, original video animation or anime film."
+   },
+   "deepCuts": [
+    {
+     "name": "Beyblade",
+     "aliases": [
+      "Beyblade Burst"
+     ]
+    },
+    {
+     "name": "Bakugan",
+     "aliases": []
+    },
+    {
+     "name": "Cardfight Vanguard",
+     "aliases": []
+    },
+    {
+     "name": "Duel Masters",
+     "aliases": []
+    },
+    {
+     "name": "Zatch Bell",
+     "aliases": [
+      "Konjiki no Gash Bell"
+     ]
+    },
+    {
+     "name": "Shaman King",
+     "aliases": []
+    },
+    {
+     "name": "Rave Master",
+     "aliases": []
+    },
+    {
+     "name": "D.Gray-man",
+     "aliases": [
+      "D Gray man"
+     ]
+    },
+    {
+     "name": "Katekyo Hitman Reborn!",
+     "aliases": [
+      "Reborn!"
+     ]
+    },
+    {
+     "name": "Nura: Rise of the Yokai Clan",
+     "aliases": [
+      "Nurarihyon no Mago"
+     ]
+    },
+    {
+     "name": "Natsume's Book of Friends",
+     "aliases": [
+      "Natsume Yuujinchou"
+     ]
+    },
+    {
+     "name": "Noragami",
+     "aliases": []
+    },
+    {
+     "name": "Kamisama Kiss",
+     "aliases": [
+      "Kamisama Hajimemashita"
+     ]
+    },
+    {
+     "name": "Bungo Stray Dogs",
+     "aliases": [
+      "Bungou Stray Dogs"
+     ]
+    },
+    {
+     "name": "Blue Lock",
+     "aliases": []
+    },
+    {
+     "name": "Kaiju No. 8",
+     "aliases": [
+      "Kaiju No 8"
+     ]
+    },
+    {
+     "name": "Dandadan",
+     "aliases": []
+    },
+    {
+     "name": "Frieren",
+     "aliases": [
+      "Frieren: Beyond Journey's End",
+      "Sousou no Frieren"
+     ]
+    },
+    {
+     "name": "Solo Leveling",
+     "aliases": []
+    },
+    {
+     "name": "Oshi no Ko",
+     "aliases": [
+      "Oshi no Ko"
+     ]
+    },
+    {
+     "name": "Bocchi the Rock!",
+     "aliases": [
+      "Bocchi the Rock"
+     ]
+    },
+    {
+     "name": "Kaguya-sama: Love Is War",
+     "aliases": [
+      "Kaguya-sama",
+      "Kaguya sama"
+     ]
+    },
+    {
+     "name": "Horimiya",
+     "aliases": []
+    },
+    {
+     "name": "My Dress-Up Darling",
+     "aliases": [
+      "Sono Bisque Doll wa Koi wo Suru"
+     ]
+    },
+    {
+     "name": "Rent-a-Girlfriend",
+     "aliases": [
+      "Kanojo Okarishimasu"
+     ]
+    },
+    {
+     "name": "Quintessential Quintuplets",
+     "aliases": [
+      "Gotoubun no Hanayome"
+     ]
+    },
+    {
+     "name": "Tokyo Revengers",
+     "aliases": []
+    },
+    {
+     "name": "Vivy: Fluorite Eye's Song",
+     "aliases": [
+      "Vivy"
+     ]
+    },
+    {
+     "name": "Lycoris Recoil",
+     "aliases": []
+    },
+    {
+     "name": "Hell's Paradise",
+     "aliases": [
+      "Jigokuraku"
+     ]
+    },
+    {
+     "name": "Mashle",
+     "aliases": [
+      "Mashle: Magic and Muscles"
+     ]
+    },
+    {
+     "name": "Sakamoto Days",
+     "aliases": []
+    },
+    {
+     "name": "Wind Breaker",
+     "aliases": []
+    },
+    {
+     "name": "Ranking of Kings",
+     "aliases": [
+      "Ousama Ranking"
+     ]
+    },
+    {
+     "name": "Link Click",
+     "aliases": []
+    },
+    {
+     "name": "Mieruko-chan",
+     "aliases": [
+      "Mieruko chan"
+     ]
+    },
+    {
+     "name": "Dr. Slump",
+     "aliases": [
+      "Dr Slump"
+     ]
+    },
+    {
+     "name": "Dragon Quest: Dai no Daibouken",
+     "aliases": [
+      "Dragon Quest Dai"
+     ]
+    },
+    {
+     "name": "Magic Knight Rayearth",
+     "aliases": [
+      "Rayearth"
+     ]
+    },
+    {
+     "name": "Revolutionary Girl Utena",
+     "aliases": [
+      "Utena"
+     ]
+    },
+    {
+     "name": "Maison Ikkoku",
+     "aliases": []
+    },
+    {
+     "name": "Urusei Yatsura",
+     "aliases": []
+    },
+    {
+     "name": "Kimagure Orange Road",
+     "aliases": []
+    },
+    {
+     "name": "Cat's Eye",
+     "aliases": [
+      "Cats Eye"
+     ]
+    },
+    {
+     "name": "Dirty Pair",
+     "aliases": []
+    },
+    {
+     "name": "Space Battleship Yamato",
+     "aliases": [
+      "Star Blazers"
+     ]
+    },
+    {
+     "name": "Galaxy Express 999",
+     "aliases": []
+    },
+    {
+     "name": "Captain Harlock",
+     "aliases": [
+      "Space Pirate Captain Harlock"
+     ]
+    },
+    {
+     "name": "Devilman",
+     "aliases": [
+      "Devilman Crybaby"
+     ]
+    },
+    {
+     "name": "Mazinger Z",
+     "aliases": []
+    },
+    {
+     "name": "Cutie Honey",
+     "aliases": []
+    },
+    {
+     "name": "Patlabor",
+     "aliases": [
+      "Mobile Police Patlabor"
+     ]
+    },
+    {
+     "name": "Gunbuster",
+     "aliases": []
+    },
+    {
+     "name": "Nadia: The Secret of Blue Water",
+     "aliases": [
+      "Nadia"
+     ]
+    },
+    {
+     "name": "Gurren Lagann",
+     "aliases": [
+      "Tengen Toppa Gurren Lagann"
+     ]
+    },
+    {
+     "name": "FLCL",
+     "aliases": [
+      "Fooly Cooly"
+     ]
+    },
+    {
+     "name": "Kill la Kill",
+     "aliases": []
+    },
+    {
+     "name": "Little Witch Academia",
+     "aliases": []
+    },
+    {
+     "name": "Panty & Stocking with Garterbelt",
+     "aliases": [
+      "Panty and Stocking"
+     ]
+    },
+    {
+     "name": "Darker than Black",
+     "aliases": []
+    },
+    {
+     "name": "Eureka Seven",
+     "aliases": []
+    },
+    {
+     "name": "Samurai Champloo",
+     "aliases": []
+    },
+    {
+     "name": "Texhnolyze",
+     "aliases": []
+    },
+    {
+     "name": "Serial Experiments Lain",
+     "aliases": [
+      "Lain"
+     ]
+    },
+    {
+     "name": "Paranoia Agent",
+     "aliases": []
+    },
+    {
+     "name": "Perfect Blue",
+     "aliases": []
+    },
+    {
+     "name": "Paprika",
+     "aliases": []
+    },
+    {
+     "name": "Millennium Actress",
+     "aliases": []
+    },
+    {
+     "name": "Tokyo Godfathers",
+     "aliases": []
+    },
+    {
+     "name": "Wolf Children",
+     "aliases": [
+      "Ookami Kodomo no Ame to Yuki"
+     ]
+    },
+    {
+     "name": "The Girl Who Leapt Through Time",
+     "aliases": [
+      "Toki wo Kakeru Shoujo"
+     ]
+    },
+    {
+     "name": "Summer Wars",
+     "aliases": []
+    },
+    {
+     "name": "Mirai",
+     "aliases": [
+      "Mirai of the Future"
+     ]
+    },
+    {
+     "name": "Belle",
+     "aliases": [
+      "Ryu to Sobakasu no Hime"
+     ]
+    },
+    {
+     "name": "Suzume",
+     "aliases": [
+      "Suzume no Tojimari"
+     ]
+    },
+    {
+     "name": "The Garden of Words",
+     "aliases": [
+      "Kotonoha no Niwa"
+     ]
+    },
+    {
+     "name": "5 Centimeters per Second",
+     "aliases": [
+      "Byousoku 5 Centimeter"
+     ]
+    },
+    {
+     "name": "The Boy and the Heron",
+     "aliases": [
+      "Kimitachi wa Dou Ikiru ka"
+     ]
+    },
+    {
+     "name": "The Wind Rises",
+     "aliases": [
+      "Kaze Tachinu"
+     ]
+    },
+    {
+     "name": "Porco Rosso",
+     "aliases": [
+      "Kurenai no Buta"
+     ]
+    },
+    {
+     "name": "Pom Poko",
+     "aliases": []
+    },
+    {
+     "name": "Whisper of the Heart",
+     "aliases": [
+      "Mimi wo Sumaseba"
+     ]
+    },
+    {
+     "name": "The Cat Returns",
+     "aliases": [
+      "Neko no Ongaeshi"
+     ]
+    },
+    {
+     "name": "Arrietty",
+     "aliases": [
+      "The Secret World of Arrietty",
+      "Karigurashi no Arrietty"
+     ]
+    },
+    {
+     "name": "Tales from Earthsea",
+     "aliases": [
+      "Gedo Senki"
+     ]
+    },
+    {
+     "name": "From Up on Poppy Hill",
+     "aliases": [
+      "Kokuriko-zaka kara"
+     ]
+    },
+    {
+     "name": "When Marnie Was There",
+     "aliases": [
+      "Omoide no Marnie"
+     ]
+    },
+    {
+     "name": "The Tale of the Princess Kaguya",
+     "aliases": [
+      "Kaguya-hime no Monogatari"
+     ]
+    },
+    {
+     "name": "Only Yesterday",
+     "aliases": [
+      "Omohide Poro Poro"
+     ]
+    },
+    {
+     "name": "Ocean Waves",
+     "aliases": [
+      "Umi ga Kikoeru"
+     ]
+    },
+    {
+     "name": "Earwig and the Witch",
+     "aliases": [
+      "Aya to Majo"
+     ]
+    },
+    {
+     "name": "Nodame Cantabile",
+     "aliases": []
+    },
+    {
+     "name": "Beck",
+     "aliases": []
+    },
+    {
+     "name": "Given",
+     "aliases": []
+    },
+    {
+     "name": "Yuri on Ice",
+     "aliases": [
+      "Yuri!!! on Ice"
+     ]
+    },
+    {
+     "name": "Free!",
+     "aliases": [
+      "Free! Iwatobi Swim Club"
+     ]
+    },
+    {
+     "name": "Ace of Diamond",
+     "aliases": [
+      "Diamond no Ace"
+     ]
+    },
+    {
+     "name": "Prince of Tennis",
+     "aliases": [
+      "Tennis no Ouji-sama"
+     ]
+    },
+    {
+     "name": "Hajime no Ippo",
+     "aliases": [
+      "Fighting Spirit"
+     ]
+    },
+    {
+     "name": "Baki",
+     "aliases": [
+      "Baki the Grappler"
+     ]
+    },
+    {
+     "name": "Kengan Ashura",
+     "aliases": []
+    },
+    {
+     "name": "Ping Pong the Animation",
+     "aliases": [
+      "Ping Pong"
+     ]
+    },
+    {
+     "name": "Hikaru no Go",
+     "aliases": []
+    },
+    {
+     "name": "Chihayafuru",
+     "aliases": []
+    },
+    {
+     "name": "Shokugeki no Soma",
+     "aliases": [
+      "Food Wars!",
+      "Food Wars"
+     ]
+    },
+    {
+     "name": "Oishinbo",
+     "aliases": []
+    },
+    {
+     "name": "Yakitate!! Japan",
+     "aliases": [
+      "Yakitate Japan"
+     ]
+    },
+    {
+     "name": "Space Brothers",
+     "aliases": [
+      "Uchuu Kyoudai"
+     ]
+    },
+    {
+     "name": "Planetes",
+     "aliases": []
+    },
+    {
+     "name": "Aria",
+     "aliases": [
+      "Aria the Animation"
+     ]
+    },
+    {
+     "name": "Yotsuba&!",
+     "aliases": [
+      "Yotsuba",
+      "Yotsubato!"
+     ]
+    },
+    {
+     "name": "Azumanga Daioh",
+     "aliases": []
+    },
+    {
+     "name": "Lucky Star",
+     "aliases": []
+    },
+    {
+     "name": "K-On!",
+     "aliases": [
+      "K-On"
+     ]
+    },
+    {
+     "name": "Nichijou",
+     "aliases": []
+    },
+    {
+     "name": "Barakamon",
+     "aliases": []
+    },
+    {
+     "name": "Silver Spoon",
+     "aliases": [
+      "Gin no Saji"
+     ]
+    },
+    {
+     "name": "Little Busters",
+     "aliases": []
+    },
+    {
+     "name": "Clannad After Story",
+     "aliases": []
+    },
+    {
+     "name": "Kanon",
+     "aliases": []
+    },
+    {
+     "name": "Hyouka",
+     "aliases": []
+    },
+    {
+     "name": "Tsuki ga Kirei",
+     "aliases": [
+      "As the Moon So Beautiful"
+     ]
+    },
+    {
+     "name": "Anohana",
+     "aliases": [
+      "Anohana: The Flower We Saw That Day"
+     ]
+    },
+    {
+     "name": "Charlotte",
+     "aliases": []
+    },
+    {
+     "name": "A Place Further Than the Universe",
+     "aliases": [
+      "Sora yori mo Tooi Basho"
+     ]
+    },
+    {
+     "name": "K Project",
+     "aliases": [
+      "K"
+     ]
+    },
+    {
+     "name": "Durarara!!",
+     "aliases": [
+      "Durarara"
+     ]
+    },
+    {
+     "name": "Baccano!",
+     "aliases": [
+      "Baccano"
+     ]
+    },
+    {
+     "name": "Black Lagoon",
+     "aliases": []
+    },
+    {
+     "name": "Hellsing",
+     "aliases": []
+    },
+    {
+     "name": "Hellsing Ultimate",
+     "aliases": []
+    },
+    {
+     "name": "Monster",
+     "aliases": [
+      "Naoki Urasawa's Monster"
+     ]
+    },
+    {
+     "name": "20th Century Boys",
+     "aliases": []
+    },
+    {
+     "name": "Pluto",
+     "aliases": []
+    },
+    {
+     "name": "Gantz",
+     "aliases": []
+    },
+    {
+     "name": "Blame!",
+     "aliases": []
+    },
+    {
+     "name": "Ajin",
+     "aliases": [
+      "Ajin: Demi-Human"
+     ]
+    },
+    {
+     "name": "Parasyte",
+     "aliases": [
+      "Parasyte: The Maxim",
+      "Kiseijuu"
+     ]
+    },
+    {
+     "name": "Terra Formars",
+     "aliases": []
+    },
+    {
+     "name": "Tokyo Magnitude 8.0",
+     "aliases": []
+    },
+    {
+     "name": "Kokoro Connect",
+     "aliases": []
+    },
+    {
+     "name": "Another",
+     "aliases": []
+    },
+    {
+     "name": "Higurashi",
+     "aliases": [
+      "Higurashi: When They Cry",
+      "Higurashi no Naku Koro ni"
+     ]
+    },
+    {
+     "name": "Umineko",
+     "aliases": []
+    },
+    {
+     "name": "Corpse Party",
+     "aliases": []
+    },
+    {
+     "name": "Hell Girl",
+     "aliases": [
+      "Jigoku Shoujo"
+     ]
+    },
+    {
+     "name": "Ghost Hunt",
+     "aliases": []
+    },
+    {
+     "name": "GeGeGe no Kitaro",
+     "aliases": [
+      "Kitaro"
+     ]
+    },
+    {
+     "name": "Ushio and Tora",
+     "aliases": [
+      "Ushio to Tora"
+     ]
+    },
+    {
+     "name": "Mononoke",
+     "aliases": []
+    },
+    {
+     "name": "Welcome to the NHK",
+     "aliases": [
+      "NHK ni Youkoso!"
+     ]
+    },
+    {
+     "name": "Great Pretender",
+     "aliases": []
+    },
+    {
+     "name": "Dorohedoro",
+     "aliases": []
+    },
+    {
+     "name": "Space Dandy",
+     "aliases": []
+    },
+    {
+     "name": "Skip Beat!",
+     "aliases": [
+      "Skip Beat"
+     ]
+    },
+    {
+     "name": "Lovely Complex",
+     "aliases": []
+    },
+    {
+     "name": "Kimi ni Todoke",
+     "aliases": [
+      "From Me to You"
+     ]
+    },
+    {
+     "name": "Ao Haru Ride",
+     "aliases": []
+    },
+    {
+     "name": "Orange",
+     "aliases": []
+    },
+    {
+     "name": "Say I Love You",
+     "aliases": [
+      "Suki-tte Ii na yo"
+     ]
+    },
+    {
+     "name": "Maid Sama!",
+     "aliases": [
+      "Kaichou wa Maid-sama!"
+     ]
+    },
+    {
+     "name": "Nana",
+     "aliases": []
+    },
+    {
+     "name": "Paradise Kiss",
+     "aliases": []
+    },
+    {
+     "name": "Gokusen",
+     "aliases": []
+    },
+    {
+     "name": "Ikigami",
+     "aliases": []
+    },
+    {
+     "name": "Black Butler",
+     "aliases": [
+      "Kuroshitsuji"
+     ]
+    },
+    {
+     "name": "Pandora Hearts",
+     "aliases": []
+    },
+    {
+     "name": "Vampire Knight",
+     "aliases": []
+    },
+    {
+     "name": "Princess Tutu",
+     "aliases": []
+    },
+    {
+     "name": "Shugo Chara!",
+     "aliases": [
+      "Shugo Chara"
+     ]
+    },
+    {
+     "name": "Tokyo Mew Mew",
+     "aliases": [
+      "Mew Mew Power"
+     ]
+    },
+    {
+     "name": "Pretty Cure",
+     "aliases": [
+      "Precure"
+     ]
+    },
+    {
+     "name": "Magical Doremi",
+     "aliases": [
+      "Ojamajo Doremi"
+     ]
+    },
+    {
+     "name": "Yo-kai Watch",
+     "aliases": []
+    },
+    {
+     "name": "Inazuma Eleven",
+     "aliases": []
+    },
+    {
+     "name": "Medabots",
+     "aliases": []
+    },
+    {
+     "name": "Monster Rancher",
+     "aliases": []
+    },
+    {
+     "name": "Zoids",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a saint",
+   "category": "Religion",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Saint Peter",
+      "aliases": [
+       "St Peter",
+       "St. Peter",
+       "Peter"
+      ]
+     },
+     {
+      "name": "Saint Paul",
+      "aliases": [
+       "St Paul",
+       "St. Paul"
+      ]
+     },
+     {
+      "name": "Saint Nicholas",
+      "aliases": [
+       "St Nicholas",
+       "Santa Claus"
+      ]
+     },
+     {
+      "name": "Saint Patrick",
+      "aliases": [
+       "St Patrick",
+       "St. Patrick"
+      ]
+     },
+     {
+      "name": "Saint George",
+      "aliases": [
+       "St George",
+       "St. George"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Saint Francis of Assisi",
+      "aliases": [
+       "St Francis",
+       "Francis of Assisi"
+      ]
+     },
+     {
+      "name": "Saint Valentine",
+      "aliases": [
+       "St Valentine",
+       "Valentine"
+      ]
+     },
+     {
+      "name": "Saint Andrew",
+      "aliases": [
+       "St Andrew"
+      ]
+     },
+     {
+      "name": "Saint David",
+      "aliases": [
+       "St David",
+       "Dewi Sant"
+      ]
+     },
+     {
+      "name": "Saint Joseph",
+      "aliases": [
+       "St Joseph"
+      ]
+     },
+     {
+      "name": "Saint Christopher",
+      "aliases": [
+       "St Christopher"
+      ]
+     },
+     {
+      "name": "Saint Anthony",
+      "aliases": [
+       "St Anthony",
+       "Anthony of Padua"
+      ]
+     },
+     {
+      "name": "Saint Augustine",
+      "aliases": [
+       "St Augustine",
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "name": "Saint Thomas Aquinas",
+      "aliases": [
+       "Thomas Aquinas",
+       "Aquinas"
+      ]
+     },
+     {
+      "name": "Joan of Arc",
+      "aliases": [
+       "Saint Joan",
+       "Jeanne d'Arc"
+      ]
+     },
+     {
+      "name": "Saint Teresa",
+      "aliases": [
+       "Mother Teresa",
+       "Teresa of Calcutta"
+      ]
+     },
+     {
+      "name": "Saint Michael",
+      "aliases": [
+       "St Michael"
+      ]
+     },
+     {
+      "name": "Saint Luke",
+      "aliases": [
+       "St Luke"
+      ]
+     },
+     {
+      "name": "Saint Mark",
+      "aliases": [
+       "St Mark"
+      ]
+     },
+     {
+      "name": "Saint John",
+      "aliases": [
+       "St John"
+      ]
+     },
+     {
+      "name": "Saint Matthew",
+      "aliases": [
+       "St Matthew"
+      ]
+     },
+     {
+      "name": "Saint Stephen",
+      "aliases": [
+       "St Stephen"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "Saint Benedict",
+      "aliases": [
+       "St Benedict",
+       "Benedict of Nursia"
+      ]
+     },
+     {
+      "name": "Saint Jerome",
+      "aliases": [
+       "St Jerome"
+      ]
+     },
+     {
+      "name": "Saint Ambrose",
+      "aliases": [
+       "St Ambrose"
+      ]
+     },
+     {
+      "name": "Saint Gregory",
+      "aliases": [
+       "St Gregory",
+       "Gregory the Great"
+      ]
+     },
+     {
+      "name": "Saint Cecilia",
+      "aliases": [
+       "St Cecilia"
+      ]
+     },
+     {
+      "name": "Saint Lucy",
+      "aliases": [
+       "St Lucy",
+       "Saint Lucia",
+       "Santa Lucia"
+      ]
+     },
+     {
+      "name": "Saint Agnes",
+      "aliases": [
+       "St Agnes"
+      ]
+     },
+     {
+      "name": "Saint Agatha",
+      "aliases": [
+       "St Agatha"
+      ]
+     },
+     {
+      "name": "Saint Catherine of Siena",
+      "aliases": [
+       "Catherine of Siena"
+      ]
+     },
+     {
+      "name": "Saint Catherine of Alexandria",
+      "aliases": [
+       "Saint Catherine",
+       "St Catherine"
+      ]
+     },
+     {
+      "name": "Saint Barbara",
+      "aliases": [
+       "St Barbara"
+      ]
+     },
+     {
+      "name": "Saint Margaret",
+      "aliases": [
+       "St Margaret"
+      ]
+     },
+     {
+      "name": "Saint Helena",
+      "aliases": [
+       "St Helena",
+       "Helena"
+      ]
+     },
+     {
+      "name": "Saint Monica",
+      "aliases": [
+       "St Monica"
+      ]
+     },
+     {
+      "name": "Saint Clare",
+      "aliases": [
+       "St Clare",
+       "Clare of Assisi"
+      ]
+     },
+     {
+      "name": "Saint Dominic",
+      "aliases": [
+       "St Dominic",
+       "Dominic de Guzmán"
+      ]
+     },
+     {
+      "name": "Saint Ignatius of Loyola",
+      "aliases": [
+       "Ignatius of Loyola",
+       "Ignatius Loyola"
+      ]
+     },
+     {
+      "name": "Saint Francis Xavier",
+      "aliases": [
+       "Francis Xavier"
+      ]
+     },
+     {
+      "name": "Saint John Bosco",
+      "aliases": [
+       "Don Bosco"
+      ]
+     },
+     {
+      "name": "Saint Thérèse of Lisieux",
+      "aliases": [
+       "Saint Therese of Lisieux",
+       "Therese of Lisieux",
+       "Little Flower"
+      ]
+     },
+     {
+      "name": "Saint Bernadette",
+      "aliases": [
+       "Bernadette Soubirous",
+       "Bernadette of Lourdes"
+      ]
+     },
+     {
+      "name": "Saint Rita",
+      "aliases": [
+       "Saint Rita of Cascia",
+       "Rita of Cascia"
+      ]
+     },
+     {
+      "name": "Saint Jude",
+      "aliases": [
+       "St Jude",
+       "Jude Thaddaeus"
+      ]
+     },
+     {
+      "name": "Saint Bartholomew",
+      "aliases": [
+       "St Bartholomew"
+      ]
+     },
+     {
+      "name": "Saint Thomas",
+      "aliases": [
+       "St Thomas",
+       "Doubting Thomas"
+      ]
+     },
+     {
+      "name": "Saint James",
+      "aliases": [
+       "St James",
+       "James the Greater"
+      ]
+     },
+     {
+      "name": "Saint Philip",
+      "aliases": [
+       "St Philip"
+      ]
+     },
+     {
+      "name": "Saint Simon",
+      "aliases": [
+       "St Simon"
+      ]
+     },
+     {
+      "name": "Saint Matthias",
+      "aliases": [
+       "St Matthias"
+      ]
+     },
+     {
+      "name": "Saint Barnabas",
+      "aliases": [
+       "St Barnabas"
+      ]
+     },
+     {
+      "name": "Saint Timothy",
+      "aliases": [
+       "St Timothy"
+      ]
+     },
+     {
+      "name": "Saint Titus",
+      "aliases": [
+       "St Titus"
+      ]
+     },
+     {
+      "name": "Saint Mary Magdalene",
+      "aliases": [
+       "Mary Magdalene",
+       "Mary Magdalen"
+      ]
+     },
+     {
+      "name": "Saint Anne",
+      "aliases": [
+       "St Anne",
+       "Saint Ann"
+      ]
+     },
+     {
+      "name": "Saint Joachim",
+      "aliases": [
+       "St Joachim"
+      ]
+     },
+     {
+      "name": "Saint Elizabeth",
+      "aliases": [
+       "St Elizabeth"
+      ]
+     },
+     {
+      "name": "Saint Zechariah",
+      "aliases": [
+       "St Zechariah"
+      ]
+     },
+     {
+      "name": "Saint Cuthbert",
+      "aliases": [
+       "St Cuthbert"
+      ]
+     },
+     {
+      "name": "Saint Columba",
+      "aliases": [
+       "St Columba",
+       "Colmcille"
+      ]
+     },
+     {
+      "name": "Saint Aidan",
+      "aliases": [
+       "St Aidan"
+      ]
+     },
+     {
+      "name": "Saint Bede",
+      "aliases": [
+       "St Bede",
+       "Venerable Bede"
+      ]
+     },
+     {
+      "name": "Saint Alban",
+      "aliases": [
+       "St Alban"
+      ]
+     },
+     {
+      "name": "Saint Augustine of Canterbury",
+      "aliases": [
+       "Augustine of Canterbury"
+      ]
+     },
+     {
+      "name": "Saint Thomas Becket",
+      "aliases": [
+       "Thomas Becket",
+       "Thomas à Becket",
+       "Becket"
+      ]
+     },
+     {
+      "name": "Saint Edmund",
+      "aliases": [
+       "St Edmund"
+      ]
+     },
+     {
+      "name": "Saint Edward the Confessor",
+      "aliases": [
+       "Edward the Confessor"
+      ]
+     },
+     {
+      "name": "Saint Swithin",
+      "aliases": [
+       "St Swithin",
+       "Swithun"
+      ]
+     },
+     {
+      "name": "Saint Dunstan",
+      "aliases": [
+       "St Dunstan"
+      ]
+     },
+     {
+      "name": "Saint Hilda",
+      "aliases": [
+       "St Hilda",
+       "Hilda of Whitby"
+      ]
+     },
+     {
+      "name": "Saint Piran",
+      "aliases": [
+       "St Piran"
+      ]
+     },
+     {
+      "name": "Saint Petroc",
+      "aliases": [
+       "St Petroc"
+      ]
+     },
+     {
+      "name": "Saint Kentigern",
+      "aliases": [
+       "St Kentigern",
+       "Saint Mungo",
+       "Mungo"
+      ]
+     },
+     {
+      "name": "Saint Ninian",
+      "aliases": [
+       "St Ninian"
+      ]
+     },
+     {
+      "name": "Saint Margaret of Scotland",
+      "aliases": [
+       "Margaret of Scotland"
+      ]
+     },
+     {
+      "name": "Saint Olaf",
+      "aliases": [
+       "St Olaf",
+       "Olaf II"
+      ]
+     },
+     {
+      "name": "Saint Canute",
+      "aliases": [
+       "St Canute",
+       "Canute IV"
+      ]
+     },
+     {
+      "name": "Saint Boniface",
+      "aliases": [
+       "St Boniface"
+      ]
+     },
+     {
+      "name": "Saint Willibrord",
+      "aliases": [
+       "St Willibrord"
+      ]
+     },
+     {
+      "name": "Saint Wenceslas",
+      "aliases": [
+       "St Wenceslas",
+       "Good King Wenceslas",
+       "Václav",
+       "Vaclav"
+      ]
+     },
+     {
+      "name": "Saint Stephen of Hungary",
+      "aliases": [
+       "Stephen of Hungary",
+       "István"
+      ]
+     },
+     {
+      "name": "Saint Cyril",
+      "aliases": [
+       "St Cyril"
+      ]
+     },
+     {
+      "name": "Saint Methodius",
+      "aliases": [
+       "St Methodius"
+      ]
+     },
+     {
+      "name": "Saint Sava",
+      "aliases": [
+       "St Sava"
+      ]
+     },
+     {
+      "name": "Saint Vladimir",
+      "aliases": [
+       "St Vladimir"
+      ]
+     },
+     {
+      "name": "Saint Sergius of Radonezh",
+      "aliases": [
+       "Sergius of Radonezh"
+      ]
+     },
+     {
+      "name": "Saint Seraphim of Sarov",
+      "aliases": [
+       "Seraphim of Sarov"
+      ]
+     },
+     {
+      "name": "Saint Basil",
+      "aliases": [
+       "St Basil",
+       "Basil the Great"
+      ]
+     },
+     {
+      "name": "Saint Gregory of Nazianzus",
+      "aliases": [
+       "Gregory of Nazianzus"
+      ]
+     },
+     {
+      "name": "Saint John Chrysostom",
+      "aliases": [
+       "John Chrysostom"
+      ]
+     },
+     {
+      "name": "Saint Athanasius",
+      "aliases": [
+       "St Athanasius"
+      ]
+     },
+     {
+      "name": "Saint Anthony the Great",
+      "aliases": [
+       "Anthony the Great"
+      ]
+     },
+     {
+      "name": "Saint Pachomius",
+      "aliases": [
+       "St Pachomius"
+      ]
+     },
+     {
+      "name": "Saint Mark the Evangelist",
+      "aliases": [
+       "Mark the Evangelist"
+      ]
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Saint Bernard",
+      "aliases": []
+     },
+     {
+      "name": "Saint Elmo",
+      "aliases": [
+       "St Elmo",
+       "Saint Erasmus"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Saint Brigid of Kildare",
+     "aliases": [
+      "St Brigid",
+      "Brigid of Ireland",
+      "Saint Bride",
+      "Mary of the Gaels"
+     ]
+    },
+    "pearlBlurb": "Brigid of Kildare is one of Ireland's three patron saints and is said to have hung her cloak on a sunbeam.",
+    "validityRule": "Any person recognised as a saint by a Christian church, or a canonised saint of any tradition."
+   },
+   "deepCuts": [
+    {
+     "name": "Saint Alexander Nevsky",
+     "aliases": [
+      "Alexander Nevsky"
+     ]
+    },
+    {
+     "name": "Saint Nicholas of Myra",
+     "aliases": [
+      "Nicholas of Myra"
+     ]
+    },
+    {
+     "name": "Saint Spyridon",
+     "aliases": [
+      "St Spyridon",
+      "Spyridon"
+     ]
+    },
+    {
+     "name": "Saint Demetrios",
+     "aliases": [
+      "St Demetrios",
+      "Saint Demetrius"
+     ]
+    },
+    {
+     "name": "Saint Panteleimon",
+     "aliases": [
+      "St Panteleimon",
+      "Pantaleon"
+     ]
+    },
+    {
+     "name": "Saint Eustace",
+     "aliases": [
+      "St Eustace"
+     ]
+    },
+    {
+     "name": "Saint Hubert",
+     "aliases": [
+      "St Hubert"
+     ]
+    },
+    {
+     "name": "Saint Giles",
+     "aliases": [
+      "St Giles"
+     ]
+    },
+    {
+     "name": "Saint Denis",
+     "aliases": [
+      "St Denis",
+      "Saint Dionysius",
+      "Denis of Paris"
+     ]
+    },
+    {
+     "name": "Saint Martin of Tours",
+     "aliases": [
+      "Martin of Tours",
+      "Saint Martin",
+      "St Martin"
+     ]
+    },
+    {
+     "name": "Saint Remigius",
+     "aliases": [
+      "St Remigius",
+      "Saint Rémi",
+      "Saint Remi"
+     ]
+    },
+    {
+     "name": "Saint Genevieve",
+     "aliases": [
+      "St Genevieve",
+      "Sainte Geneviève",
+      "Genevieve of Paris"
+     ]
+    },
+    {
+     "name": "Saint Louis",
+     "aliases": [
+      "St Louis",
+      "Louis IX",
+      "Saint Louis IX"
+     ]
+    },
+    {
+     "name": "Saint Vincent de Paul",
+     "aliases": [
+      "Vincent de Paul"
+     ]
+    },
+    {
+     "name": "Saint Francis de Sales",
+     "aliases": [
+      "Francis de Sales"
+     ]
+    },
+    {
+     "name": "Saint Bernard of Clairvaux",
+     "aliases": [
+      "Bernard of Clairvaux"
+     ]
+    },
+    {
+     "name": "Saint Bruno",
+     "aliases": [
+      "St Bruno",
+      "Bruno of Cologne"
+     ]
+    },
+    {
+     "name": "Saint Hugh of Lincoln",
+     "aliases": [
+      "Hugh of Lincoln"
+     ]
+    },
+    {
+     "name": "Saint Hugh of Cluny",
+     "aliases": [
+      "Hugh of Cluny"
+     ]
+    },
+    {
+     "name": "Saint Norbert",
+     "aliases": [
+      "St Norbert"
+     ]
+    },
+    {
+     "name": "Saint Albert the Great",
+     "aliases": [
+      "Albertus Magnus",
+      "Albert the Great"
+     ]
+    },
+    {
+     "name": "Saint Bonaventure",
+     "aliases": [
+      "St Bonaventure"
+     ]
+    },
+    {
+     "name": "Saint Anselm",
+     "aliases": [
+      "St Anselm",
+      "Anselm of Canterbury"
+     ]
+    },
+    {
+     "name": "Saint Isidore of Seville",
+     "aliases": [
+      "Isidore of Seville"
+     ]
+    },
+    {
+     "name": "Saint Isidore the Farmer",
+     "aliases": [
+      "Isidore the Laborer",
+      "Isidore the Labourer"
+     ]
+    },
+    {
+     "name": "Saint Teresa of Ávila",
+     "aliases": [
+      "Saint Teresa of Avila",
+      "Teresa of Ávila",
+      "Teresa of Avila"
+     ]
+    },
+    {
+     "name": "Saint John of the Cross",
+     "aliases": [
+      "John of the Cross",
+      "Juan de la Cruz"
+     ]
+    },
+    {
+     "name": "Saint Ignatius of Antioch",
+     "aliases": [
+      "Ignatius of Antioch"
+     ]
+    },
+    {
+     "name": "Saint Polycarp",
+     "aliases": [
+      "St Polycarp"
+     ]
+    },
+    {
+     "name": "Saint Justin Martyr",
+     "aliases": [
+      "Justin Martyr"
+     ]
+    },
+    {
+     "name": "Saint Irenaeus",
+     "aliases": [
+      "St Irenaeus"
+     ]
+    },
+    {
+     "name": "Saint Clement",
+     "aliases": [
+      "St Clement",
+      "Clement of Rome"
+     ]
+    },
+    {
+     "name": "Saint Cyprian",
+     "aliases": [
+      "St Cyprian"
+     ]
+    },
+    {
+     "name": "Saint Perpetua",
+     "aliases": [
+      "St Perpetua",
+      "Perpetua and Felicity"
+     ]
+    },
+    {
+     "name": "Saint Felicity",
+     "aliases": [
+      "St Felicity"
+     ]
+    },
+    {
+     "name": "Saint Sebastian",
+     "aliases": [
+      "St Sebastian"
+     ]
+    },
+    {
+     "name": "Saint Lawrence",
+     "aliases": [
+      "St Lawrence",
+      "Saint Laurence"
+     ]
+    },
+    {
+     "name": "Saint Vincent",
+     "aliases": [
+      "St Vincent",
+      "Vincent of Saragossa"
+     ]
+    },
+    {
+     "name": "Saint Blaise",
+     "aliases": [
+      "St Blaise",
+      "Blaise of Sebaste"
+     ]
+    },
+    {
+     "name": "Saint Apollonia",
+     "aliases": [
+      "St Apollonia"
+     ]
+    },
+    {
+     "name": "Saint Ursula",
+     "aliases": [
+      "St Ursula"
+     ]
+    },
+    {
+     "name": "Saint Cosmas",
+     "aliases": [
+      "St Cosmas"
+     ]
+    },
+    {
+     "name": "Saint Damian",
+     "aliases": [
+      "St Damian",
+      "Saint Damien"
+     ]
+    },
+    {
+     "name": "Saint Fiacre",
+     "aliases": [
+      "St Fiacre"
+     ]
+    },
+    {
+     "name": "Saint Crispin",
+     "aliases": [
+      "St Crispin",
+      "Crispinian"
+     ]
+    },
+    {
+     "name": "Saint Roch",
+     "aliases": [
+      "St Roch",
+      "Saint Gerard",
+      "St Gerard",
+      "Gerard Majella"
+     ]
+    },
+    {
+     "name": "Saint Gabriel",
+     "aliases": [
+      "St Gabriel"
+     ]
+    },
+    {
+     "name": "Saint Raphael",
+     "aliases": [
+      "St Raphael",
+      "Archangel Raphael"
+     ]
+    },
+    {
+     "name": "Saint Zita",
+     "aliases": [
+      "St Zita"
+     ]
+    },
+    {
+     "name": "Saint Genesius",
+     "aliases": [
+      "St Genesius"
+     ]
+    },
+    {
+     "name": "Saint Dymphna",
+     "aliases": [
+      "St Dymphna"
+     ]
+    },
+    {
+     "name": "Saint Expeditus",
+     "aliases": [
+      "St Expeditus"
+     ]
+    },
+    {
+     "name": "Saint Vitus",
+     "aliases": [
+      "St Vitus"
+     ]
+    },
+    {
+     "name": "Saint Florian",
+     "aliases": [
+      "St Florian"
+     ]
+    },
+    {
+     "name": "Saint Hedwig",
+     "aliases": [
+      "St Hedwig",
+      "Jadwiga"
+     ]
+    },
+    {
+     "name": "Saint Adalbert",
+     "aliases": [
+      "St Adalbert",
+      "Wojciech"
+     ]
+    },
+    {
+     "name": "Saint Stanislaus",
+     "aliases": [
+      "St Stanislaus",
+      "Stanisław"
+     ]
+    },
+    {
+     "name": "Saint Casimir",
+     "aliases": [
+      "St Casimir"
+     ]
+    },
+    {
+     "name": "Saint Faustina",
+     "aliases": [
+      "St Faustina",
+      "Faustina Kowalska"
+     ]
+    },
+    {
+     "name": "Saint Maximilian Kolbe",
+     "aliases": [
+      "Maximilian Kolbe",
+      "Kolbe"
+     ]
+    },
+    {
+     "name": "Saint John Paul II",
+     "aliases": [
+      "John Paul II",
+      "Pope John Paul II",
+      "Karol Wojtyła"
+     ]
+    },
+    {
+     "name": "Pope John XXIII",
+     "aliases": [
+      "Saint John XXIII",
+      "John XXIII"
+     ]
+    },
+    {
+     "name": "Saint Pius X",
+     "aliases": [
+      "Pius X"
+     ]
+    },
+    {
+     "name": "Saint Josemaría Escrivá",
+     "aliases": [
+      "Josemaria Escriva",
+      "Escrivá"
+     ]
+    },
+    {
+     "name": "Padre Pio",
+     "aliases": [
+      "Saint Pio of Pietrelcina",
+      "Pio of Pietrelcina"
+     ]
+    },
+    {
+     "name": "Saint Charbel",
+     "aliases": [
+      "St Charbel",
+      "Charbel Makhlouf"
+     ]
+    },
+    {
+     "name": "Saint Rafqa",
+     "aliases": [
+      "St Rafqa",
+      "Rafka"
+     ]
+    },
+    {
+     "name": "Saint Marina",
+     "aliases": [
+      "St Marina",
+      "Margaret the Virgin"
+     ]
+    },
+    {
+     "name": "Saint Mary of Egypt",
+     "aliases": [
+      "Mary of Egypt"
+     ]
+    },
+    {
+     "name": "Saint Simeon Stylites",
+     "aliases": [
+      "Simeon Stylites"
+     ]
+    },
+    {
+     "name": "Saint Jerome Emiliani",
+     "aliases": [
+      "Jerome Emiliani"
+     ]
+    },
+    {
+     "name": "Saint Kateri Tekakwitha",
+     "aliases": [
+      "Kateri Tekakwitha"
+     ]
+    },
+    {
+     "name": "Saint Juan Diego",
+     "aliases": [
+      "Juan Diego"
+     ]
+    },
+    {
+     "name": "Saint Rose of Lima",
+     "aliases": [
+      "Rose of Lima"
+     ]
+    },
+    {
+     "name": "Saint Martin de Porres",
+     "aliases": [
+      "Martin de Porres"
+     ]
+    },
+    {
+     "name": "Saint Toribio",
+     "aliases": [
+      "Toribio de Mogrovejo"
+     ]
+    },
+    {
+     "name": "Saint Peter Claver",
+     "aliases": [
+      "Peter Claver"
+     ]
+    },
+    {
+     "name": "Saint Junípero Serra",
+     "aliases": [
+      "Junipero Serra",
+      "Serra"
+     ]
+    },
+    {
+     "name": "Saint Frances Xavier Cabrini",
+     "aliases": [
+      "Mother Cabrini",
+      "Frances Cabrini"
+     ]
+    },
+    {
+     "name": "Saint Elizabeth Ann Seton",
+     "aliases": [
+      "Elizabeth Ann Seton",
+      "Mother Seton"
+     ]
+    },
+    {
+     "name": "Saint John Neumann",
+     "aliases": [
+      "John Neumann"
+     ]
+    },
+    {
+     "name": "Saint Katharine Drexel",
+     "aliases": [
+      "Katharine Drexel"
+     ]
+    },
+    {
+     "name": "Saint Damien of Molokai",
+     "aliases": [
+      "Damien of Molokai",
+      "Father Damien"
+     ]
+    },
+    {
+     "name": "Saint Marianne Cope",
+     "aliases": [
+      "Marianne Cope"
+     ]
+    },
+    {
+     "name": "Saint Mary MacKillop",
+     "aliases": [
+      "Mary MacKillop"
+     ]
+    },
+    {
+     "name": "Saint André Bessette",
+     "aliases": [
+      "Saint Andre Bessette",
+      "Brother André"
+     ]
+    },
+    {
+     "name": "Saint Marguerite Bourgeoys",
+     "aliases": [
+      "Marguerite Bourgeoys"
+     ]
+    },
+    {
+     "name": "Saint Jean de Brébeuf",
+     "aliases": [
+      "Jean de Brebeuf"
+     ]
+    },
+    {
+     "name": "Saint Isaac Jogues",
+     "aliases": [
+      "Isaac Jogues"
+     ]
+    },
+    {
+     "name": "Saint Josephine Bakhita",
+     "aliases": [
+      "Josephine Bakhita",
+      "Bakhita"
+     ]
+    },
+    {
+     "name": "Saint Charles Lwanga",
+     "aliases": [
+      "Charles Lwanga"
+     ]
+    },
+    {
+     "name": "Saint Moses the Black",
+     "aliases": [
+      "Moses the Black"
+     ]
+    },
+    {
+     "name": "Saint Frumentius",
+     "aliases": [
+      "Frumentius",
+      "Abune Salama"
+     ]
+    },
+    {
+     "name": "Saint Yared",
+     "aliases": [
+      "Yared"
+     ]
+    },
+    {
+     "name": "Saint Takla Haymanot",
+     "aliases": [
+      "Takla Haymanot"
+     ]
+    },
+    {
+     "name": "Saint Cyril of Alexandria",
+     "aliases": [
+      "Cyril of Alexandria"
+     ]
+    },
+    {
+     "name": "Saint Mina",
+     "aliases": [
+      "St Mina",
+      "Menas"
+     ]
+    },
+    {
+     "name": "Saint Shenouda",
+     "aliases": [
+      "Shenouda the Archimandrite"
+     ]
+    },
+    {
+     "name": "Saint Francis Borgia",
+     "aliases": [
+      "Francis Borgia"
+     ]
+    },
+    {
+     "name": "Saint Aloysius Gonzaga",
+     "aliases": [
+      "Aloysius Gonzaga"
+     ]
+    },
+    {
+     "name": "Saint Stanislaus Kostka",
+     "aliases": [
+      "Stanislaus Kostka"
+     ]
+    },
+    {
+     "name": "Saint John Berchmans",
+     "aliases": [
+      "John Berchmans"
+     ]
+    },
+    {
+     "name": "Saint Peter Canisius",
+     "aliases": [
+      "Peter Canisius"
+     ]
+    },
+    {
+     "name": "Saint Robert Bellarmine",
+     "aliases": [
+      "Robert Bellarmine"
+     ]
+    },
+    {
+     "name": "Saint Philip Neri",
+     "aliases": [
+      "Philip Neri"
+     ]
+    },
+    {
+     "name": "Saint Charles Borromeo",
+     "aliases": [
+      "Charles Borromeo"
+     ]
+    },
+    {
+     "name": "Saint Camillus",
+     "aliases": [
+      "Camillus de Lellis"
+     ]
+    },
+    {
+     "name": "Saint Alphonsus Liguori",
+     "aliases": [
+      "Alphonsus Liguori"
+     ]
+    },
+    {
+     "name": "Saint Gemma Galgani",
+     "aliases": [
+      "Gemma Galgani"
+     ]
+    },
+    {
+     "name": "Saint Bridget of Sweden",
+     "aliases": [
+      "Bridget of Sweden",
+      "Birgitta"
+     ]
+    },
+    {
+     "name": "Saint Catherine Labouré",
+     "aliases": [
+      "Catherine Labouré",
+      "Catherine Laboure"
+     ]
+    },
+    {
+     "name": "Saint Margaret Mary Alacoque",
+     "aliases": [
+      "Margaret Mary Alacoque"
+     ]
+    },
+    {
+     "name": "Saint Jane Frances de Chantal",
+     "aliases": [
+      "Jane de Chantal"
+     ]
+    },
+    {
+     "name": "Saint Louise de Marillac",
+     "aliases": [
+      "Louise de Marillac"
+     ]
+    },
+    {
+     "name": "Saint Madeleine Sophie Barat",
+     "aliases": [
+      "Madeleine Sophie Barat"
+     ]
+    },
+    {
+     "name": "Saint John Vianney",
+     "aliases": [
+      "John Vianney",
+      "Curé of Ars",
+      "Cure d'Ars"
+     ]
+    },
+    {
+     "name": "Saint John Baptist de La Salle",
+     "aliases": [
+      "John Baptist de La Salle"
+     ]
+    },
+    {
+     "name": "Saint Gertrude",
+     "aliases": [
+      "St Gertrude",
+      "Gertrude the Great"
+     ]
+    },
+    {
+     "name": "Saint Hildegard of Bingen",
+     "aliases": [
+      "Hildegard of Bingen",
+      "Hildegard"
+     ]
+    },
+    {
+     "name": "Saint Elizabeth of Hungary",
+     "aliases": [
+      "Elizabeth of Hungary"
+     ]
+    },
+    {
+     "name": "Saint Elizabeth of Portugal",
+     "aliases": [
+      "Elizabeth of Portugal"
+     ]
+    },
+    {
+     "name": "Saint Edith Stein",
+     "aliases": [
+      "Edith Stein",
+      "Teresa Benedicta of the Cross"
+     ]
+    },
+    {
+     "name": "Saint Gianna Beretta Molla",
+     "aliases": [
+      "Gianna Molla"
+     ]
+    },
+    {
+     "name": "Saint Maria Goretti",
+     "aliases": [
+      "Maria Goretti"
+     ]
+    },
+    {
+     "name": "Saint Rose Philippine Duchesne",
+     "aliases": [
+      "Philippine Duchesne"
+     ]
+    },
+    {
+     "name": "Saint Lorenzo Ruiz",
+     "aliases": [
+      "Lorenzo Ruiz"
+     ]
+    },
+    {
+     "name": "Saint Pedro Calungsod",
+     "aliases": [
+      "Pedro Calungsod"
+     ]
+    },
+    {
+     "name": "Saint Andrew Kim Taegon",
+     "aliases": [
+      "Andrew Kim Taegon"
+     ]
+    },
+    {
+     "name": "Saint Paul Miki",
+     "aliases": [
+      "Paul Miki"
+     ]
+    },
+    {
+     "name": "Saint Thomas More",
+     "aliases": [
+      "Thomas More",
+      "Sir Thomas More"
+     ]
+    },
+    {
+     "name": "Saint John Fisher",
+     "aliases": [
+      "John Fisher"
+     ]
+    },
+    {
+     "name": "Saint Edmund Campion",
+     "aliases": [
+      "Edmund Campion"
+     ]
+    },
+    {
+     "name": "Saint Margaret Clitherow",
+     "aliases": [
+      "Margaret Clitherow"
+     ]
+    },
+    {
+     "name": "Saint Oliver Plunkett",
+     "aliases": [
+      "Oliver Plunkett"
+     ]
+    },
+    {
+     "name": "Saint Kevin",
+     "aliases": [
+      "St Kevin",
+      "Kevin of Glendalough"
+     ]
+    },
+    {
+     "name": "Saint Brendan",
+     "aliases": [
+      "St Brendan",
+      "Brendan the Navigator"
+     ]
+    },
+    {
+     "name": "Saint Ciarán",
+     "aliases": [
+      "Saint Ciaran",
+      "Ciarán of Clonmacnoise"
+     ]
+    },
+    {
+     "name": "Saint Kieran",
+     "aliases": [
+      "St Kieran"
+     ]
+    },
+    {
+     "name": "Saint Declan",
+     "aliases": [
+      "St Declan"
+     ]
+    },
+    {
+     "name": "Saint Finbarr",
+     "aliases": [
+      "St Finbarr",
+      "Barra"
+     ]
+    },
+    {
+     "name": "Saint Colman",
+     "aliases": [
+      "St Colman"
+     ]
+    },
+    {
+     "name": "Saint Fintan",
+     "aliases": [
+      "St Fintan"
+     ]
+    },
+    {
+     "name": "Saint Malachy",
+     "aliases": [
+      "St Malachy"
+     ]
+    },
+    {
+     "name": "Saint Lawrence O'Toole",
+     "aliases": [
+      "Lawrence O'Toole"
+     ]
+    },
+    {
+     "name": "Saint Gall",
+     "aliases": [
+      "St Gall",
+      "Gallus"
+     ]
+    },
+    {
+     "name": "Saint Columbanus",
+     "aliases": [
+      "St Columbanus",
+      "Columban"
+     ]
+    },
+    {
+     "name": "Saint Killian",
+     "aliases": [
+      "St Killian",
+      "Kilian"
+     ]
+    },
+    {
+     "name": "Saint Gildas",
+     "aliases": [
+      "St Gildas"
+     ]
+    },
+    {
+     "name": "Saint Illtud",
+     "aliases": [
+      "St Illtud"
+     ]
+    },
+    {
+     "name": "Saint Teilo",
+     "aliases": [
+      "St Teilo"
+     ]
+    },
+    {
+     "name": "Saint Winifred",
+     "aliases": [
+      "St Winifred",
+      "Gwenfrewi"
+     ]
+    },
+    {
+     "name": "Saint Asaph",
+     "aliases": [
+      "St Asaph"
+     ]
+    },
+    {
+     "name": "Saint Deiniol",
+     "aliases": [
+      "St Deiniol"
+     ]
+    },
+    {
+     "name": "Saint Cadoc",
+     "aliases": [
+      "St Cadoc"
+     ]
+    },
+    {
+     "name": "Saint Non",
+     "aliases": [
+      "St Non"
+     ]
+    },
+    {
+     "name": "Saint Beuno",
+     "aliases": [
+      "St Beuno"
+     ]
+    },
+    {
+     "name": "Saint Cybi",
+     "aliases": [
+      "St Cybi"
+     ]
+    },
+    {
+     "name": "Saint Tudno",
+     "aliases": [
+      "St Tudno"
+     ]
+    },
+    {
+     "name": "Saint Dwynwen",
+     "aliases": [
+      "St Dwynwen",
+      "Dwynwen"
+     ]
+    },
+    {
+     "name": "Saint Chad",
+     "aliases": [
+      "St Chad"
+     ]
+    },
+    {
+     "name": "Saint Wilfrid",
+     "aliases": [
+      "St Wilfrid",
+      "Wilfrid of York"
+     ]
+    },
+    {
+     "name": "Saint Oswald",
+     "aliases": [
+      "St Oswald"
+     ]
+    },
+    {
+     "name": "Saint Aldhelm",
+     "aliases": [
+      "St Aldhelm"
+     ]
+    },
+    {
+     "name": "Saint Birinus",
+     "aliases": [
+      "St Birinus"
+     ]
+    },
+    {
+     "name": "Saint Frideswide",
+     "aliases": [
+      "St Frideswide"
+     ]
+    },
+    {
+     "name": "Saint Etheldreda",
+     "aliases": [
+      "St Etheldreda",
+      "Saint Audrey"
+     ]
+    },
+    {
+     "name": "Saint Botolph",
+     "aliases": [
+      "St Botolph"
+     ]
+    },
+    {
+     "name": "Saint Guthlac",
+     "aliases": [
+      "St Guthlac"
+     ]
+    },
+    {
+     "name": "Saint Neot",
+     "aliases": [
+      "St Neot"
+     ]
+    },
+    {
+     "name": "Saint Ives",
+     "aliases": [
+      "St Ives",
+      "Saint Ia"
+     ]
+    },
+    {
+     "name": "Saint Austell",
+     "aliases": [
+      "St Austell"
+     ]
+    },
+    {
+     "name": "Saint Mawes",
+     "aliases": [
+      "St Mawes"
+     ]
+    },
+    {
+     "name": "Saint Just",
+     "aliases": [
+      "St Just"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Name a brand of electronics, appliances or technology",
+   "category": "Technology",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Apple",
+      "aliases": []
+     },
+     {
+      "name": "Samsung",
+      "aliases": []
+     },
+     {
+      "name": "Sony",
+      "aliases": []
+     },
+     {
+      "name": "Microsoft",
+      "aliases": []
+     },
+     {
+      "name": "LG",
+      "aliases": []
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Google",
+      "aliases": []
+     },
+     {
+      "name": "Dell",
+      "aliases": []
+     },
+     {
+      "name": "HP",
+      "aliases": [
+       "Hewlett-Packard",
+       "Hewlett Packard"
+      ]
+     },
+     {
+      "name": "Lenovo",
+      "aliases": []
+     },
+     {
+      "name": "Nokia",
+      "aliases": []
+     },
+     {
+      "name": "Panasonic",
+      "aliases": []
+     },
+     {
+      "name": "Philips",
+      "aliases": []
+     },
+     {
+      "name": "Toshiba",
+      "aliases": []
+     },
+     {
+      "name": "Canon",
+      "aliases": []
+     },
+     {
+      "name": "Nikon",
+      "aliases": []
+     },
+     {
+      "name": "Bose",
+      "aliases": []
+     },
+     {
+      "name": "Huawei",
+      "aliases": []
+     },
+     {
+      "name": "Xiaomi",
+      "aliases": []
+     },
+     {
+      "name": "Intel",
+      "aliases": []
+     },
+     {
+      "name": "Nintendo",
+      "aliases": []
+     },
+     {
+      "name": "Asus",
+      "aliases": [
+       "ASUS"
+      ]
+     },
+     {
+      "name": "Acer",
+      "aliases": []
+     },
+     {
+      "name": "Siemens",
+      "aliases": []
+     },
+     {
+      "name": "Bosch",
+      "aliases": []
+     },
+     {
+      "name": "Dyson",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Motorola",
+      "aliases": []
+     },
+     {
+      "name": "Ericsson",
+      "aliases": []
+     },
+     {
+      "name": "Sharp",
+      "aliases": []
+     },
+     {
+      "name": "Hitachi",
+      "aliases": []
+     },
+     {
+      "name": "Mitsubishi",
+      "aliases": []
+     },
+     {
+      "name": "JVC",
+      "aliases": []
+     },
+     {
+      "name": "Pioneer",
+      "aliases": []
+     },
+     {
+      "name": "Kenwood",
+      "aliases": []
+     },
+     {
+      "name": "Yamaha",
+      "aliases": []
+     },
+     {
+      "name": "Casio",
+      "aliases": []
+     },
+     {
+      "name": "Seiko",
+      "aliases": []
+     },
+     {
+      "name": "Fujitsu",
+      "aliases": []
+     },
+     {
+      "name": "NEC",
+      "aliases": []
+     },
+     {
+      "name": "Epson",
+      "aliases": []
+     },
+     {
+      "name": "Brother",
+      "aliases": []
+     },
+     {
+      "name": "Ricoh",
+      "aliases": []
+     },
+     {
+      "name": "Olympus",
+      "aliases": []
+     },
+     {
+      "name": "Fujifilm",
+      "aliases": [
+       "Fuji"
+      ]
+     },
+     {
+      "name": "Kodak",
+      "aliases": []
+     },
+     {
+      "name": "Leica",
+      "aliases": []
+     },
+     {
+      "name": "GoPro",
+      "aliases": []
+     },
+     {
+      "name": "Garmin",
+      "aliases": []
+     },
+     {
+      "name": "Fitbit",
+      "aliases": []
+     },
+     {
+      "name": "Logitech",
+      "aliases": []
+     },
+     {
+      "name": "Razer",
+      "aliases": []
+     },
+     {
+      "name": "Corsair",
+      "aliases": []
+     },
+     {
+      "name": "Sennheiser",
+      "aliases": []
+     },
+     {
+      "name": "Beats",
+      "aliases": []
+     },
+     {
+      "name": "JBL",
+      "aliases": []
+     },
+     {
+      "name": "Harman Kardon",
+      "aliases": []
+     },
+     {
+      "name": "Marshall",
+      "aliases": []
+     },
+     {
+      "name": "Sonos",
+      "aliases": []
+     },
+     {
+      "name": "Roku",
+      "aliases": []
+     },
+     {
+      "name": "TCL",
+      "aliases": []
+     },
+     {
+      "name": "Hisense",
+      "aliases": []
+     },
+     {
+      "name": "Vizio",
+      "aliases": []
+     },
+     {
+      "name": "OnePlus",
+      "aliases": []
+     },
+     {
+      "name": "Oppo",
+      "aliases": [
+       "OPPO"
+      ]
+     },
+     {
+      "name": "Vivo",
+      "aliases": []
+     },
+     {
+      "name": "Realme",
+      "aliases": []
+     },
+     {
+      "name": "Honor",
+      "aliases": []
+     },
+     {
+      "name": "ZTE",
+      "aliases": []
+     },
+     {
+      "name": "BlackBerry",
+      "aliases": [
+       "Research In Motion",
+       "RIM"
+      ]
+     },
+     {
+      "name": "HTC",
+      "aliases": []
+     },
+     {
+      "name": "Palm",
+      "aliases": []
+     },
+     {
+      "name": "Amazon",
+      "aliases": [
+       "Kindle"
+      ]
+     },
+     {
+      "name": "Whirlpool",
+      "aliases": []
+     },
+     {
+      "name": "Electrolux",
+      "aliases": []
+     },
+     {
+      "name": "Miele",
+      "aliases": []
+     },
+     {
+      "name": "Haier",
+      "aliases": []
+     },
+     {
+      "name": "Hoover",
+      "aliases": []
+     },
+     {
+      "name": "Kenmore",
+      "aliases": []
+     },
+     {
+      "name": "Maytag",
+      "aliases": []
+     },
+     {
+      "name": "GE",
+      "aliases": [
+       "General Electric"
+      ]
+     },
+     {
+      "name": "Smeg",
+      "aliases": []
+     },
+     {
+      "name": "Beko",
+      "aliases": []
+     },
+     {
+      "name": "Indesit",
+      "aliases": []
+     },
+     {
+      "name": "Zanussi",
+      "aliases": []
+     },
+     {
+      "name": "AEG",
+      "aliases": []
+     },
+     {
+      "name": "Kitchenaid",
+      "aliases": [
+       "KitchenAid"
+      ]
+     },
+     {
+      "name": "Breville",
+      "aliases": []
+     },
+     {
+      "name": "Sage",
+      "aliases": []
+     },
+     {
+      "name": "Nespresso",
+      "aliases": []
+     },
+     {
+      "name": "Keurig",
+      "aliases": []
+     },
+     {
+      "name": "Krups",
+      "aliases": []
+     },
+     {
+      "name": "De'Longhi",
+      "aliases": [
+       "DeLonghi"
+      ]
+     },
+     {
+      "name": "Braun",
+      "aliases": []
+     },
+     {
+      "name": "Tefal",
+      "aliases": []
+     },
+     {
+      "name": "Russell Hobbs",
+      "aliases": []
+     },
+     {
+      "name": "Morphy Richards",
+      "aliases": []
+     },
+     {
+      "name": "Instant Pot",
+      "aliases": []
+     },
+     {
+      "name": "Vitamix",
+      "aliases": []
+     },
+     {
+      "name": "Ninja",
+      "aliases": []
+     },
+     {
+      "name": "iRobot",
+      "aliases": [
+       "Roomba"
+      ]
+     },
+     {
+      "name": "Shark",
+      "aliases": []
+     },
+     {
+      "name": "Vax",
+      "aliases": []
+     },
+     {
+      "name": "Henry",
+      "aliases": []
+     },
+     {
+      "name": "Black+Decker",
+      "aliases": [
+       "Black & Decker"
+      ]
+     },
+     {
+      "name": "Makita",
+      "aliases": []
+     },
+     {
+      "name": "DeWalt",
+      "aliases": []
+     },
+     {
+      "name": "Milwaukee",
+      "aliases": []
+     },
+     {
+      "name": "Ryobi",
+      "aliases": []
+     },
+     {
+      "name": "Hilti",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Atari",
+      "aliases": []
+     },
+     {
+      "name": "Sinclair",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Bang & Olufsen",
+     "aliases": [
+      "Bang and Olufsen",
+      "B&O"
+     ]
+    },
+    "pearlBlurb": "The Danish brand Bang & Olufsen has been making sleek, design-led audio equipment since 1925.",
+    "validityRule": "Any company or brand that makes consumer electronics, appliances, computers, phones or other technology products."
+   },
+   "deepCuts": [
+    {
+     "name": "Nvidia",
+     "aliases": [
+      "NVIDIA"
+     ]
+    },
+    {
+     "name": "AMD",
+     "aliases": [
+      "Advanced Micro Devices"
+     ]
+    },
+    {
+     "name": "Qualcomm",
+     "aliases": []
+    },
+    {
+     "name": "MediaTek",
+     "aliases": []
+    },
+    {
+     "name": "Broadcom",
+     "aliases": []
+    },
+    {
+     "name": "Texas Instruments",
+     "aliases": [
+      "TI"
+     ]
+    },
+    {
+     "name": "Micron",
+     "aliases": []
+    },
+    {
+     "name": "Western Digital",
+     "aliases": [
+      "WD"
+     ]
+    },
+    {
+     "name": "Seagate",
+     "aliases": []
+    },
+    {
+     "name": "SanDisk",
+     "aliases": []
+    },
+    {
+     "name": "Kingston",
+     "aliases": []
+    },
+    {
+     "name": "Crucial",
+     "aliases": []
+    },
+    {
+     "name": "SK Hynix",
+     "aliases": [
+      "Hynix"
+     ]
+    },
+    {
+     "name": "Foxconn",
+     "aliases": [
+      "Hon Hai"
+     ]
+    },
+    {
+     "name": "Cisco",
+     "aliases": []
+    },
+    {
+     "name": "Juniper",
+     "aliases": []
+    },
+    {
+     "name": "Netgear",
+     "aliases": []
+    },
+    {
+     "name": "TP-Link",
+     "aliases": [
+      "TP Link"
+     ]
+    },
+    {
+     "name": "D-Link",
+     "aliases": [
+      "D Link"
+     ]
+    },
+    {
+     "name": "Linksys",
+     "aliases": []
+    },
+    {
+     "name": "Belkin",
+     "aliases": []
+    },
+    {
+     "name": "Ubiquiti",
+     "aliases": []
+    },
+    {
+     "name": "Arlo",
+     "aliases": []
+    },
+    {
+     "name": "Ring",
+     "aliases": []
+    },
+    {
+     "name": "Nest",
+     "aliases": []
+    },
+    {
+     "name": "Ecobee",
+     "aliases": []
+    },
+    {
+     "name": "Philips Hue",
+     "aliases": [
+      "Hue"
+     ]
+    },
+    {
+     "name": "Wemo",
+     "aliases": []
+    },
+    {
+     "name": "Bowers & Wilkins",
+     "aliases": [
+      "Bowers and Wilkins",
+      "B&W"
+     ]
+    },
+    {
+     "name": "KEF",
+     "aliases": []
+    },
+    {
+     "name": "Focal",
+     "aliases": []
+    },
+    {
+     "name": "Klipsch",
+     "aliases": []
+    },
+    {
+     "name": "Polk Audio",
+     "aliases": [
+      "Polk"
+     ]
+    },
+    {
+     "name": "Denon",
+     "aliases": []
+    },
+    {
+     "name": "Marantz",
+     "aliases": []
+    },
+    {
+     "name": "Onkyo",
+     "aliases": []
+    },
+    {
+     "name": "Technics",
+     "aliases": []
+    },
+    {
+     "name": "Teac",
+     "aliases": []
+    },
+    {
+     "name": "Akai",
+     "aliases": []
+    },
+    {
+     "name": "Aiwa",
+     "aliases": []
+    },
+    {
+     "name": "Sanyo",
+     "aliases": []
+    },
+    {
+     "name": "Grundig",
+     "aliases": []
+    },
+    {
+     "name": "Telefunken",
+     "aliases": []
+    },
+    {
+     "name": "Loewe",
+     "aliases": []
+    },
+    {
+     "name": "Blaupunkt",
+     "aliases": []
+    },
+    {
+     "name": "Becker",
+     "aliases": []
+    },
+    {
+     "name": "Revox",
+     "aliases": []
+    },
+    {
+     "name": "Nakamichi",
+     "aliases": []
+    },
+    {
+     "name": "Luxman",
+     "aliases": []
+    },
+    {
+     "name": "Cambridge Audio",
+     "aliases": []
+    },
+    {
+     "name": "Naim",
+     "aliases": []
+    },
+    {
+     "name": "Linn",
+     "aliases": []
+    },
+    {
+     "name": "Arcam",
+     "aliases": []
+    },
+    {
+     "name": "Rega",
+     "aliases": []
+    },
+    {
+     "name": "Pro-Ject",
+     "aliases": [
+      "Pro Ject"
+     ]
+    },
+    {
+     "name": "Audio-Technica",
+     "aliases": [
+      "Audio Technica"
+     ]
+    },
+    {
+     "name": "Shure",
+     "aliases": []
+    },
+    {
+     "name": "AKG",
+     "aliases": []
+    },
+    {
+     "name": "Beyerdynamic",
+     "aliases": []
+    },
+    {
+     "name": "Skullcandy",
+     "aliases": []
+    },
+    {
+     "name": "Jabra",
+     "aliases": []
+    },
+    {
+     "name": "Plantronics",
+     "aliases": [
+      "Poly"
+     ]
+    },
+    {
+     "name": "Anker",
+     "aliases": []
+    },
+    {
+     "name": "Soundcore",
+     "aliases": []
+    },
+    {
+     "name": "Ultimate Ears",
+     "aliases": [
+      "UE Boom"
+     ]
+    },
+    {
+     "name": "Zebronics",
+     "aliases": []
+    },
+    {
+     "name": "boAt",
+     "aliases": [
+      "Boat"
+     ]
+    },
+    {
+     "name": "Noise",
+     "aliases": []
+    },
+    {
+     "name": "Micromax",
+     "aliases": []
+    },
+    {
+     "name": "Lava",
+     "aliases": []
+    },
+    {
+     "name": "Karbonn",
+     "aliases": []
+    },
+    {
+     "name": "Intex",
+     "aliases": []
+    },
+    {
+     "name": "Videocon",
+     "aliases": []
+    },
+    {
+     "name": "Onida",
+     "aliases": []
+    },
+    {
+     "name": "Godrej",
+     "aliases": []
+    },
+    {
+     "name": "Bajaj",
+     "aliases": []
+    },
+    {
+     "name": "Havells",
+     "aliases": []
+    },
+    {
+     "name": "Crompton",
+     "aliases": []
+    },
+    {
+     "name": "Usha",
+     "aliases": []
+    },
+    {
+     "name": "Orient",
+     "aliases": []
+    },
+    {
+     "name": "Voltas",
+     "aliases": []
+    },
+    {
+     "name": "Blue Star",
+     "aliases": []
+    },
+    {
+     "name": "IFB",
+     "aliases": []
+    },
+    {
+     "name": "Sigma",
+     "aliases": []
+    },
+    {
+     "name": "Tamron",
+     "aliases": []
+    },
+    {
+     "name": "Pentax",
+     "aliases": []
+    },
+    {
+     "name": "Hasselblad",
+     "aliases": []
+    },
+    {
+     "name": "Phase One",
+     "aliases": []
+    },
+    {
+     "name": "Polaroid",
+     "aliases": []
+    },
+    {
+     "name": "Instax",
+     "aliases": []
+    },
+    {
+     "name": "Lomography",
+     "aliases": []
+    },
+    {
+     "name": "DJI",
+     "aliases": []
+    },
+    {
+     "name": "Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Insta360",
+     "aliases": []
+    },
+    {
+     "name": "Suunto",
+     "aliases": []
+    },
+    {
+     "name": "Polar",
+     "aliases": []
+    },
+    {
+     "name": "Withings",
+     "aliases": []
+    },
+    {
+     "name": "Oura",
+     "aliases": []
+    },
+    {
+     "name": "Whoop",
+     "aliases": []
+    },
+    {
+     "name": "Huami",
+     "aliases": [
+      "Amazfit"
+     ]
+    },
+    {
+     "name": "Zepp",
+     "aliases": []
+    },
+    {
+     "name": "Fossil",
+     "aliases": []
+    },
+    {
+     "name": "Timex",
+     "aliases": []
+    },
+    {
+     "name": "Tissot",
+     "aliases": []
+    },
+    {
+     "name": "Swatch",
+     "aliases": []
+    },
+    {
+     "name": "Pebble",
+     "aliases": []
+    },
+    {
+     "name": "Sonim",
+     "aliases": []
+    },
+    {
+     "name": "Fairphone",
+     "aliases": []
+    },
+    {
+     "name": "Nothing",
+     "aliases": []
+    },
+    {
+     "name": "Sony Ericsson",
+     "aliases": []
+    },
+    {
+     "name": "Alcatel",
+     "aliases": []
+    },
+    {
+     "name": "Siemens Mobile",
+     "aliases": []
+    },
+    {
+     "name": "Sagem",
+     "aliases": []
+    },
+    {
+     "name": "Vertu",
+     "aliases": []
+    },
+    {
+     "name": "Amstrad",
+     "aliases": []
+    },
+    {
+     "name": "Commodore",
+     "aliases": []
+    },
+    {
+     "name": "Acorn",
+     "aliases": []
+    },
+    {
+     "name": "Sega",
+     "aliases": []
+    },
+    {
+     "name": "Valve",
+     "aliases": [
+      "Steam Deck"
+     ]
+    },
+    {
+     "name": "Oculus",
+     "aliases": [
+      "Meta Quest",
+      "Quest"
+     ]
+    },
+    {
+     "name": "HTC Vive",
+     "aliases": [
+      "Vive"
+     ]
+    },
+    {
+     "name": "Pimax",
+     "aliases": []
+    },
+    {
+     "name": "Magic Leap",
+     "aliases": []
+    },
+    {
+     "name": "Lutron",
+     "aliases": []
+    },
+    {
+     "name": "Honeywell",
+     "aliases": []
+    },
+    {
+     "name": "Schneider Electric",
+     "aliases": []
+    },
+    {
+     "name": "ABB",
+     "aliases": []
+    },
+    {
+     "name": "Legrand",
+     "aliases": []
+    },
+    {
+     "name": "Eaton",
+     "aliases": []
+    },
+    {
+     "name": "Emerson",
+     "aliases": []
+    },
+    {
+     "name": "Rockwell Automation",
+     "aliases": []
+    },
+    {
+     "name": "Fluke",
+     "aliases": []
+    },
+    {
+     "name": "Keysight",
+     "aliases": []
+    },
+    {
+     "name": "Tektronix",
+     "aliases": []
+    },
+    {
+     "name": "Agilent",
+     "aliases": []
+    },
+    {
+     "name": "Rohde & Schwarz",
+     "aliases": []
+    },
+    {
+     "name": "Yokogawa",
+     "aliases": []
+    },
+    {
+     "name": "Omron",
+     "aliases": []
+    },
+    {
+     "name": "Keyence",
+     "aliases": []
+    },
+    {
+     "name": "Getac",
+     "aliases": []
+    },
+    {
+     "name": "Zebra Technologies",
+     "aliases": [
+      "Zebra"
+     ]
+    },
+    {
+     "name": "Eizo",
+     "aliases": []
+    },
+    {
+     "name": "BenQ",
+     "aliases": []
+    },
+    {
+     "name": "ViewSonic",
+     "aliases": []
+    },
+    {
+     "name": "AOC",
+     "aliases": []
+    },
+    {
+     "name": "Iiyama",
+     "aliases": []
+    },
+    {
+     "name": "MSI",
+     "aliases": [
+      "Micro-Star"
+     ]
+    },
+    {
+     "name": "Gigabyte",
+     "aliases": []
+    },
+    {
+     "name": "EVGA",
+     "aliases": []
+    },
+    {
+     "name": "Zotac",
+     "aliases": []
+    },
+    {
+     "name": "Sapphire",
+     "aliases": []
+    },
+    {
+     "name": "PowerColor",
+     "aliases": []
+    },
+    {
+     "name": "Thermaltake",
+     "aliases": []
+    },
+    {
+     "name": "Cooler Master",
+     "aliases": []
+    },
+    {
+     "name": "NZXT",
+     "aliases": []
+    },
+    {
+     "name": "Noctua",
+     "aliases": []
+    },
+    {
+     "name": "Be Quiet",
+     "aliases": [
+      "be quiet!"
+     ]
+    },
+    {
+     "name": "Fractal Design",
+     "aliases": []
+    },
+    {
+     "name": "Lian Li",
+     "aliases": []
+    },
+    {
+     "name": "SteelSeries",
+     "aliases": []
+    },
+    {
+     "name": "HyperX",
+     "aliases": []
+    },
+    {
+     "name": "Roccat",
+     "aliases": []
+    },
+    {
+     "name": "Mad Catz",
+     "aliases": []
+    },
+    {
+     "name": "Turtle Beach",
+     "aliases": []
+    },
+    {
+     "name": "Astro",
+     "aliases": []
+    },
+    {
+     "name": "Elgato",
+     "aliases": []
+    },
+    {
+     "name": "Blue Microphones",
+     "aliases": [
+      "Blue Yeti"
+     ]
+    },
+    {
+     "name": "Rode",
+     "aliases": [
+      "RØDE"
+     ]
+    },
+    {
+     "name": "Zoom",
+     "aliases": []
+    },
+    {
+     "name": "Focusrite",
+     "aliases": []
+    },
+    {
+     "name": "Behringer",
+     "aliases": []
+    },
+    {
+     "name": "Roland",
+     "aliases": []
+    },
+    {
+     "name": "Korg",
+     "aliases": []
+    },
+    {
+     "name": "Moog",
+     "aliases": []
+    },
+    {
+     "name": "Native Instruments",
+     "aliases": []
+    },
+    {
+     "name": "Akai Professional",
+     "aliases": []
+    },
+    {
+     "name": "Pioneer DJ",
+     "aliases": []
+    },
+    {
+     "name": "Numark",
+     "aliases": []
+    },
+    {
+     "name": "Traktor",
+     "aliases": []
+    },
+    {
+     "name": "Wacom",
+     "aliases": []
+    },
+    {
+     "name": "Huion",
+     "aliases": []
+    },
+    {
+     "name": "XP-Pen",
+     "aliases": []
+    },
+    {
+     "name": "Remarkable",
+     "aliases": [
+      "reMarkable"
+     ]
+    },
+    {
+     "name": "Onyx Boox",
+     "aliases": [
+      "Boox"
+     ]
+    },
+    {
+     "name": "Theragun",
+     "aliases": []
+    },
+    {
+     "name": "Hyperice",
+     "aliases": []
+    },
+    {
+     "name": "Philips Sonicare",
+     "aliases": [
+      "Sonicare"
+     ]
+    },
+    {
+     "name": "Oral-B",
+     "aliases": [
+      "Oral B"
+     ]
+    },
+    {
+     "name": "Waterpik",
+     "aliases": []
+    },
+    {
+     "name": "Remington",
+     "aliases": []
+    },
+    {
+     "name": "Wahl",
+     "aliases": []
+    },
+    {
+     "name": "Babyliss",
+     "aliases": [
+      "BaByliss"
+     ]
+    },
+    {
+     "name": "Conair",
+     "aliases": []
+    },
+    {
+     "name": "T3",
+     "aliases": []
+    },
+    {
+     "name": "GHD",
+     "aliases": []
+    },
+    {
+     "name": "Foreo",
+     "aliases": []
+    },
+    {
+     "name": "Clarisonic",
+     "aliases": []
+    },
+    {
+     "name": "Eufy",
+     "aliases": []
+    },
+    {
+     "name": "Roborock",
+     "aliases": []
+    },
+    {
+     "name": "Ecovacs",
+     "aliases": []
+    },
+    {
+     "name": "Dreame",
+     "aliases": []
+    },
+    {
+     "name": "Gree",
+     "aliases": []
+    },
+    {
+     "name": "Midea",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a fairy tale, nursery rhyme or folk tale",
+   "category": "Folklore",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Cinderella",
+      "aliases": []
+     },
+     {
+      "name": "Snow White",
+      "aliases": []
+     },
+     {
+      "name": "Little Red Riding Hood",
+      "aliases": [
+       "Red Riding Hood"
+      ]
+     },
+     {
+      "name": "Hansel and Gretel",
+      "aliases": []
+     },
+     {
+      "name": "Goldilocks and the Three Bears",
+      "aliases": [
+       "Goldilocks"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Sleeping Beauty",
+      "aliases": [
+       "Briar Rose"
+      ]
+     },
+     {
+      "name": "Jack and the Beanstalk",
+      "aliases": []
+     },
+     {
+      "name": "The Three Little Pigs",
+      "aliases": [
+       "Three Little Pigs"
+      ]
+     },
+     {
+      "name": "Rapunzel",
+      "aliases": []
+     },
+     {
+      "name": "The Ugly Duckling",
+      "aliases": [
+       "Ugly Duckling"
+      ]
+     },
+     {
+      "name": "The Little Mermaid",
+      "aliases": []
+     },
+     {
+      "name": "Beauty and the Beast",
+      "aliases": []
+     },
+     {
+      "name": "Rumpelstiltskin",
+      "aliases": []
+     },
+     {
+      "name": "The Gingerbread Man",
+      "aliases": [
+       "Gingerbread Man"
+      ]
+     },
+     {
+      "name": "Humpty Dumpty",
+      "aliases": []
+     },
+     {
+      "name": "Jack and Jill",
+      "aliases": []
+     },
+     {
+      "name": "Little Miss Muffet",
+      "aliases": [
+       "Miss Muffet"
+      ]
+     },
+     {
+      "name": "Twinkle Twinkle Little Star",
+      "aliases": []
+     },
+     {
+      "name": "Baa Baa Black Sheep",
+      "aliases": []
+     },
+     {
+      "name": "Hickory Dickory Dock",
+      "aliases": []
+     },
+     {
+      "name": "Old Mother Hubbard",
+      "aliases": []
+     },
+     {
+      "name": "The Princess and the Pea",
+      "aliases": [
+       "Princess and the Pea"
+      ]
+     },
+     {
+      "name": "Pinocchio",
+      "aliases": []
+     },
+     {
+      "name": "The Emperor's New Clothes",
+      "aliases": [
+       "Emperors New Clothes"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "The Frog Prince",
+      "aliases": [
+       "Frog Prince"
+      ]
+     },
+     {
+      "name": "The Snow Queen",
+      "aliases": [
+       "Snow Queen"
+      ]
+     },
+     {
+      "name": "Thumbelina",
+      "aliases": []
+     },
+     {
+      "name": "The Little Match Girl",
+      "aliases": [
+       "Little Match Girl"
+      ]
+     },
+     {
+      "name": "The Steadfast Tin Soldier",
+      "aliases": [
+       "Steadfast Tin Soldier",
+       "Tin Soldier"
+      ]
+     },
+     {
+      "name": "The Nightingale",
+      "aliases": []
+     },
+     {
+      "name": "The Wild Swans",
+      "aliases": [
+       "Wild Swans"
+      ]
+     },
+     {
+      "name": "The Red Shoes",
+      "aliases": [
+       "Red Shoes"
+      ]
+     },
+     {
+      "name": "The Tinderbox",
+      "aliases": [
+       "Tinderbox"
+      ]
+     },
+     {
+      "name": "The Brave Little Tailor",
+      "aliases": [
+       "Brave Little Tailor",
+       "Valiant Little Tailor"
+      ]
+     },
+     {
+      "name": "The Bremen Town Musicians",
+      "aliases": [
+       "Bremen Town Musicians",
+       "Town Musicians of Bremen"
+      ]
+     },
+     {
+      "name": "The Elves and the Shoemaker",
+      "aliases": [
+       "Elves and the Shoemaker"
+      ]
+     },
+     {
+      "name": "The Golden Goose",
+      "aliases": [
+       "Golden Goose"
+      ]
+     },
+     {
+      "name": "The Fisherman and His Wife",
+      "aliases": [
+       "Fisherman and His Wife"
+      ]
+     },
+     {
+      "name": "Tom Thumb",
+      "aliases": [
+       "Thumbling"
+      ]
+     },
+     {
+      "name": "The Twelve Dancing Princesses",
+      "aliases": [
+       "Twelve Dancing Princesses"
+      ]
+     },
+     {
+      "name": "Snow White and Rose Red",
+      "aliases": [
+       "Snow-White and Rose-Red"
+      ]
+     },
+     {
+      "name": "Mother Holle",
+      "aliases": [
+       "Frau Holle"
+      ]
+     },
+     {
+      "name": "The Goose Girl",
+      "aliases": [
+       "Goose Girl"
+      ]
+     },
+     {
+      "name": "The Magic Porridge Pot",
+      "aliases": [
+       "Sweet Porridge"
+      ]
+     },
+     {
+      "name": "Hop-o'-My-Thumb",
+      "aliases": [
+       "Hop o' My Thumb",
+       "Little Thumb"
+      ]
+     },
+     {
+      "name": "Donkeyskin",
+      "aliases": [
+       "Donkey Skin",
+       "Peau d'Âne"
+      ]
+     },
+     {
+      "name": "Diamonds and Toads",
+      "aliases": [
+       "Toads and Diamonds"
+      ]
+     },
+     {
+      "name": "Chicken Little",
+      "aliases": [
+       "Henny Penny",
+       "Chicken Licken"
+      ]
+     },
+     {
+      "name": "The Little Red Hen",
+      "aliases": [
+       "Little Red Hen"
+      ]
+     },
+     {
+      "name": "The Three Billy Goats Gruff",
+      "aliases": [
+       "Three Billy Goats Gruff",
+       "Billy Goats Gruff"
+      ]
+     },
+     {
+      "name": "The Boy Who Cried Wolf",
+      "aliases": [
+       "Boy Who Cried Wolf"
+      ]
+     },
+     {
+      "name": "The Tortoise and the Hare",
+      "aliases": [
+       "Tortoise and the Hare",
+       "The Hare and the Tortoise"
+      ]
+     },
+     {
+      "name": "The Fox and the Grapes",
+      "aliases": [
+       "Fox and the Grapes",
+       "Sour Grapes"
+      ]
+     },
+     {
+      "name": "The Ant and the Grasshopper",
+      "aliases": [
+       "Ant and the Grasshopper"
+      ]
+     },
+     {
+      "name": "The Lion and the Mouse",
+      "aliases": [
+       "Lion and the Mouse"
+      ]
+     },
+     {
+      "name": "The Town Mouse and the Country Mouse",
+      "aliases": [
+       "Town Mouse and Country Mouse",
+       "Country Mouse and the Town Mouse"
+      ]
+     },
+     {
+      "name": "The Goose That Laid the Golden Eggs",
+      "aliases": [
+       "Goose That Laid the Golden Eggs"
+      ]
+     },
+     {
+      "name": "The Crow and the Pitcher",
+      "aliases": [
+       "Crow and the Pitcher"
+      ]
+     },
+     {
+      "name": "The Dog and His Reflection",
+      "aliases": [
+       "Dog and His Reflection"
+      ]
+     },
+     {
+      "name": "Aladdin",
+      "aliases": [
+       "Aladdin and the Magic Lamp",
+       "Aladdin and the Wonderful Lamp"
+      ]
+     },
+     {
+      "name": "Ali Baba and the Forty Thieves",
+      "aliases": [
+       "Ali Baba"
+      ]
+     },
+     {
+      "name": "Sinbad the Sailor",
+      "aliases": [
+       "Sinbad"
+      ]
+     },
+     {
+      "name": "The Pied Piper of Hamelin",
+      "aliases": [
+       "Pied Piper of Hamelin",
+       "Pied Piper"
+      ]
+     },
+     {
+      "name": "Baba Yaga",
+      "aliases": []
+     },
+     {
+      "name": "The Firebird",
+      "aliases": [
+       "Firebird",
+       "The Firebird and Grey Wolf"
+      ]
+     },
+     {
+      "name": "Vasilisa the Beautiful",
+      "aliases": [
+       "Vasilisa the Fair"
+      ]
+     },
+     {
+      "name": "Morozko",
+      "aliases": [
+       "Father Frost",
+       "Grandfather Frost"
+      ]
+     },
+     {
+      "name": "The Golem",
+      "aliases": [
+       "Golem of Prague"
+      ]
+     },
+     {
+      "name": "Anansi the Spider",
+      "aliases": [
+       "Anansi"
+      ]
+     },
+     {
+      "name": "Robin Hood",
+      "aliases": []
+     },
+     {
+      "name": "King Arthur and the Sword in the Stone",
+      "aliases": [
+       "Sword in the Stone"
+      ]
+     },
+     {
+      "name": "Dick Whittington and His Cat",
+      "aliases": [
+       "Dick Whittington"
+      ]
+     },
+     {
+      "name": "Tam Lin",
+      "aliases": []
+     },
+     {
+      "name": "Finn McCool",
+      "aliases": [
+       "Fionn mac Cumhaill",
+       "Finn MacCool"
+      ]
+     },
+     {
+      "name": "The Children of Lir",
+      "aliases": [
+       "Children of Lir"
+      ]
+     },
+     {
+      "name": "Mother Goose",
+      "aliases": []
+     },
+     {
+      "name": "Little Bo Peep",
+      "aliases": [
+       "Bo Peep"
+      ]
+     },
+     {
+      "name": "Little Boy Blue",
+      "aliases": []
+     },
+     {
+      "name": "Little Jack Horner",
+      "aliases": [
+       "Jack Horner"
+      ]
+     },
+     {
+      "name": "Mary Had a Little Lamb",
+      "aliases": [
+       "Mary Had a Little Lamb"
+      ]
+     },
+     {
+      "name": "Mary, Mary, Quite Contrary",
+      "aliases": [
+       "Mary Mary Quite Contrary"
+      ]
+     },
+     {
+      "name": "London Bridge Is Falling Down",
+      "aliases": [
+       "London Bridge"
+      ]
+     },
+     {
+      "name": "Ring a Ring o' Roses",
+      "aliases": [
+       "Ring Around the Rosie",
+       "Ring a Ring of Roses"
+      ]
+     },
+     {
+      "name": "Row, Row, Row Your Boat",
+      "aliases": [
+       "Row Row Row Your Boat"
+      ]
+     },
+     {
+      "name": "Pat-a-cake",
+      "aliases": [
+       "Pat a Cake",
+       "Pattycake"
+      ]
+     },
+     {
+      "name": "Georgie Porgie",
+      "aliases": []
+     },
+     {
+      "name": "Simple Simon",
+      "aliases": []
+     },
+     {
+      "name": "Old King Cole",
+      "aliases": []
+     },
+     {
+      "name": "The Grand Old Duke of York",
+      "aliases": [
+       "Grand Old Duke of York"
+      ]
+     },
+     {
+      "name": "Three Blind Mice",
+      "aliases": []
+     },
+     {
+      "name": "Hey Diddle Diddle",
+      "aliases": []
+     },
+     {
+      "name": "Sing a Song of Sixpence",
+      "aliases": []
+     },
+     {
+      "name": "Pop Goes the Weasel",
+      "aliases": []
+     },
+     {
+      "name": "One Two Buckle My Shoe",
+      "aliases": [
+       "One, Two, Buckle My Shoe"
+      ]
+     },
+     {
+      "name": "The Wheels on the Bus",
+      "aliases": [
+       "Wheels on the Bus"
+      ]
+     },
+     {
+      "name": "Itsy Bitsy Spider",
+      "aliases": [
+       "Incy Wincy Spider",
+       "Eensy Weensy Spider"
+      ]
+     },
+     {
+      "name": "Old MacDonald Had a Farm",
+      "aliases": [
+       "Old MacDonald"
+      ]
+     },
+     {
+      "name": "Ten Green Bottles",
+      "aliases": [
+       "Ten Green Bottles"
+      ]
+     },
+     {
+      "name": "Five Little Ducks",
+      "aliases": []
+     },
+     {
+      "name": "Five Little Monkeys",
+      "aliases": [
+       "Five Little Monkeys Jumping on the Bed"
+      ]
+     },
+     {
+      "name": "Rock-a-bye Baby",
+      "aliases": [
+       "Rock a Bye Baby",
+       "Hush Little Baby",
+       "Hush Little Baby Don't Say a Word"
+      ]
+     },
+     {
+      "name": "Oranges and Lemons",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Bluebeard",
+      "aliases": []
+     },
+     {
+      "name": "Puss in Boots",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "The Juniper Tree",
+     "aliases": [
+      "Juniper Tree"
+     ]
+    },
+    "pearlBlurb": "In this grim Brothers Grimm tale, a boy is reborn as a bird who sings a revenge song.",
+    "validityRule": "Any traditional or classic fairy tale, folk tale, fable, or nursery rhyme."
+   },
+   "deepCuts": [
+    {
+     "name": "Peter Rabbit",
+     "aliases": [
+      "The Tale of Peter Rabbit"
+     ]
+    },
+    {
+     "name": "Brer Rabbit",
+     "aliases": [
+      "Br'er Rabbit",
+      "Tar-Baby",
+      "The Tar Baby"
+     ]
+    },
+    {
+     "name": "Johnny Appleseed",
+     "aliases": []
+    },
+    {
+     "name": "Paul Bunyan",
+     "aliases": []
+    },
+    {
+     "name": "John Henry",
+     "aliases": []
+    },
+    {
+     "name": "Pecos Bill",
+     "aliases": []
+    },
+    {
+     "name": "Rip Van Winkle",
+     "aliases": []
+    },
+    {
+     "name": "The Legend of Sleepy Hollow",
+     "aliases": [
+      "Sleepy Hollow",
+      "Headless Horseman"
+     ]
+    },
+    {
+     "name": "Stone Soup",
+     "aliases": []
+    },
+    {
+     "name": "The Little Engine That Could",
+     "aliases": [
+      "Little Engine That Could"
+     ]
+    },
+    {
+     "name": "The Elephant's Child",
+     "aliases": [
+      "Elephant's Child"
+     ]
+    },
+    {
+     "name": "How the Leopard Got His Spots",
+     "aliases": []
+    },
+    {
+     "name": "The Kitsune Wife",
+     "aliases": [
+      "Kitsune"
+     ]
+    },
+    {
+     "name": "Momotaro",
+     "aliases": [
+      "Peach Boy"
+     ]
+    },
+    {
+     "name": "Urashima Taro",
+     "aliases": []
+    },
+    {
+     "name": "Kintaro",
+     "aliases": [
+      "Golden Boy"
+     ]
+    },
+    {
+     "name": "The Bamboo Cutter",
+     "aliases": [
+      "Kaguya-hime",
+      "Tale of the Bamboo Cutter",
+      "The Tale of the Bamboo Cutter"
+     ]
+    },
+    {
+     "name": "Issun-boshi",
+     "aliases": [
+      "Issun Boshi",
+      "One-Inch Boy"
+     ]
+    },
+    {
+     "name": "Hanasaka Jiisan",
+     "aliases": [
+      "The Old Man Who Made Withered Trees Blossom"
+     ]
+    },
+    {
+     "name": "Tsuru no Ongaeshi",
+     "aliases": [
+      "The Crane Wife",
+      "Crane Wife"
+     ]
+    },
+    {
+     "name": "Sarutobi Sasuke",
+     "aliases": []
+    },
+    {
+     "name": "The Monkey King",
+     "aliases": [
+      "Journey to the West",
+      "Sun Wukong"
+     ]
+    },
+    {
+     "name": "The Butterfly Lovers",
+     "aliases": [
+      "Butterfly Lovers",
+      "Liang Zhu"
+     ]
+    },
+    {
+     "name": "The Cowherd and the Weaver Girl",
+     "aliases": [
+      "Cowherd and the Weaver Girl",
+      "Niulang and Zhinu"
+     ]
+    },
+    {
+     "name": "Mulan",
+     "aliases": [
+      "Ballad of Mulan"
+     ]
+    },
+    {
+     "name": "Lady White Snake",
+     "aliases": [
+      "Legend of the White Snake",
+      "White Snake"
+     ]
+    },
+    {
+     "name": "Panchatantra",
+     "aliases": [
+      "Panchatantra Tales"
+     ]
+    },
+    {
+     "name": "Jataka Tales",
+     "aliases": [
+      "Jataka"
+     ]
+    },
+    {
+     "name": "Vikram and Betaal",
+     "aliases": [
+      "Vikram and Vetal",
+      "Baital Pachisi"
+     ]
+    },
+    {
+     "name": "Tenali Raman",
+     "aliases": []
+    },
+    {
+     "name": "Birbal and Akbar",
+     "aliases": [
+      "Akbar and Birbal"
+     ]
+    },
+    {
+     "name": "Mulla Nasruddin",
+     "aliases": [
+      "Nasreddin Hodja",
+      "Nasreddin"
+     ]
+    },
+    {
+     "name": "Arabian Nights",
+     "aliases": [
+      "One Thousand and One Nights",
+      "1001 Nights"
+     ]
+    },
+    {
+     "name": "The Seven Voyages of Sinbad",
+     "aliases": []
+    },
+    {
+     "name": "Ananse and the Pot of Wisdom",
+     "aliases": []
+    },
+    {
+     "name": "Why the Sun and Moon Live in the Sky",
+     "aliases": [
+      "Sun and Moon in the Sky"
+     ]
+    },
+    {
+     "name": "Why Mosquitoes Buzz in People's Ears",
+     "aliases": [
+      "Mosquito and the Iguana"
+     ]
+    },
+    {
+     "name": "How Spider Got a Thin Waist",
+     "aliases": []
+    },
+    {
+     "name": "The Rainbow Serpent",
+     "aliases": [
+      "Rainbow Serpent"
+     ]
+    },
+    {
+     "name": "The Legend of the Waratah",
+     "aliases": []
+    },
+    {
+     "name": "Tiddalik the Frog",
+     "aliases": [
+      "Tiddalik"
+     ]
+    },
+    {
+     "name": "Maui and the Sun",
+     "aliases": [
+      "Maui"
+     ]
+    },
+    {
+     "name": "Maui Fishing Up the Islands",
+     "aliases": [
+      "Maui Fishes Up the Islands"
+     ]
+    },
+    {
+     "name": "Hina and the Eel",
+     "aliases": []
+    },
+    {
+     "name": "Tāne",
+     "aliases": [
+      "Tane Mahuta"
+     ]
+    },
+    {
+     "name": "The Legend of Hiawatha",
+     "aliases": [
+      "Hiawatha"
+     ]
+    },
+    {
+     "name": "Raven Steals the Light",
+     "aliases": [
+      "Raven and the Box of Daylight"
+     ]
+    },
+    {
+     "name": "Coyote and the Buffalo",
+     "aliases": []
+    },
+    {
+     "name": "Coyote and the Stars",
+     "aliases": []
+    },
+    {
+     "name": "The Legend of Sleeping Bear Dunes",
+     "aliases": []
+    },
+    {
+     "name": "The Legend of the Bluebonnet",
+     "aliases": [
+      "Bluebonnet"
+     ]
+    },
+    {
+     "name": "La Llorona",
+     "aliases": [
+      "The Weeping Woman"
+     ]
+    },
+    {
+     "name": "El Cucuy",
+     "aliases": [
+      "Cucuy"
+     ]
+    },
+    {
+     "name": "The Legend of the Poinsettia",
+     "aliases": []
+    },
+    {
+     "name": "Popocatépetl and Iztaccíhuatl",
+     "aliases": [
+      "Popocatepetl and Iztaccihuatl"
+     ]
+    },
+    {
+     "name": "The Legend of the Quetzal",
+     "aliases": []
+    },
+    {
+     "name": "Curupira",
+     "aliases": []
+    },
+    {
+     "name": "Boitatá",
+     "aliases": [
+      "Boitata"
+     ]
+    },
+    {
+     "name": "Saci Pererê",
+     "aliases": [
+      "Saci"
+     ]
+    },
+    {
+     "name": "Mula sem Cabeça",
+     "aliases": [
+      "Headless Mule"
+     ]
+    },
+    {
+     "name": "The Flying Dutchman",
+     "aliases": [
+      "Flying Dutchman"
+     ]
+    },
+    {
+     "name": "King Midas",
+     "aliases": [
+      "Midas and the Golden Touch"
+     ]
+    },
+    {
+     "name": "Pandora's Box",
+     "aliases": [
+      "Pandora"
+     ]
+    },
+    {
+     "name": "Echo and Narcissus",
+     "aliases": [
+      "Narcissus"
+     ]
+    },
+    {
+     "name": "Pygmalion",
+     "aliases": []
+    },
+    {
+     "name": "Orpheus and Eurydice",
+     "aliases": []
+    },
+    {
+     "name": "Persephone and Hades",
+     "aliases": [
+      "Hades and Persephone"
+     ]
+    },
+    {
+     "name": "Icarus and Daedalus",
+     "aliases": [
+      "Daedalus and Icarus",
+      "Icarus"
+     ]
+    },
+    {
+     "name": "Perseus and Medusa",
+     "aliases": [
+      "Perseus"
+     ]
+    },
+    {
+     "name": "Theseus and the Minotaur",
+     "aliases": [
+      "Minotaur"
+     ]
+    },
+    {
+     "name": "Sir Gawain and the Green Knight",
+     "aliases": [
+      "Gawain and the Green Knight"
+     ]
+    },
+    {
+     "name": "The Legend of the Holy Grail",
+     "aliases": [
+      "Holy Grail"
+     ]
+    },
+    {
+     "name": "Tristan and Isolde",
+     "aliases": [
+      "Tristan and Iseult"
+     ]
+    },
+    {
+     "name": "The Lady of Shalott",
+     "aliases": [
+      "Lady of Shalott"
+     ]
+    },
+    {
+     "name": "Lady Godiva",
+     "aliases": []
+    },
+    {
+     "name": "Tam O'Shanter",
+     "aliases": [
+      "Tam o' Shanter"
+     ]
+    },
+    {
+     "name": "Thomas the Rhymer",
+     "aliases": [
+      "True Thomas"
+     ]
+    },
+    {
+     "name": "Kate Crackernuts",
+     "aliases": []
+    },
+    {
+     "name": "Molly Whuppie",
+     "aliases": []
+    },
+    {
+     "name": "Mr Fox",
+     "aliases": [
+      "Mr. Fox"
+     ]
+    },
+    {
+     "name": "Mr Miacca",
+     "aliases": []
+    },
+    {
+     "name": "The Three Sillies",
+     "aliases": [
+      "Three Sillies"
+     ]
+    },
+    {
+     "name": "Tom Tit Tot",
+     "aliases": [
+      "Tom Tit Tot"
+     ]
+    },
+    {
+     "name": "The Master Maid",
+     "aliases": []
+    },
+    {
+     "name": "East of the Sun and West of the Moon",
+     "aliases": [
+      "East o' the Sun and West o' the Moon"
+     ]
+    },
+    {
+     "name": "Askeladden",
+     "aliases": [
+      "Ash Lad",
+      "The Ash Lad"
+     ]
+    },
+    {
+     "name": "The Princess on the Glass Hill",
+     "aliases": [
+      "Princess on the Glass Hill"
+     ]
+    },
+    {
+     "name": "Pekka and the Wolf",
+     "aliases": []
+    },
+    {
+     "name": "The Snow Maiden",
+     "aliases": [
+      "Snegurochka",
+      "Snow Maiden"
+     ]
+    },
+    {
+     "name": "Koschei the Deathless",
+     "aliases": [
+      "Koschei"
+     ]
+    },
+    {
+     "name": "The Frog Princess",
+     "aliases": [
+      "Frog Princess",
+      "Tsarevna Frog"
+     ]
+    },
+    {
+     "name": "Ivan Tsarevich and the Grey Wolf",
+     "aliases": [
+      "Ivan Tsarevich"
+     ]
+    },
+    {
+     "name": "The Little Humpbacked Horse",
+     "aliases": [
+      "Humpbacked Horse"
+     ]
+    },
+    {
+     "name": "Kolobok",
+     "aliases": [
+      "The Round Bun",
+      "Round Bun"
+     ]
+    },
+    {
+     "name": "Terem-Teremok",
+     "aliases": [
+      "Teremok"
+     ]
+    },
+    {
+     "name": "Masha and the Bear",
+     "aliases": [
+      "Masha and Bear"
+     ]
+    },
+    {
+     "name": "The Turnip",
+     "aliases": [
+      "The Giant Turnip",
+      "Giant Turnip"
+     ]
+    },
+    {
+     "name": "The Mitten",
+     "aliases": [
+      "The Mitten Ukrainian"
+     ]
+    },
+    {
+     "name": "Dragon of Wawel",
+     "aliases": [
+      "Smok Wawelski"
+     ]
+    },
+    {
+     "name": "The Golden Slipper",
+     "aliases": [
+      "Golden Slipper"
+     ]
+    },
+    {
+     "name": "Yeh-Shen",
+     "aliases": [
+      "Ye Xian"
+     ]
+    },
+    {
+     "name": "Tattercoats",
+     "aliases": [
+      "Cap o' Rushes",
+      "Cap O' Rushes"
+     ]
+    },
+    {
+     "name": "The Robber Bridegroom",
+     "aliases": [
+      "Robber Bridegroom"
+     ]
+    },
+    {
+     "name": "The Twelve Brothers",
+     "aliases": []
+    },
+    {
+     "name": "The Seven Ravens",
+     "aliases": [
+      "Seven Ravens"
+     ]
+    },
+    {
+     "name": "The Six Swans",
+     "aliases": [
+      "Six Swans"
+     ]
+    },
+    {
+     "name": "The Singing Springing Lark",
+     "aliases": [
+      "Singing Springing Lark"
+     ]
+    },
+    {
+     "name": "Iron John",
+     "aliases": [
+      "Iron Hans"
+     ]
+    },
+    {
+     "name": "The Devil with the Three Golden Hairs",
+     "aliases": [
+      "Devil with the Three Golden Hairs"
+     ]
+    },
+    {
+     "name": "The Water of Life",
+     "aliases": [
+      "Water of Life"
+     ]
+    },
+    {
+     "name": "The Queen Bee",
+     "aliases": [
+      "Queen Bee"
+     ]
+    },
+    {
+     "name": "The White Snake",
+     "aliases": []
+    },
+    {
+     "name": "The Spirit in the Bottle",
+     "aliases": [
+      "Spirit in the Bottle"
+     ]
+    },
+    {
+     "name": "The Gold Children",
+     "aliases": []
+    },
+    {
+     "name": "Faithful John",
+     "aliases": [
+      "Faithful Johannes"
+     ]
+    },
+    {
+     "name": "Clever Elsie",
+     "aliases": [
+      "Clever Else"
+     ]
+    },
+    {
+     "name": "Hans in Luck",
+     "aliases": [
+      "Lucky Hans"
+     ]
+    },
+    {
+     "name": "Hans My Hedgehog",
+     "aliases": [
+      "Hans the Hedgehog"
+     ]
+    },
+    {
+     "name": "The Six Servants",
+     "aliases": []
+    },
+    {
+     "name": "The Blue Light",
+     "aliases": [
+      "Blue Light"
+     ]
+    },
+    {
+     "name": "Godfather Death",
+     "aliases": []
+    },
+    {
+     "name": "The Girl Without Hands",
+     "aliases": [
+      "Girl Without Hands"
+     ]
+    },
+    {
+     "name": "The Willful Child",
+     "aliases": [
+      "Willful Child"
+     ]
+    },
+    {
+     "name": "The Star Money",
+     "aliases": [
+      "Star Money",
+      "Star Talers"
+     ]
+    },
+    {
+     "name": "The Poor Miller's Boy and the Cat",
+     "aliases": [
+      "Miller's Boy and the Cat"
+     ]
+    },
+    {
+     "name": "Cat and Mouse in Partnership",
+     "aliases": []
+    },
+    {
+     "name": "The Wolf and the Seven Young Kids",
+     "aliases": [
+      "Wolf and the Seven Young Kids",
+      "Wolf and the Seven Little Kids"
+     ]
+    },
+    {
+     "name": "The Hare and the Hedgehog",
+     "aliases": [
+      "Hare and the Hedgehog"
+     ]
+    },
+    {
+     "name": "The Table the Ass and the Stick",
+     "aliases": [
+      "Table the Ass and the Stick",
+      "Tischlein deck dich"
+     ]
+    },
+    {
+     "name": "The Golden Bird",
+     "aliases": [
+      "Golden Bird"
+     ]
+    },
+    {
+     "name": "The Spindle the Shuttle and the Needle",
+     "aliases": [
+      "Spindle Shuttle and Needle"
+     ]
+    },
+    {
+     "name": "The Old Woman in the Wood",
+     "aliases": []
+    },
+    {
+     "name": "The Three Spinners",
+     "aliases": [
+      "Three Spinners"
+     ]
+    },
+    {
+     "name": "The Seven Swabians",
+     "aliases": [
+      "Seven Swabians"
+     ]
+    },
+    {
+     "name": "The Flying Trunk",
+     "aliases": [
+      "Flying Trunk"
+     ]
+    },
+    {
+     "name": "The Swineherd",
+     "aliases": [
+      "Swineherd"
+     ]
+    },
+    {
+     "name": "The Fir Tree",
+     "aliases": [
+      "Fir Tree",
+      "The Fir-Tree"
+     ]
+    },
+    {
+     "name": "The Ice Maiden",
+     "aliases": [
+      "Ice Maiden"
+     ]
+    },
+    {
+     "name": "The Marsh King's Daughter",
+     "aliases": [
+      "Marsh King's Daughter"
+     ]
+    },
+    {
+     "name": "Ole Lukøje",
+     "aliases": [
+      "Ole Lukoie",
+      "Ole Shuteye"
+     ]
+    },
+    {
+     "name": "The Darning Needle",
+     "aliases": [
+      "Darning Needle"
+     ]
+    },
+    {
+     "name": "Little Ida's Flowers",
+     "aliases": [
+      "Little Ida's Flowers"
+     ]
+    },
+    {
+     "name": "Big Claus and Little Claus",
+     "aliases": [
+      "Little Claus and Big Claus"
+     ]
+    },
+    {
+     "name": "The Travelling Companion",
+     "aliases": [
+      "Travelling Companion",
+      "The Traveling Companion"
+     ]
+    },
+    {
+     "name": "The Wild Swans Andersen",
+     "aliases": []
+    },
+    {
+     "name": "Jack the Giant Killer",
+     "aliases": [
+      "Jack the Giant-Killer"
+     ]
+    },
+    {
+     "name": "Mr Vinegar",
+     "aliases": [
+      "Mr. Vinegar",
+      "Mr and Mrs Vinegar"
+     ]
+    },
+    {
+     "name": "Johnny-Cake",
+     "aliases": [
+      "Johnny Cake"
+     ]
+    },
+    {
+     "name": "The Wee Bannock",
+     "aliases": [
+      "Wee Bannock"
+     ]
+    },
+    {
+     "name": "Lazy Jack",
+     "aliases": [
+      "Lazy Jack"
+     ]
+    },
+    {
+     "name": "Whittington's Cat",
+     "aliases": []
+    },
+    {
+     "name": "Binnorie",
+     "aliases": [
+      "Twa Sisters",
+      "The Twa Sisters"
+     ]
+    },
+    {
+     "name": "Childe Rowland",
+     "aliases": [
+      "Child Rowland"
+     ]
+    },
+    {
+     "name": "The Old Woman and Her Pig",
+     "aliases": [
+      "Old Woman and Her Pig"
+     ]
+    },
+    {
+     "name": "The Cat and the Mouse",
+     "aliases": []
+    },
+    {
+     "name": "The Old Woman Who Lived in a Shoe",
+     "aliases": [
+      "Old Woman Who Lived in a Shoe"
+     ]
+    },
+    {
+     "name": "Wee Willie Winkie",
+     "aliases": [
+      "Willie Winkie"
+     ]
+    },
+    {
+     "name": "Little Tommy Tucker",
+     "aliases": [
+      "Tommy Tucker"
+     ]
+    },
+    {
+     "name": "Solomon Grundy",
+     "aliases": []
+    },
+    {
+     "name": "Doctor Foster",
+     "aliases": [
+      "Doctor Foster Went to Gloucester",
+      "Dr Foster"
+     ]
+    },
+    {
+     "name": "Jack Be Nimble",
+     "aliases": []
+    },
+    {
+     "name": "Peter Piper",
+     "aliases": [
+      "Peter Piper Picked a Peck of Pickled Peppers"
+     ]
+    },
+    {
+     "name": "Polly Put the Kettle On",
+     "aliases": [
+      "Polly Put the Kettle On"
+     ]
+    },
+    {
+     "name": "Pease Porridge Hot",
+     "aliases": [
+      "Peas Porridge Hot"
+     ]
+    },
+    {
+     "name": "Pussycat Pussycat",
+     "aliases": [
+      "Pussy Cat Pussy Cat"
+     ]
+    },
+    {
+     "name": "Ding Dong Bell",
+     "aliases": []
+    },
+    {
+     "name": "Hot Cross Buns",
+     "aliases": []
+    },
+    {
+     "name": "Lucy Locket",
+     "aliases": []
+    },
+    {
+     "name": "Monday's Child",
+     "aliases": [
+      "Mondays Child"
+     ]
+    },
+    {
+     "name": "Ride a Cock Horse",
+     "aliases": [
+      "Ride a Cock-Horse",
+      "Banbury Cross"
+     ]
+    },
+    {
+     "name": "Rub-a-dub-dub",
+     "aliases": [
+      "Rub a Dub Dub"
+     ]
+    },
+    {
+     "name": "See Saw Margery Daw",
+     "aliases": [
+      "See-Saw Margery Daw"
+     ]
+    },
+    {
+     "name": "Tom Tom the Piper's Son",
+     "aliases": [
+      "Tom the Piper's Son"
+     ]
+    },
+    {
+     "name": "Twinkle Twinkle",
+     "aliases": []
+    },
+    {
+     "name": "Who Killed Cock Robin",
+     "aliases": [
+      "Cock Robin"
+     ]
+    },
+    {
+     "name": "Yankee Doodle",
+     "aliases": []
+    },
+    {
+     "name": "Jack Sprat",
+     "aliases": []
+    },
+    {
+     "name": "Little Bo-Peep Lost Her Sheep",
+     "aliases": []
+    },
+    {
+     "name": "Goosey Goosey Gander",
+     "aliases": [
+      "Goosey Gander"
+     ]
+    },
+    {
+     "name": "Cock a Doodle Doo",
+     "aliases": [
+      "Cock-a-Doodle-Doo"
+     ]
+    },
+    {
+     "name": "Handy Spandy",
+     "aliases": []
+    },
+    {
+     "name": "Horsey Horsey Don't You Stop",
+     "aliases": [
+      "Horsey Horsey"
+     ]
+    },
+    {
+     "name": "Here We Go Round the Mulberry Bush",
+     "aliases": [
+      "Mulberry Bush"
+     ]
+    },
+    {
+     "name": "Oats and Beans and Barley Grow",
+     "aliases": [
+      "Oats Peas Beans and Barley Grow"
+     ]
+    },
+    {
+     "name": "The Farmer in the Dell",
+     "aliases": [
+      "Farmer in the Dell"
+     ]
+    },
+    {
+     "name": "Frère Jacques",
+     "aliases": [
+      "Frere Jacques",
+      "Brother John",
+      "Are You Sleeping"
+     ]
+    },
+    {
+     "name": "Au Clair de la Lune",
+     "aliases": [
+      "Au clair de la lune"
+     ]
+    },
+    {
+     "name": "Sur le pont d'Avignon",
+     "aliases": [
+      "Sur le Pont d'Avignon"
+     ]
+    },
+    {
+     "name": "Alouette",
+     "aliases": [
+      "Alouette Gentille Alouette"
+     ]
+    },
+    {
+     "name": "Ah! vous dirai-je, maman",
+     "aliases": [
+      "Ah vous dirai-je maman"
+     ]
+    },
+    {
+     "name": "Il était un petit navire",
+     "aliases": [
+      "Il etait un petit navire"
+     ]
+    },
+    {
+     "name": "Fuchs du hast die Gans gestohlen",
+     "aliases": [
+      "Fuchs du hast die Gans gestohlen"
+     ]
+    },
+    {
+     "name": "Hänschen klein",
+     "aliases": [
+      "Hanschen klein",
+      "Hänschen Klein"
+     ]
+    },
+    {
+     "name": "Alle meine Entchen",
+     "aliases": [
+      "Alle Meine Entchen"
+     ]
+    },
+    {
+     "name": "Backe backe Kuchen",
+     "aliases": [
+      "Backe Backe Kuchen"
+     ]
+    },
+    {
+     "name": "Ein Männlein steht im Walde",
+     "aliases": [
+      "Ein Mannlein steht im Walde"
+     ]
+    },
+    {
+     "name": "Kommt ein Vogel geflogen",
+     "aliases": []
+    },
+    {
+     "name": "Der Mond ist aufgegangen",
+     "aliases": []
+    },
+    {
+     "name": "Guter Mond du gehst so stille",
+     "aliases": []
+    },
+    {
+     "name": "Hoppe hoppe Reiter",
+     "aliases": [
+      "Hoppe Hoppe Reiter"
+     ]
+    }
+   ]
+  }
+ ]
+}
