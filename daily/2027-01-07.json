@@ -1,0 +1,8495 @@
+{
+ "date": "2027-01-07",
+ "number": 35,
+ "rounds": [
+  {
+   "prompt": "Name an edible fish or shellfish",
+   "category": "Food",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Salmon",
+      "aliases": [
+       "Atlantic Salmon"
+      ]
+     },
+     {
+      "name": "Tuna",
+      "aliases": []
+     },
+     {
+      "name": "Cod",
+      "aliases": [
+       "Atlantic Cod"
+      ]
+     },
+     {
+      "name": "Shrimp",
+      "aliases": [
+       "Prawn",
+       "Prawns",
+       "Shrimps"
+      ]
+     },
+     {
+      "name": "Haddock",
+      "aliases": []
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Trout",
+      "aliases": [
+       "Rainbow Trout",
+       "Brown Trout"
+      ]
+     },
+     {
+      "name": "Sea Bass",
+      "aliases": [
+       "Seabass",
+       "European Bass"
+      ]
+     },
+     {
+      "name": "Mackerel",
+      "aliases": []
+     },
+     {
+      "name": "Sardine",
+      "aliases": [
+       "Sardines"
+      ]
+     },
+     {
+      "name": "Crab",
+      "aliases": []
+     },
+     {
+      "name": "Lobster",
+      "aliases": []
+     },
+     {
+      "name": "Mussel",
+      "aliases": [
+       "Mussels"
+      ]
+     },
+     {
+      "name": "Oyster",
+      "aliases": [
+       "Oysters"
+      ]
+     },
+     {
+      "name": "Scallop",
+      "aliases": [
+       "Scallops"
+      ]
+     },
+     {
+      "name": "Squid",
+      "aliases": [
+       "Calamari"
+      ]
+     },
+     {
+      "name": "Octopus",
+      "aliases": [
+       "Pulpo",
+       "Polpo"
+      ]
+     },
+     {
+      "name": "Herring",
+      "aliases": []
+     },
+     {
+      "name": "Halibut",
+      "aliases": []
+     },
+     {
+      "name": "Plaice",
+      "aliases": []
+     },
+     {
+      "name": "Sole",
+      "aliases": [
+       "Dover Sole"
+      ]
+     },
+     {
+      "name": "Anchovy",
+      "aliases": [
+       "Anchovies"
+      ]
+     },
+     {
+      "name": "Clam",
+      "aliases": [
+       "Clams"
+      ]
+     },
+     {
+      "name": "Tilapia",
+      "aliases": []
+     },
+     {
+      "name": "Swordfish",
+      "aliases": []
+     },
+     {
+      "name": "Pollock",
+      "aliases": [
+       "Pollack",
+       "Alaska Pollock"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "Hake",
+      "aliases": []
+     },
+     {
+      "name": "Monkfish",
+      "aliases": [
+       "Anglerfish"
+      ]
+     },
+     {
+      "name": "Red Snapper",
+      "aliases": [
+       "Snapper"
+      ]
+     },
+     {
+      "name": "Grouper",
+      "aliases": []
+     },
+     {
+      "name": "Mahi-Mahi",
+      "aliases": [
+       "Dolphinfish",
+       "Dorado",
+       "Mahi Mahi"
+      ]
+     },
+     {
+      "name": "Catfish",
+      "aliases": []
+     },
+     {
+      "name": "Carp",
+      "aliases": []
+     },
+     {
+      "name": "Pike",
+      "aliases": []
+     },
+     {
+      "name": "Perch",
+      "aliases": []
+     },
+     {
+      "name": "Eel",
+      "aliases": [
+       "Unagi",
+       "Anago"
+      ]
+     },
+     {
+      "name": "Whitebait",
+      "aliases": []
+     },
+     {
+      "name": "Skate",
+      "aliases": [
+       "Skate Wing"
+      ]
+     },
+     {
+      "name": "Turbot",
+      "aliases": []
+     },
+     {
+      "name": "Brill",
+      "aliases": []
+     },
+     {
+      "name": "Gurnard",
+      "aliases": []
+     },
+     {
+      "name": "John Dory",
+      "aliases": [
+       "St Peter's Fish"
+      ]
+     },
+     {
+      "name": "Red Mullet",
+      "aliases": [
+       "Surmullet"
+      ]
+     },
+     {
+      "name": "Grey Mullet",
+      "aliases": [
+       "Mullet"
+      ]
+     },
+     {
+      "name": "Sea Bream",
+      "aliases": [
+       "Bream"
+      ]
+     },
+     {
+      "name": "Barramundi",
+      "aliases": []
+     },
+     {
+      "name": "Marlin",
+      "aliases": []
+     },
+     {
+      "name": "Sturgeon",
+      "aliases": []
+     },
+     {
+      "name": "Kingfish",
+      "aliases": []
+     },
+     {
+      "name": "Bluefish",
+      "aliases": []
+     },
+     {
+      "name": "Cuttlefish",
+      "aliases": []
+     },
+     {
+      "name": "Crayfish",
+      "aliases": [
+       "Crawfish",
+       "Crawdad"
+      ]
+     },
+     {
+      "name": "Langoustine",
+      "aliases": [
+       "Dublin Bay Prawn",
+       "Norway Lobster",
+       "Scampi"
+      ]
+     },
+     {
+      "name": "Cockle",
+      "aliases": [
+       "Cockles"
+      ]
+     },
+     {
+      "name": "Whelk",
+      "aliases": [
+       "Whelks"
+      ]
+     },
+     {
+      "name": "Periwinkle",
+      "aliases": [
+       "Winkle"
+      ]
+     },
+     {
+      "name": "Abalone",
+      "aliases": [
+       "Paua",
+       "Ormer"
+      ]
+     },
+     {
+      "name": "Razor Clam",
+      "aliases": [
+       "Razor Shell",
+       "Razor Clams"
+      ]
+     },
+     {
+      "name": "Sea Urchin",
+      "aliases": [
+       "Uni"
+      ]
+     },
+     {
+      "name": "Limpet",
+      "aliases": []
+     },
+     {
+      "name": "Spiny Lobster",
+      "aliases": [
+       "Rock Lobster"
+      ]
+     },
+     {
+      "name": "King Crab",
+      "aliases": []
+     },
+     {
+      "name": "Dungeness Crab",
+      "aliases": []
+     },
+     {
+      "name": "Blue Crab",
+      "aliases": []
+     },
+     {
+      "name": "Spider Crab",
+      "aliases": []
+     },
+     {
+      "name": "Brown Crab",
+      "aliases": []
+     },
+     {
+      "name": "Snow Crab",
+      "aliases": []
+     },
+     {
+      "name": "Tiger Prawn",
+      "aliases": []
+     },
+     {
+      "name": "King Prawn",
+      "aliases": []
+     },
+     {
+      "name": "Lemon Sole",
+      "aliases": []
+     },
+     {
+      "name": "Dab",
+      "aliases": []
+     },
+     {
+      "name": "Flounder",
+      "aliases": []
+     },
+     {
+      "name": "Whiting",
+      "aliases": []
+     },
+     {
+      "name": "Ling",
+      "aliases": []
+     },
+     {
+      "name": "Coley",
+      "aliases": [
+       "Saithe",
+       "Coalfish"
+      ]
+     },
+     {
+      "name": "Sprat",
+      "aliases": [
+       "Sprats"
+      ]
+     },
+     {
+      "name": "Pilchard",
+      "aliases": []
+     },
+     {
+      "name": "Bonito",
+      "aliases": []
+     },
+     {
+      "name": "Skipjack Tuna",
+      "aliases": []
+     },
+     {
+      "name": "Yellowfin Tuna",
+      "aliases": [
+       "Ahi"
+      ]
+     },
+     {
+      "name": "Bluefin Tuna",
+      "aliases": []
+     },
+     {
+      "name": "Albacore",
+      "aliases": []
+     },
+     {
+      "name": "Arctic Char",
+      "aliases": [
+       "Char"
+      ]
+     },
+     {
+      "name": "Grayling",
+      "aliases": []
+     },
+     {
+      "name": "Whitefish",
+      "aliases": []
+     },
+     {
+      "name": "Vendace",
+      "aliases": []
+     },
+     {
+      "name": "Zander",
+      "aliases": [
+       "Pikeperch"
+      ]
+     },
+     {
+      "name": "Burbot",
+      "aliases": []
+     },
+     {
+      "name": "Tench",
+      "aliases": []
+     },
+     {
+      "name": "Smelt",
+      "aliases": []
+     },
+     {
+      "name": "Capelin",
+      "aliases": []
+     },
+     {
+      "name": "Shad",
+      "aliases": []
+     },
+     {
+      "name": "Lamprey",
+      "aliases": []
+     },
+     {
+      "name": "Hilsa",
+      "aliases": [
+       "Ilish"
+      ]
+     },
+     {
+      "name": "Rohu",
+      "aliases": []
+     },
+     {
+      "name": "Catla",
+      "aliases": []
+     },
+     {
+      "name": "Pangasius",
+      "aliases": [
+       "Basa",
+       "Swai"
+      ]
+     },
+     {
+      "name": "Milkfish",
+      "aliases": [
+       "Bangus"
+      ]
+     },
+     {
+      "name": "Snakehead",
+      "aliases": []
+     },
+     {
+      "name": "Pomfret",
+      "aliases": []
+     },
+     {
+      "name": "Kingklip",
+      "aliases": []
+     },
+     {
+      "name": "Hoki",
+      "aliases": []
+     },
+     {
+      "name": "Orange Roughy",
+      "aliases": []
+     },
+     {
+      "name": "Barracuda",
+      "aliases": []
+     },
+     {
+      "name": "Wahoo",
+      "aliases": []
+     },
+     {
+      "name": "Amberjack",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Pufferfish",
+      "aliases": [
+       "Fugu",
+       "Blowfish"
+      ]
+     },
+     {
+      "name": "Sea Cucumber",
+      "aliases": [
+       "Trepang",
+       "Beche-de-mer"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Geoduck",
+     "aliases": [
+      "Gooeyduck",
+      "Pacific Geoduck"
+     ]
+    },
+    "pearlBlurb": "The world's largest burrowing clam can live for over a century and has a siphon so long it can't fit back inside its shell.",
+    "validityRule": "Any fish, crustacean or mollusc that people eat."
+   },
+   "deepCuts": [
+    {
+     "name": "Yellowtail",
+     "aliases": [
+      "Hamachi",
+      "Buri"
+     ]
+    },
+    {
+     "name": "Opah",
+     "aliases": [
+      "Moonfish"
+     ]
+    },
+    {
+     "name": "Escolar",
+     "aliases": []
+    },
+    {
+     "name": "Sablefish",
+     "aliases": [
+      "Black Cod",
+      "Butterfish"
+     ]
+    },
+    {
+     "name": "Lingcod",
+     "aliases": []
+    },
+    {
+     "name": "Rockfish",
+     "aliases": [
+      "Ocean Perch"
+     ]
+    },
+    {
+     "name": "Redfish",
+     "aliases": []
+    },
+    {
+     "name": "Pompano",
+     "aliases": []
+    },
+    {
+     "name": "Cobia",
+     "aliases": []
+    },
+    {
+     "name": "Tilefish",
+     "aliases": []
+    },
+    {
+     "name": "Wolffish",
+     "aliases": [
+      "Wolf Fish"
+     ]
+    },
+    {
+     "name": "Lumpfish",
+     "aliases": []
+    },
+    {
+     "name": "Marron",
+     "aliases": []
+    },
+    {
+     "name": "Yabby",
+     "aliases": []
+    },
+    {
+     "name": "Moreton Bay Bug",
+     "aliases": []
+    },
+    {
+     "name": "Balmain Bug",
+     "aliases": []
+    },
+    {
+     "name": "Slipper Lobster",
+     "aliases": []
+    },
+    {
+     "name": "Goose Barnacle",
+     "aliases": [
+      "Percebes"
+     ]
+    },
+    {
+     "name": "Conch",
+     "aliases": []
+    },
+    {
+     "name": "Quahog",
+     "aliases": [
+      "Hard Clam"
+     ]
+    },
+    {
+     "name": "Surf Clam",
+     "aliases": []
+    },
+    {
+     "name": "Manila Clam",
+     "aliases": [
+      "Vongole"
+     ]
+    },
+    {
+     "name": "Pipi",
+     "aliases": []
+    },
+    {
+     "name": "Tuatua",
+     "aliases": []
+    },
+    {
+     "name": "Green-lipped Mussel",
+     "aliases": [
+      "Greenshell Mussel"
+     ]
+    },
+    {
+     "name": "Queen Scallop",
+     "aliases": [
+      "Queenie"
+     ]
+    },
+    {
+     "name": "Krill",
+     "aliases": []
+    },
+    {
+     "name": "Mantis Shrimp",
+     "aliases": []
+    },
+    {
+     "name": "Jellyfish",
+     "aliases": []
+    },
+    {
+     "name": "Sand Lance",
+     "aliases": []
+    },
+    {
+     "name": "Sea Trout",
+     "aliases": []
+    },
+    {
+     "name": "Mahseer",
+     "aliases": []
+    },
+    {
+     "name": "Tarpon",
+     "aliases": []
+    },
+    {
+     "name": "Bluegill",
+     "aliases": []
+    },
+    {
+     "name": "Crappie",
+     "aliases": []
+    },
+    {
+     "name": "Walleye",
+     "aliases": [
+      "Yellow Pike"
+     ]
+    },
+    {
+     "name": "Sauger",
+     "aliases": []
+    },
+    {
+     "name": "Largemouth Bass",
+     "aliases": [
+      "Black Bass"
+     ]
+    },
+    {
+     "name": "Striped Bass",
+     "aliases": [
+      "Striper"
+     ]
+    },
+    {
+     "name": "Smallmouth Bass",
+     "aliases": []
+    },
+    {
+     "name": "Muskellunge",
+     "aliases": [
+      "Muskie"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "aliases": []
+    },
+    {
+     "name": "Sunfish",
+     "aliases": []
+    },
+    {
+     "name": "Bullhead",
+     "aliases": []
+    },
+    {
+     "name": "Sailfish",
+     "aliases": []
+    },
+    {
+     "name": "Spearfish",
+     "aliases": []
+    },
+    {
+     "name": "Dogfish",
+     "aliases": [
+      "Rock Salmon",
+      "Huss"
+     ]
+    },
+    {
+     "name": "Shark",
+     "aliases": [
+      "Shark Fin"
+     ]
+    },
+    {
+     "name": "Ray",
+     "aliases": [
+      "Stingray"
+     ]
+    },
+    {
+     "name": "Thornback Ray",
+     "aliases": []
+    },
+    {
+     "name": "Conger Eel",
+     "aliases": [
+      "Conger"
+     ]
+    },
+    {
+     "name": "Moray Eel",
+     "aliases": []
+    },
+    {
+     "name": "Gilthead Bream",
+     "aliases": [
+      "Dorade"
+     ]
+    },
+    {
+     "name": "Dentex",
+     "aliases": []
+    },
+    {
+     "name": "Sargo",
+     "aliases": []
+    },
+    {
+     "name": "Saddled Bream",
+     "aliases": []
+    },
+    {
+     "name": "Bogue",
+     "aliases": []
+    },
+    {
+     "name": "Picarel",
+     "aliases": []
+    },
+    {
+     "name": "Wreckfish",
+     "aliases": []
+    },
+    {
+     "name": "Ballan Wrasse",
+     "aliases": []
+    },
+    {
+     "name": "Greater Weever",
+     "aliases": [
+      "Weever"
+     ]
+    },
+    {
+     "name": "Garfish",
+     "aliases": []
+    },
+    {
+     "name": "Flying Fish",
+     "aliases": [
+      "Flyingfish"
+     ]
+    },
+    {
+     "name": "Horse Mackerel",
+     "aliases": [
+      "Scad",
+      "Jack Mackerel"
+     ]
+    },
+    {
+     "name": "Spanish Mackerel",
+     "aliases": []
+    },
+    {
+     "name": "King Mackerel",
+     "aliases": []
+    },
+    {
+     "name": "Atka Mackerel",
+     "aliases": []
+    },
+    {
+     "name": "Chub Mackerel",
+     "aliases": []
+    },
+    {
+     "name": "Pacific Saury",
+     "aliases": [
+      "Sanma",
+      "Saury"
+     ]
+    },
+    {
+     "name": "Japanese Sea Bass",
+     "aliases": [
+      "Suzuki"
+     ]
+    },
+    {
+     "name": "Flathead",
+     "aliases": []
+    },
+    {
+     "name": "Barracouta",
+     "aliases": [
+      "Snoek"
+     ]
+    },
+    {
+     "name": "Blue Grenadier",
+     "aliases": []
+    },
+    {
+     "name": "Blue Cod",
+     "aliases": []
+    },
+    {
+     "name": "Trevally",
+     "aliases": []
+    },
+    {
+     "name": "Tarakihi",
+     "aliases": []
+    },
+    {
+     "name": "Gemfish",
+     "aliases": []
+    },
+    {
+     "name": "Mulloway",
+     "aliases": [
+      "Jewfish"
+     ]
+    },
+    {
+     "name": "Goatfish",
+     "aliases": []
+    },
+    {
+     "name": "Threadfin",
+     "aliases": []
+    },
+    {
+     "name": "Pacific Cod",
+     "aliases": []
+    },
+    {
+     "name": "Greenland Halibut",
+     "aliases": []
+    },
+    {
+     "name": "Blue Mussel",
+     "aliases": []
+    },
+    {
+     "name": "Littleneck",
+     "aliases": []
+    },
+    {
+     "name": "Steamer Clam",
+     "aliases": [
+      "Soft-shell Clam"
+     ]
+    },
+    {
+     "name": "Ark Clam",
+     "aliases": []
+    },
+    {
+     "name": "Venus Clam",
+     "aliases": []
+    },
+    {
+     "name": "Carpet Shell",
+     "aliases": []
+    },
+    {
+     "name": "Palourde",
+     "aliases": []
+    },
+    {
+     "name": "Praire",
+     "aliases": []
+    },
+    {
+     "name": "Warty Venus",
+     "aliases": []
+    },
+    {
+     "name": "Humboldt Squid",
+     "aliases": []
+    },
+    {
+     "name": "Rock Shrimp",
+     "aliases": []
+    },
+    {
+     "name": "Pink Shrimp",
+     "aliases": []
+    },
+    {
+     "name": "Brown Shrimp",
+     "aliases": []
+    },
+    {
+     "name": "Banana Prawn",
+     "aliases": []
+    },
+    {
+     "name": "Spot Prawn",
+     "aliases": []
+    },
+    {
+     "name": "Sweet Shrimp",
+     "aliases": [
+      "Amaebi"
+     ]
+    },
+    {
+     "name": "Stone Crab",
+     "aliases": []
+    },
+    {
+     "name": "Mud Crab",
+     "aliases": []
+    },
+    {
+     "name": "Swimming Crab",
+     "aliases": []
+    },
+    {
+     "name": "Shore Crab",
+     "aliases": []
+    },
+    {
+     "name": "Coconut Crab",
+     "aliases": []
+    },
+    {
+     "name": "Signal Crayfish",
+     "aliases": []
+    },
+    {
+     "name": "Red Swamp Crayfish",
+     "aliases": []
+    },
+    {
+     "name": "Spanner Crab",
+     "aliases": []
+    },
+    {
+     "name": "European Lobster",
+     "aliases": []
+    },
+    {
+     "name": "American Lobster",
+     "aliases": [
+      "Maine Lobster"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Name a city or town in Portugal, Greece, the Balkans, Benelux, Switzerland or Austria",
+   "category": "Geography",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Amsterdam",
+      "aliases": []
+     },
+     {
+      "name": "Vienna",
+      "aliases": [
+       "Wien"
+      ]
+     },
+     {
+      "name": "Athens",
+      "aliases": [
+       "Athina",
+       "Athens Greece"
+      ]
+     },
+     {
+      "name": "Lisbon",
+      "aliases": [
+       "Lisboa"
+      ]
+     },
+     {
+      "name": "Brussels",
+      "aliases": [
+       "Bruxelles",
+       "Brussel"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Zurich",
+      "aliases": [
+       "Zürich"
+      ]
+     },
+     {
+      "name": "Geneva",
+      "aliases": [
+       "Geneve",
+       "Genève"
+      ]
+     },
+     {
+      "name": "Rotterdam",
+      "aliases": []
+     },
+     {
+      "name": "Salzburg",
+      "aliases": []
+     },
+     {
+      "name": "Porto",
+      "aliases": [
+       "Oporto"
+      ]
+     },
+     {
+      "name": "Bruges",
+      "aliases": [
+       "Brugge"
+      ]
+     },
+     {
+      "name": "Antwerp",
+      "aliases": [
+       "Antwerpen",
+       "Anvers"
+      ]
+     },
+     {
+      "name": "The Hague",
+      "aliases": [
+       "Den Haag",
+       "s-Gravenhage"
+      ]
+     },
+     {
+      "name": "Utrecht",
+      "aliases": []
+     },
+     {
+      "name": "Innsbruck",
+      "aliases": []
+     },
+     {
+      "name": "Thessaloniki",
+      "aliases": [
+       "Salonica",
+       "Salonika"
+      ]
+     },
+     {
+      "name": "Bern",
+      "aliases": [
+       "Berne"
+      ]
+     },
+     {
+      "name": "Basel",
+      "aliases": [
+       "Basle"
+      ]
+     },
+     {
+      "name": "Belgrade",
+      "aliases": [
+       "Beograd"
+      ]
+     },
+     {
+      "name": "Zagreb",
+      "aliases": []
+     },
+     {
+      "name": "Split",
+      "aliases": []
+     },
+     {
+      "name": "Dubrovnik",
+      "aliases": []
+     },
+     {
+      "name": "Sarajevo",
+      "aliases": []
+     },
+     {
+      "name": "Sofia",
+      "aliases": []
+     },
+     {
+      "name": "Tirana",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Skopje",
+      "aliases": []
+     },
+     {
+      "name": "Ljubljana",
+      "aliases": []
+     },
+     {
+      "name": "Podgorica",
+      "aliases": []
+     },
+     {
+      "name": "Pristina",
+      "aliases": [
+       "Prishtina"
+      ]
+     },
+     {
+      "name": "Graz",
+      "aliases": []
+     },
+     {
+      "name": "Linz",
+      "aliases": []
+     },
+     {
+      "name": "Eindhoven",
+      "aliases": []
+     },
+     {
+      "name": "Groningen",
+      "aliases": []
+     },
+     {
+      "name": "Maastricht",
+      "aliases": []
+     },
+     {
+      "name": "Haarlem",
+      "aliases": []
+     },
+     {
+      "name": "Delft",
+      "aliases": []
+     },
+     {
+      "name": "Leiden",
+      "aliases": []
+     },
+     {
+      "name": "Ghent",
+      "aliases": [
+       "Gent",
+       "Gand"
+      ]
+     },
+     {
+      "name": "Liege",
+      "aliases": [
+       "Liège",
+       "Luik"
+      ]
+     },
+     {
+      "name": "Leuven",
+      "aliases": [
+       "Louvain"
+      ]
+     },
+     {
+      "name": "Mechelen",
+      "aliases": [
+       "Malines"
+      ]
+     },
+     {
+      "name": "Namur",
+      "aliases": [
+       "Namen"
+      ]
+     },
+     {
+      "name": "Charleroi",
+      "aliases": []
+     },
+     {
+      "name": "Mons",
+      "aliases": [
+       "Bergen"
+      ]
+     },
+     {
+      "name": "Luxembourg",
+      "aliases": [
+       "Luxembourg City"
+      ]
+     },
+     {
+      "name": "Lausanne",
+      "aliases": []
+     },
+     {
+      "name": "Lucerne",
+      "aliases": [
+       "Luzern"
+      ]
+     },
+     {
+      "name": "Lugano",
+      "aliases": []
+     },
+     {
+      "name": "Zermatt",
+      "aliases": []
+     },
+     {
+      "name": "Interlaken",
+      "aliases": []
+     },
+     {
+      "name": "Davos",
+      "aliases": []
+     },
+     {
+      "name": "St Moritz",
+      "aliases": [
+       "Sankt Moritz"
+      ]
+     },
+     {
+      "name": "Coimbra",
+      "aliases": []
+     },
+     {
+      "name": "Braga",
+      "aliases": []
+     },
+     {
+      "name": "Faro",
+      "aliases": []
+     },
+     {
+      "name": "Sintra",
+      "aliases": []
+     },
+     {
+      "name": "Evora",
+      "aliases": [
+       "Évora"
+      ]
+     },
+     {
+      "name": "Lagos",
+      "aliases": []
+     },
+     {
+      "name": "Albufeira",
+      "aliases": []
+     },
+     {
+      "name": "Funchal",
+      "aliases": []
+     },
+     {
+      "name": "Cascais",
+      "aliases": []
+     },
+     {
+      "name": "Patras",
+      "aliases": [
+       "Patra"
+      ]
+     },
+     {
+      "name": "Heraklion",
+      "aliases": [
+       "Iraklio",
+       "Candia"
+      ]
+     },
+     {
+      "name": "Rhodes",
+      "aliases": [
+       "Rodos"
+      ]
+     },
+     {
+      "name": "Corinth",
+      "aliases": [
+       "Korinthos"
+      ]
+     },
+     {
+      "name": "Sparta",
+      "aliases": [
+       "Sparti"
+      ]
+     },
+     {
+      "name": "Olympia",
+      "aliases": []
+     },
+     {
+      "name": "Delphi",
+      "aliases": []
+     },
+     {
+      "name": "Mykonos",
+      "aliases": []
+     },
+     {
+      "name": "Santorini",
+      "aliases": [
+       "Thira"
+      ]
+     },
+     {
+      "name": "Corfu",
+      "aliases": [
+       "Kerkyra"
+      ]
+     },
+     {
+      "name": "Larissa",
+      "aliases": []
+     },
+     {
+      "name": "Volos",
+      "aliases": []
+     },
+     {
+      "name": "Chania",
+      "aliases": [
+       "Hania",
+       "Canea"
+      ]
+     },
+     {
+      "name": "Kalamata",
+      "aliases": []
+     },
+     {
+      "name": "Nafplio",
+      "aliases": [
+       "Nauplia"
+      ]
+     },
+     {
+      "name": "Ioannina",
+      "aliases": []
+     },
+     {
+      "name": "Plovdiv",
+      "aliases": []
+     },
+     {
+      "name": "Varna",
+      "aliases": []
+     },
+     {
+      "name": "Burgas",
+      "aliases": []
+     },
+     {
+      "name": "Ruse",
+      "aliases": [
+       "Rousse"
+      ]
+     },
+     {
+      "name": "Novi Sad",
+      "aliases": []
+     },
+     {
+      "name": "Nis",
+      "aliases": [
+       "Niš"
+      ]
+     },
+     {
+      "name": "Kragujevac",
+      "aliases": []
+     },
+     {
+      "name": "Subotica",
+      "aliases": []
+     },
+     {
+      "name": "Rijeka",
+      "aliases": []
+     },
+     {
+      "name": "Zadar",
+      "aliases": []
+     },
+     {
+      "name": "Pula",
+      "aliases": []
+     },
+     {
+      "name": "Osijek",
+      "aliases": []
+     },
+     {
+      "name": "Sibenik",
+      "aliases": [
+       "Šibenik"
+      ]
+     },
+     {
+      "name": "Mostar",
+      "aliases": []
+     },
+     {
+      "name": "Banja Luka",
+      "aliases": []
+     },
+     {
+      "name": "Tuzla",
+      "aliases": []
+     },
+     {
+      "name": "Ohrid",
+      "aliases": []
+     },
+     {
+      "name": "Bitola",
+      "aliases": []
+     },
+     {
+      "name": "Shkoder",
+      "aliases": [
+       "Shkodër",
+       "Scutari"
+      ]
+     },
+     {
+      "name": "Durres",
+      "aliases": [
+       "Durrës",
+       "Durazzo"
+      ]
+     },
+     {
+      "name": "Vlore",
+      "aliases": [
+       "Vlorë",
+       "Valona"
+      ]
+     },
+     {
+      "name": "Kotor",
+      "aliases": []
+     },
+     {
+      "name": "Budva",
+      "aliases": []
+     },
+     {
+      "name": "Nikšić",
+      "aliases": [
+       "Niksic"
+      ]
+     },
+     {
+      "name": "Maribor",
+      "aliases": []
+     },
+     {
+      "name": "Kranj",
+      "aliases": []
+     },
+     {
+      "name": "Bled",
+      "aliases": []
+     },
+     {
+      "name": "Piran",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Waterloo",
+      "aliases": []
+     },
+     {
+      "name": "Edam",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Ypres",
+     "aliases": [
+      "Ieper"
+     ]
+    },
+    "pearlBlurb": "A Belgian town whose name English speakers have long pronounced \"Wipers\", it is also known as Ieper in Dutch.",
+    "validityRule": "Any real city or town in Portugal, Greece, Albania, the former Yugoslav countries, Bulgaria, Belgium, the Netherlands, Luxembourg, Switzerland or Austria."
+   },
+   "deepCuts": [
+    {
+     "name": "Koper",
+     "aliases": [
+      "Capodistria"
+     ]
+    },
+    {
+     "name": "Celje",
+     "aliases": []
+    },
+    {
+     "name": "Klagenfurt",
+     "aliases": []
+    },
+    {
+     "name": "Villach",
+     "aliases": []
+    },
+    {
+     "name": "Bregenz",
+     "aliases": []
+    },
+    {
+     "name": "Dornbirn",
+     "aliases": []
+    },
+    {
+     "name": "Feldkirch",
+     "aliases": []
+    },
+    {
+     "name": "Kitzbuhel",
+     "aliases": [
+      "Kitzbühel"
+     ]
+    },
+    {
+     "name": "St Anton",
+     "aliases": []
+    },
+    {
+     "name": "Ischgl",
+     "aliases": []
+    },
+    {
+     "name": "Hallstatt",
+     "aliases": []
+    },
+    {
+     "name": "Bad Ischl",
+     "aliases": []
+    },
+    {
+     "name": "Wels",
+     "aliases": []
+    },
+    {
+     "name": "St Polten",
+     "aliases": [
+      "St Pölten",
+      "Sankt Pölten"
+     ]
+    },
+    {
+     "name": "Wiener Neustadt",
+     "aliases": []
+    },
+    {
+     "name": "Eisenstadt",
+     "aliases": []
+    },
+    {
+     "name": "Krems",
+     "aliases": []
+    },
+    {
+     "name": "Melk",
+     "aliases": []
+    },
+    {
+     "name": "Lienz",
+     "aliases": []
+    },
+    {
+     "name": "Breda",
+     "aliases": []
+    },
+    {
+     "name": "Tilburg",
+     "aliases": []
+    },
+    {
+     "name": "Nijmegen",
+     "aliases": []
+    },
+    {
+     "name": "Arnhem",
+     "aliases": []
+    },
+    {
+     "name": "Enschede",
+     "aliases": []
+    },
+    {
+     "name": "Zwolle",
+     "aliases": []
+    },
+    {
+     "name": "Apeldoorn",
+     "aliases": []
+    },
+    {
+     "name": "Almere",
+     "aliases": []
+    },
+    {
+     "name": "Dordrecht",
+     "aliases": []
+    },
+    {
+     "name": "Amersfoort",
+     "aliases": []
+    },
+    {
+     "name": "Alkmaar",
+     "aliases": []
+    },
+    {
+     "name": "Gouda",
+     "aliases": []
+    },
+    {
+     "name": "Volendam",
+     "aliases": []
+    },
+    {
+     "name": "Zaandam",
+     "aliases": []
+    },
+    {
+     "name": "Hilversum",
+     "aliases": []
+    },
+    {
+     "name": "Venlo",
+     "aliases": []
+    },
+    {
+     "name": "Roermond",
+     "aliases": []
+    },
+    {
+     "name": "Den Bosch",
+     "aliases": [
+      "'s-Hertogenbosch",
+      "Hertogenbosch"
+     ]
+    },
+    {
+     "name": "Middelburg",
+     "aliases": []
+    },
+    {
+     "name": "Vlissingen",
+     "aliases": [
+      "Flushing"
+     ]
+    },
+    {
+     "name": "Leeuwarden",
+     "aliases": []
+    },
+    {
+     "name": "Assen",
+     "aliases": []
+    },
+    {
+     "name": "Lelystad",
+     "aliases": []
+    },
+    {
+     "name": "Kortrijk",
+     "aliases": [
+      "Courtrai"
+     ]
+    },
+    {
+     "name": "Oostende",
+     "aliases": [
+      "Ostend",
+      "Ostende"
+     ]
+    },
+    {
+     "name": "Hasselt",
+     "aliases": []
+    },
+    {
+     "name": "Aalst",
+     "aliases": [
+      "Alost"
+     ]
+    },
+    {
+     "name": "Genk",
+     "aliases": []
+    },
+    {
+     "name": "Tournai",
+     "aliases": [
+      "Doornik"
+     ]
+    },
+    {
+     "name": "Bastogne",
+     "aliases": []
+    },
+    {
+     "name": "Spa",
+     "aliases": []
+    },
+    {
+     "name": "Dinant",
+     "aliases": []
+    },
+    {
+     "name": "Verviers",
+     "aliases": []
+    },
+    {
+     "name": "Eupen",
+     "aliases": []
+    },
+    {
+     "name": "Arlon",
+     "aliases": []
+    },
+    {
+     "name": "Esch-sur-Alzette",
+     "aliases": []
+    },
+    {
+     "name": "Echternach",
+     "aliases": []
+    },
+    {
+     "name": "Vaduz",
+     "aliases": []
+    },
+    {
+     "name": "St Gallen",
+     "aliases": [
+      "Sankt Gallen",
+      "St. Gallen"
+     ]
+    },
+    {
+     "name": "Winterthur",
+     "aliases": []
+    },
+    {
+     "name": "Chur",
+     "aliases": []
+    },
+    {
+     "name": "Thun",
+     "aliases": []
+    },
+    {
+     "name": "Fribourg",
+     "aliases": [
+      "Freiburg"
+     ]
+    },
+    {
+     "name": "Neuchatel",
+     "aliases": [
+      "Neuchâtel"
+     ]
+    },
+    {
+     "name": "Sion",
+     "aliases": []
+    },
+    {
+     "name": "Montreux",
+     "aliases": []
+    },
+    {
+     "name": "Vevey",
+     "aliases": []
+    },
+    {
+     "name": "Locarno",
+     "aliases": []
+    },
+    {
+     "name": "Bellinzona",
+     "aliases": []
+    },
+    {
+     "name": "Schaffhausen",
+     "aliases": []
+    },
+    {
+     "name": "Zug",
+     "aliases": []
+    },
+    {
+     "name": "Solothurn",
+     "aliases": []
+    },
+    {
+     "name": "Aarau",
+     "aliases": []
+    },
+    {
+     "name": "Biel",
+     "aliases": [
+      "Bienne"
+     ]
+    },
+    {
+     "name": "Grindelwald",
+     "aliases": []
+    },
+    {
+     "name": "Wengen",
+     "aliases": []
+    },
+    {
+     "name": "Gstaad",
+     "aliases": []
+    },
+    {
+     "name": "Verbier",
+     "aliases": []
+    },
+    {
+     "name": "Laax",
+     "aliases": []
+    },
+    {
+     "name": "Andermatt",
+     "aliases": []
+    },
+    {
+     "name": "Appenzell",
+     "aliases": []
+    },
+    {
+     "name": "Bad Gastein",
+     "aliases": []
+    },
+    {
+     "name": "Zell am See",
+     "aliases": []
+    },
+    {
+     "name": "Saalbach",
+     "aliases": []
+    },
+    {
+     "name": "Schladming",
+     "aliases": []
+    },
+    {
+     "name": "Gmunden",
+     "aliases": []
+    },
+    {
+     "name": "Steyr",
+     "aliases": []
+    },
+    {
+     "name": "Leoben",
+     "aliases": []
+    },
+    {
+     "name": "Bruck an der Mur",
+     "aliases": []
+    },
+    {
+     "name": "Bad Aussee",
+     "aliases": []
+    },
+    {
+     "name": "Baden",
+     "aliases": []
+    },
+    {
+     "name": "Mödling",
+     "aliases": [
+      "Modling"
+     ]
+    },
+    {
+     "name": "Tulln",
+     "aliases": []
+    },
+    {
+     "name": "Hainburg",
+     "aliases": []
+    },
+    {
+     "name": "Freistadt",
+     "aliases": []
+    },
+    {
+     "name": "Ried",
+     "aliases": []
+    },
+    {
+     "name": "Braunau",
+     "aliases": []
+    },
+    {
+     "name": "Setubal",
+     "aliases": [
+      "Setúbal"
+     ]
+    },
+    {
+     "name": "Aveiro",
+     "aliases": []
+    },
+    {
+     "name": "Viseu",
+     "aliases": []
+    },
+    {
+     "name": "Guimaraes",
+     "aliases": [
+      "Guimarães"
+     ]
+    },
+    {
+     "name": "Viana do Castelo",
+     "aliases": []
+    },
+    {
+     "name": "Leiria",
+     "aliases": []
+    },
+    {
+     "name": "Fatima",
+     "aliases": [
+      "Fátima"
+     ]
+    },
+    {
+     "name": "Tomar",
+     "aliases": []
+    },
+    {
+     "name": "Obidos",
+     "aliases": [
+      "Óbidos"
+     ]
+    },
+    {
+     "name": "Nazare",
+     "aliases": [
+      "Nazaré"
+     ]
+    },
+    {
+     "name": "Peniche",
+     "aliases": []
+    },
+    {
+     "name": "Estoril",
+     "aliases": []
+    },
+    {
+     "name": "Sagres",
+     "aliases": []
+    },
+    {
+     "name": "Tavira",
+     "aliases": []
+    },
+    {
+     "name": "Portimao",
+     "aliases": [
+      "Portimão"
+     ]
+    },
+    {
+     "name": "Vilamoura",
+     "aliases": []
+    },
+    {
+     "name": "Silves",
+     "aliases": []
+    },
+    {
+     "name": "Braganca",
+     "aliases": [
+      "Bragança"
+     ]
+    },
+    {
+     "name": "Vila Real",
+     "aliases": []
+    },
+    {
+     "name": "Chaves",
+     "aliases": []
+    },
+    {
+     "name": "Almada",
+     "aliases": []
+    },
+    {
+     "name": "Sines",
+     "aliases": []
+    },
+    {
+     "name": "Elvas",
+     "aliases": []
+    },
+    {
+     "name": "Beja",
+     "aliases": []
+    },
+    {
+     "name": "Portalegre",
+     "aliases": []
+    },
+    {
+     "name": "Monsaraz",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a parrot, owl, duck, goose or bird of prey",
+   "category": "Animals",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Eagle",
+      "aliases": [
+       "Eagles"
+      ]
+     },
+     {
+      "name": "Owl",
+      "aliases": [
+       "Owls"
+      ]
+     },
+     {
+      "name": "Parrot",
+      "aliases": [
+       "Parrots"
+      ]
+     },
+     {
+      "name": "Duck",
+      "aliases": [
+       "Ducks"
+      ]
+     },
+     {
+      "name": "Hawk",
+      "aliases": [
+       "Hawks"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Falcon",
+      "aliases": []
+     },
+     {
+      "name": "Goose",
+      "aliases": [
+       "Geese"
+      ]
+     },
+     {
+      "name": "Barn Owl",
+      "aliases": []
+     },
+     {
+      "name": "Snowy Owl",
+      "aliases": []
+     },
+     {
+      "name": "Mallard",
+      "aliases": []
+     },
+     {
+      "name": "Macaw",
+      "aliases": []
+     },
+     {
+      "name": "Cockatoo",
+      "aliases": []
+     },
+     {
+      "name": "Budgerigar",
+      "aliases": [
+       "Budgie",
+       "Parakeet"
+      ]
+     },
+     {
+      "name": "Bald Eagle",
+      "aliases": []
+     },
+     {
+      "name": "Golden Eagle",
+      "aliases": []
+     },
+     {
+      "name": "Peregrine Falcon",
+      "aliases": [
+       "Peregrine"
+      ]
+     },
+     {
+      "name": "Osprey",
+      "aliases": [
+       "Fish Hawk"
+      ]
+     },
+     {
+      "name": "Vulture",
+      "aliases": []
+     },
+     {
+      "name": "Kestrel",
+      "aliases": []
+     },
+     {
+      "name": "Buzzard",
+      "aliases": []
+     },
+     {
+      "name": "Red Kite",
+      "aliases": [
+       "Kite"
+      ]
+     },
+     {
+      "name": "Condor",
+      "aliases": [
+       "Andean Condor"
+      ]
+     },
+     {
+      "name": "Harrier",
+      "aliases": []
+     },
+     {
+      "name": "Canada Goose",
+      "aliases": []
+     },
+     {
+      "name": "African Grey",
+      "aliases": [
+       "African Grey Parrot",
+       "Grey Parrot"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "Tawny Owl",
+      "aliases": []
+     },
+     {
+      "name": "Eagle Owl",
+      "aliases": []
+     },
+     {
+      "name": "Great Horned Owl",
+      "aliases": []
+     },
+     {
+      "name": "Little Owl",
+      "aliases": []
+     },
+     {
+      "name": "Long-eared Owl",
+      "aliases": []
+     },
+     {
+      "name": "Short-eared Owl",
+      "aliases": []
+     },
+     {
+      "name": "Burrowing Owl",
+      "aliases": []
+     },
+     {
+      "name": "Barred Owl",
+      "aliases": []
+     },
+     {
+      "name": "Screech Owl",
+      "aliases": []
+     },
+     {
+      "name": "Elf Owl",
+      "aliases": []
+     },
+     {
+      "name": "Great Grey Owl",
+      "aliases": []
+     },
+     {
+      "name": "Spotted Owl",
+      "aliases": []
+     },
+     {
+      "name": "Pygmy Owl",
+      "aliases": []
+     },
+     {
+      "name": "Boreal Owl",
+      "aliases": [
+       "Tengmalm's Owl"
+      ]
+     },
+     {
+      "name": "Scops Owl",
+      "aliases": []
+     },
+     {
+      "name": "Saw-whet Owl",
+      "aliases": []
+     },
+     {
+      "name": "Rainbow Lorikeet",
+      "aliases": [
+       "Lorikeet"
+      ]
+     },
+     {
+      "name": "Lovebird",
+      "aliases": []
+     },
+     {
+      "name": "Cockatiel",
+      "aliases": []
+     },
+     {
+      "name": "Lory",
+      "aliases": []
+     },
+     {
+      "name": "Kea",
+      "aliases": []
+     },
+     {
+      "name": "Amazon Parrot",
+      "aliases": [
+       "Amazon"
+      ]
+     },
+     {
+      "name": "Sun Conure",
+      "aliases": [
+       "Conure"
+      ]
+     },
+     {
+      "name": "Rosella",
+      "aliases": []
+     },
+     {
+      "name": "Galah",
+      "aliases": [
+       "Rose-breasted Cockatoo"
+      ]
+     },
+     {
+      "name": "Corella",
+      "aliases": []
+     },
+     {
+      "name": "Eclectus Parrot",
+      "aliases": [
+       "Eclectus"
+      ]
+     },
+     {
+      "name": "Quaker Parrot",
+      "aliases": [
+       "Monk Parakeet"
+      ]
+     },
+     {
+      "name": "Ring-necked Parakeet",
+      "aliases": [
+       "Rose-ringed Parakeet"
+      ]
+     },
+     {
+      "name": "Hyacinth Macaw",
+      "aliases": []
+     },
+     {
+      "name": "Scarlet Macaw",
+      "aliases": []
+     },
+     {
+      "name": "Blue-and-yellow Macaw",
+      "aliases": []
+     },
+     {
+      "name": "Caique",
+      "aliases": []
+     },
+     {
+      "name": "Pionus",
+      "aliases": []
+     },
+     {
+      "name": "Teal",
+      "aliases": []
+     },
+     {
+      "name": "Wigeon",
+      "aliases": [
+       "Widgeon"
+      ]
+     },
+     {
+      "name": "Pintail",
+      "aliases": []
+     },
+     {
+      "name": "Shoveler",
+      "aliases": []
+     },
+     {
+      "name": "Gadwall",
+      "aliases": []
+     },
+     {
+      "name": "Pochard",
+      "aliases": []
+     },
+     {
+      "name": "Tufted Duck",
+      "aliases": []
+     },
+     {
+      "name": "Common Eider",
+      "aliases": [
+       "Eider"
+      ]
+     },
+     {
+      "name": "Goldeneye",
+      "aliases": []
+     },
+     {
+      "name": "Merganser",
+      "aliases": [
+       "Goosander"
+      ]
+     },
+     {
+      "name": "Smew",
+      "aliases": []
+     },
+     {
+      "name": "Scaup",
+      "aliases": []
+     },
+     {
+      "name": "Scoter",
+      "aliases": []
+     },
+     {
+      "name": "Long-tailed Duck",
+      "aliases": []
+     },
+     {
+      "name": "Mandarin Duck",
+      "aliases": []
+     },
+     {
+      "name": "Muscovy Duck",
+      "aliases": []
+     },
+     {
+      "name": "Wood Duck",
+      "aliases": [
+       "Carolina Duck"
+      ]
+     },
+     {
+      "name": "Harlequin Duck",
+      "aliases": []
+     },
+     {
+      "name": "Ruddy Duck",
+      "aliases": []
+     },
+     {
+      "name": "Bufflehead",
+      "aliases": []
+     },
+     {
+      "name": "Canvasback",
+      "aliases": []
+     },
+     {
+      "name": "Garganey",
+      "aliases": []
+     },
+     {
+      "name": "Shelduck",
+      "aliases": []
+     },
+     {
+      "name": "Whistling Duck",
+      "aliases": []
+     },
+     {
+      "name": "Aylesbury Duck",
+      "aliases": []
+     },
+     {
+      "name": "Pekin Duck",
+      "aliases": []
+     },
+     {
+      "name": "Greylag Goose",
+      "aliases": [
+       "Greylag"
+      ]
+     },
+     {
+      "name": "Barnacle Goose",
+      "aliases": []
+     },
+     {
+      "name": "Brent Goose",
+      "aliases": []
+     },
+     {
+      "name": "Pink-footed Goose",
+      "aliases": []
+     },
+     {
+      "name": "Snow Goose",
+      "aliases": []
+     },
+     {
+      "name": "Egyptian Goose",
+      "aliases": []
+     },
+     {
+      "name": "Nene",
+      "aliases": [
+       "Hawaiian Goose"
+      ]
+     },
+     {
+      "name": "Bean Goose",
+      "aliases": []
+     },
+     {
+      "name": "White-fronted Goose",
+      "aliases": []
+     },
+     {
+      "name": "Sparrowhawk",
+      "aliases": []
+     },
+     {
+      "name": "Goshawk",
+      "aliases": [
+       "Northern Goshawk"
+      ]
+     },
+     {
+      "name": "Merlin",
+      "aliases": []
+     },
+     {
+      "name": "Hobby",
+      "aliases": []
+     },
+     {
+      "name": "Gyrfalcon",
+      "aliases": []
+     },
+     {
+      "name": "Lanner Falcon",
+      "aliases": [
+       "Lanner"
+      ]
+     },
+     {
+      "name": "Saker Falcon",
+      "aliases": [
+       "Saker"
+      ]
+     },
+     {
+      "name": "Lammergeier",
+      "aliases": [
+       "Bearded Vulture",
+       "Lammergeyer"
+      ]
+     },
+     {
+      "name": "Griffon Vulture",
+      "aliases": []
+     },
+     {
+      "name": "Black Vulture",
+      "aliases": []
+     },
+     {
+      "name": "Turkey Vulture",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Secretary Bird",
+      "aliases": [
+       "Secretarybird"
+      ]
+     },
+     {
+      "name": "Caracara",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Kakapo",
+     "aliases": [
+      "Owl Parrot"
+     ]
+    },
+    "pearlBlurb": "This flightless, nocturnal parrot from New Zealand is the heaviest parrot in the world and booms like a foghorn to attract mates.",
+    "validityRule": "Any parrot, owl, duck, goose, hawk, eagle, falcon, kite, vulture or other raptor, by common or species name."
+   },
+   "deepCuts": [
+    {
+     "name": "Egyptian Vulture",
+     "aliases": []
+    },
+    {
+     "name": "Harpy Eagle",
+     "aliases": []
+    },
+    {
+     "name": "White-tailed Eagle",
+     "aliases": [
+      "Sea Eagle"
+     ]
+    },
+    {
+     "name": "Steller's Sea Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Booted Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Bonelli's Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Martial Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Philippine Eagle",
+     "aliases": [
+      "Monkey-eating Eagle"
+     ]
+    },
+    {
+     "name": "Wedge-tailed Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Black Kite",
+     "aliases": []
+    },
+    {
+     "name": "Marsh Harrier",
+     "aliases": []
+    },
+    {
+     "name": "Hen Harrier",
+     "aliases": []
+    },
+    {
+     "name": "Montagu's Harrier",
+     "aliases": []
+    },
+    {
+     "name": "Rough-legged Buzzard",
+     "aliases": [
+      "Rough-legged Hawk"
+     ]
+    },
+    {
+     "name": "Honey Buzzard",
+     "aliases": []
+    },
+    {
+     "name": "Harris's Hawk",
+     "aliases": [
+      "Harris Hawk"
+     ]
+    },
+    {
+     "name": "Red-tailed Hawk",
+     "aliases": []
+    },
+    {
+     "name": "Cooper's Hawk",
+     "aliases": []
+    },
+    {
+     "name": "Swainson's Hawk",
+     "aliases": []
+    },
+    {
+     "name": "Ferruginous Hawk",
+     "aliases": []
+    },
+    {
+     "name": "Snail Kite",
+     "aliases": []
+    },
+    {
+     "name": "Crowned Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Sulphur-crested Cockatoo",
+     "aliases": []
+    },
+    {
+     "name": "Major Mitchell's Cockatoo",
+     "aliases": []
+    },
+    {
+     "name": "Palm Cockatoo",
+     "aliases": []
+    },
+    {
+     "name": "Black Cockatoo",
+     "aliases": []
+    },
+    {
+     "name": "Moluccan Cockatoo",
+     "aliases": []
+    },
+    {
+     "name": "Umbrella Cockatoo",
+     "aliases": []
+    },
+    {
+     "name": "Goffin's Cockatoo",
+     "aliases": []
+    },
+    {
+     "name": "Gang-gang Cockatoo",
+     "aliases": []
+    },
+    {
+     "name": "Alexandrine Parakeet",
+     "aliases": []
+    },
+    {
+     "name": "Plum-headed Parakeet",
+     "aliases": []
+    },
+    {
+     "name": "Carolina Parakeet",
+     "aliases": []
+    },
+    {
+     "name": "Princess Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Bourke's Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Senegal Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Meyer's Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Vasa Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Pesquet's Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Kaka",
+     "aliases": []
+    },
+    {
+     "name": "Night Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Swift Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Regent Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Superb Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Mulga Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Turquoise Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Scarlet-chested Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Orange-bellied Parrot",
+     "aliases": []
+    },
+    {
+     "name": "Spectacled Owl",
+     "aliases": []
+    },
+    {
+     "name": "Barking Owl",
+     "aliases": []
+    },
+    {
+     "name": "Powerful Owl",
+     "aliases": []
+    },
+    {
+     "name": "Masked Owl",
+     "aliases": []
+    },
+    {
+     "name": "Boobook",
+     "aliases": [
+      "Morepork",
+      "Southern Boobook"
+     ]
+    },
+    {
+     "name": "Ural Owl",
+     "aliases": []
+    },
+    {
+     "name": "Pel's Fishing Owl",
+     "aliases": []
+    },
+    {
+     "name": "Blakiston's Fish Owl",
+     "aliases": []
+    },
+    {
+     "name": "Sooty Owl",
+     "aliases": []
+    },
+    {
+     "name": "Northern Hawk Owl",
+     "aliases": []
+    },
+    {
+     "name": "Ferruginous Duck",
+     "aliases": []
+    },
+    {
+     "name": "Marbled Teal",
+     "aliases": []
+    },
+    {
+     "name": "White-headed Duck",
+     "aliases": []
+    },
+    {
+     "name": "Steller's Eider",
+     "aliases": []
+    },
+    {
+     "name": "King Eider",
+     "aliases": []
+    },
+    {
+     "name": "Spectacled Eider",
+     "aliases": []
+    },
+    {
+     "name": "Black Scoter",
+     "aliases": []
+    },
+    {
+     "name": "Velvet Scoter",
+     "aliases": []
+    },
+    {
+     "name": "Surf Scoter",
+     "aliases": []
+    },
+    {
+     "name": "Barrow's Goldeneye",
+     "aliases": []
+    },
+    {
+     "name": "Hooded Merganser",
+     "aliases": []
+    },
+    {
+     "name": "Red-breasted Merganser",
+     "aliases": []
+    },
+    {
+     "name": "Cinnamon Teal",
+     "aliases": []
+    },
+    {
+     "name": "Blue-winged Teal",
+     "aliases": []
+    },
+    {
+     "name": "Green-winged Teal",
+     "aliases": []
+    },
+    {
+     "name": "Falcated Duck",
+     "aliases": []
+    },
+    {
+     "name": "Baikal Teal",
+     "aliases": []
+    },
+    {
+     "name": "American Wigeon",
+     "aliases": []
+    },
+    {
+     "name": "Mottled Duck",
+     "aliases": []
+    },
+    {
+     "name": "American Black Duck",
+     "aliases": []
+    },
+    {
+     "name": "Pacific Black Duck",
+     "aliases": []
+    },
+    {
+     "name": "Grey Teal",
+     "aliases": []
+    },
+    {
+     "name": "Chestnut Teal",
+     "aliases": []
+    },
+    {
+     "name": "Hardhead",
+     "aliases": []
+    },
+    {
+     "name": "Maned Duck",
+     "aliases": []
+    },
+    {
+     "name": "Paradise Shelduck",
+     "aliases": []
+    },
+    {
+     "name": "Ruddy Shelduck",
+     "aliases": []
+    },
+    {
+     "name": "Cape Shelduck",
+     "aliases": []
+    },
+    {
+     "name": "Magpie Goose",
+     "aliases": []
+    },
+    {
+     "name": "Cape Barren Goose",
+     "aliases": []
+    },
+    {
+     "name": "Bar-headed Goose",
+     "aliases": []
+    },
+    {
+     "name": "Swan Goose",
+     "aliases": []
+    },
+    {
+     "name": "Emperor Goose",
+     "aliases": []
+    },
+    {
+     "name": "Ross's Goose",
+     "aliases": []
+    },
+    {
+     "name": "Cackling Goose",
+     "aliases": []
+    },
+    {
+     "name": "Red-breasted Goose",
+     "aliases": []
+    },
+    {
+     "name": "Torrent Duck",
+     "aliases": []
+    },
+    {
+     "name": "Steamer Duck",
+     "aliases": []
+    },
+    {
+     "name": "Blue Duck",
+     "aliases": [
+      "Whio"
+     ]
+    },
+    {
+     "name": "Pink-eared Duck",
+     "aliases": []
+    },
+    {
+     "name": "Lesser Spotted Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Greater Spotted Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Imperial Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Tawny Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Steppe Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Verreaux's Eagle",
+     "aliases": [
+      "Black Eagle"
+     ]
+    },
+    {
+     "name": "Bateleur",
+     "aliases": []
+    },
+    {
+     "name": "African Fish Eagle",
+     "aliases": [
+      "Fish Eagle"
+     ]
+    },
+    {
+     "name": "Brahminy Kite",
+     "aliases": []
+    },
+    {
+     "name": "Black-shouldered Kite",
+     "aliases": []
+    },
+    {
+     "name": "Black-winged Kite",
+     "aliases": []
+    },
+    {
+     "name": "Swallow-tailed Kite",
+     "aliases": []
+    },
+    {
+     "name": "Mississippi Kite",
+     "aliases": []
+    },
+    {
+     "name": "White-tailed Kite",
+     "aliases": []
+    },
+    {
+     "name": "Whistling Kite",
+     "aliases": []
+    },
+    {
+     "name": "Letter-winged Kite",
+     "aliases": []
+    },
+    {
+     "name": "Pallid Harrier",
+     "aliases": []
+    },
+    {
+     "name": "Northern Harrier",
+     "aliases": []
+    },
+    {
+     "name": "Cinereous Vulture",
+     "aliases": [
+      "Monk Vulture"
+     ]
+    },
+    {
+     "name": "Lappet-faced Vulture",
+     "aliases": []
+    },
+    {
+     "name": "White-backed Vulture",
+     "aliases": []
+    },
+    {
+     "name": "Hooded Vulture",
+     "aliases": []
+    },
+    {
+     "name": "King Vulture",
+     "aliases": []
+    },
+    {
+     "name": "Himalayan Griffon",
+     "aliases": []
+    },
+    {
+     "name": "California Condor",
+     "aliases": []
+    },
+    {
+     "name": "Lesser Kestrel",
+     "aliases": []
+    },
+    {
+     "name": "American Kestrel",
+     "aliases": []
+    },
+    {
+     "name": "Eleonora's Falcon",
+     "aliases": []
+    },
+    {
+     "name": "Red-footed Falcon",
+     "aliases": []
+    },
+    {
+     "name": "Amur Falcon",
+     "aliases": []
+    },
+    {
+     "name": "Prairie Falcon",
+     "aliases": []
+    },
+    {
+     "name": "Aplomado Falcon",
+     "aliases": []
+    },
+    {
+     "name": "Laughing Falcon",
+     "aliases": []
+    },
+    {
+     "name": "Brown Falcon",
+     "aliases": []
+    },
+    {
+     "name": "Black Falcon",
+     "aliases": []
+    },
+    {
+     "name": "Grey Falcon",
+     "aliases": []
+    },
+    {
+     "name": "Broad-winged Hawk",
+     "aliases": []
+    },
+    {
+     "name": "Roadside Hawk",
+     "aliases": []
+    },
+    {
+     "name": "Red-shouldered Hawk",
+     "aliases": []
+    },
+    {
+     "name": "Sharp-shinned Hawk",
+     "aliases": []
+    },
+    {
+     "name": "Zone-tailed Hawk",
+     "aliases": []
+    },
+    {
+     "name": "Short-toed Eagle",
+     "aliases": [
+      "Short-toed Snake Eagle"
+     ]
+    },
+    {
+     "name": "Crested Serpent Eagle",
+     "aliases": []
+    },
+    {
+     "name": "Shikra",
+     "aliases": []
+    },
+    {
+     "name": "Besra",
+     "aliases": []
+    },
+    {
+     "name": "Gabar Goshawk",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a term from physics, chemistry or biology",
+   "category": "Science",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Gravity",
+      "aliases": []
+     },
+     {
+      "name": "Atom",
+      "aliases": [
+       "Atoms"
+      ]
+     },
+     {
+      "name": "Molecule",
+      "aliases": [
+       "Molecules"
+      ]
+     },
+     {
+      "name": "Energy",
+      "aliases": []
+     },
+     {
+      "name": "Cell",
+      "aliases": [
+       "Cells"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Photosynthesis",
+      "aliases": []
+     },
+     {
+      "name": "Evolution",
+      "aliases": []
+     },
+     {
+      "name": "DNA",
+      "aliases": [
+       "Deoxyribonucleic Acid"
+      ]
+     },
+     {
+      "name": "Electron",
+      "aliases": [
+       "Electrons"
+      ]
+     },
+     {
+      "name": "Proton",
+      "aliases": [
+       "Protons"
+      ]
+     },
+     {
+      "name": "Neutron",
+      "aliases": [
+       "Neutrons"
+      ]
+     },
+     {
+      "name": "Force",
+      "aliases": []
+     },
+     {
+      "name": "Velocity",
+      "aliases": []
+     },
+     {
+      "name": "Mass",
+      "aliases": []
+     },
+     {
+      "name": "Friction",
+      "aliases": []
+     },
+     {
+      "name": "Acid",
+      "aliases": [
+       "Acids"
+      ]
+     },
+     {
+      "name": "Enzyme",
+      "aliases": [
+       "Enzymes"
+      ]
+     },
+     {
+      "name": "Osmosis",
+      "aliases": []
+     },
+     {
+      "name": "Mitosis",
+      "aliases": []
+     },
+     {
+      "name": "Magnetism",
+      "aliases": []
+     },
+     {
+      "name": "Radiation",
+      "aliases": []
+     },
+     {
+      "name": "Chromosome",
+      "aliases": [
+       "Chromosomes"
+      ]
+     },
+     {
+      "name": "Ecosystem",
+      "aliases": []
+     },
+     {
+      "name": "Momentum",
+      "aliases": []
+     },
+     {
+      "name": "Element",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Entropy",
+      "aliases": []
+     },
+     {
+      "name": "Isotope",
+      "aliases": []
+     },
+     {
+      "name": "Ion",
+      "aliases": []
+     },
+     {
+      "name": "Catalyst",
+      "aliases": []
+     },
+     {
+      "name": "Covalent Bond",
+      "aliases": []
+     },
+     {
+      "name": "Ionic Bond",
+      "aliases": []
+     },
+     {
+      "name": "Valence",
+      "aliases": []
+     },
+     {
+      "name": "Electronegativity",
+      "aliases": []
+     },
+     {
+      "name": "pH",
+      "aliases": []
+     },
+     {
+      "name": "Titration",
+      "aliases": []
+     },
+     {
+      "name": "Oxidation",
+      "aliases": []
+     },
+     {
+      "name": "Reduction",
+      "aliases": []
+     },
+     {
+      "name": "Redox",
+      "aliases": []
+     },
+     {
+      "name": "Molarity",
+      "aliases": []
+     },
+     {
+      "name": "Mole",
+      "aliases": []
+     },
+     {
+      "name": "Solute",
+      "aliases": []
+     },
+     {
+      "name": "Solvent",
+      "aliases": []
+     },
+     {
+      "name": "Solution",
+      "aliases": []
+     },
+     {
+      "name": "Colloid",
+      "aliases": []
+     },
+     {
+      "name": "Emulsion",
+      "aliases": []
+     },
+     {
+      "name": "Distillation",
+      "aliases": []
+     },
+     {
+      "name": "Sublimation",
+      "aliases": []
+     },
+     {
+      "name": "Condensation",
+      "aliases": []
+     },
+     {
+      "name": "Evaporation",
+      "aliases": []
+     },
+     {
+      "name": "Precipitate",
+      "aliases": []
+     },
+     {
+      "name": "Polymer",
+      "aliases": []
+     },
+     {
+      "name": "Monomer",
+      "aliases": []
+     },
+     {
+      "name": "Isomer",
+      "aliases": []
+     },
+     {
+      "name": "Alkane",
+      "aliases": []
+     },
+     {
+      "name": "Alkene",
+      "aliases": []
+     },
+     {
+      "name": "Alkyne",
+      "aliases": []
+     },
+     {
+      "name": "Ester",
+      "aliases": []
+     },
+     {
+      "name": "Acceleration",
+      "aliases": []
+     },
+     {
+      "name": "Inertia",
+      "aliases": []
+     },
+     {
+      "name": "Torque",
+      "aliases": []
+     },
+     {
+      "name": "Work",
+      "aliases": []
+     },
+     {
+      "name": "Power",
+      "aliases": []
+     },
+     {
+      "name": "Pressure",
+      "aliases": []
+     },
+     {
+      "name": "Density",
+      "aliases": []
+     },
+     {
+      "name": "Wavelength",
+      "aliases": []
+     },
+     {
+      "name": "Frequency",
+      "aliases": []
+     },
+     {
+      "name": "Amplitude",
+      "aliases": []
+     },
+     {
+      "name": "Refraction",
+      "aliases": []
+     },
+     {
+      "name": "Reflection",
+      "aliases": []
+     },
+     {
+      "name": "Diffraction",
+      "aliases": []
+     },
+     {
+      "name": "Interference",
+      "aliases": []
+     },
+     {
+      "name": "Resonance",
+      "aliases": []
+     },
+     {
+      "name": "Doppler Effect",
+      "aliases": [
+       "Doppler Shift"
+      ]
+     },
+     {
+      "name": "Photon",
+      "aliases": []
+     },
+     {
+      "name": "Quantum",
+      "aliases": []
+     },
+     {
+      "name": "Relativity",
+      "aliases": []
+     },
+     {
+      "name": "Superconductivity",
+      "aliases": []
+     },
+     {
+      "name": "Plasma",
+      "aliases": []
+     },
+     {
+      "name": "Nuclear Fusion",
+      "aliases": [
+       "Fusion"
+      ]
+     },
+     {
+      "name": "Nuclear Fission",
+      "aliases": [
+       "Fission"
+      ]
+     },
+     {
+      "name": "Half-life",
+      "aliases": []
+     },
+     {
+      "name": "Radioactive Decay",
+      "aliases": [
+       "Decay"
+      ]
+     },
+     {
+      "name": "Quark",
+      "aliases": []
+     },
+     {
+      "name": "Lepton",
+      "aliases": []
+     },
+     {
+      "name": "Boson",
+      "aliases": []
+     },
+     {
+      "name": "Fermion",
+      "aliases": []
+     },
+     {
+      "name": "Gluon",
+      "aliases": []
+     },
+     {
+      "name": "Neutrino",
+      "aliases": []
+     },
+     {
+      "name": "Muon",
+      "aliases": []
+     },
+     {
+      "name": "Positron",
+      "aliases": []
+     },
+     {
+      "name": "Hadron",
+      "aliases": []
+     },
+     {
+      "name": "Entanglement",
+      "aliases": [
+       "Quantum Entanglement"
+      ]
+     },
+     {
+      "name": "Superposition",
+      "aliases": []
+     },
+     {
+      "name": "Uncertainty Principle",
+      "aliases": [
+       "Heisenberg Uncertainty Principle"
+      ]
+     },
+     {
+      "name": "Wave-particle Duality",
+      "aliases": []
+     },
+     {
+      "name": "Redshift",
+      "aliases": []
+     },
+     {
+      "name": "Event Horizon",
+      "aliases": []
+     },
+     {
+      "name": "Singularity",
+      "aliases": []
+     },
+     {
+      "name": "Spacetime",
+      "aliases": [
+       "Space-time"
+      ]
+     },
+     {
+      "name": "Dark Energy",
+      "aliases": []
+     },
+     {
+      "name": "Thermodynamics",
+      "aliases": []
+     },
+     {
+      "name": "Conduction",
+      "aliases": []
+     },
+     {
+      "name": "Convection",
+      "aliases": []
+     },
+     {
+      "name": "Capacitance",
+      "aliases": []
+     },
+     {
+      "name": "Resistance",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Black Hole",
+      "aliases": []
+     },
+     {
+      "name": "Dark Matter",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Chirality",
+     "aliases": [
+      "Handedness"
+     ]
+    },
+    "pearlBlurb": "Two molecules can be exact mirror images that no rotation can line up, like a left and right hand, and in your body one can be a medicine while the other does nothing.",
+    "validityRule": "Any real scientific term, concept, particle, process or structure from physics, chemistry or biology."
+   },
+   "deepCuts": [
+    {
+     "name": "Voltage",
+     "aliases": []
+    },
+    {
+     "name": "Current",
+     "aliases": []
+    },
+    {
+     "name": "Inductance",
+     "aliases": []
+    },
+    {
+     "name": "Impedance",
+     "aliases": []
+    },
+    {
+     "name": "Semiconductor",
+     "aliases": []
+    },
+    {
+     "name": "Diode",
+     "aliases": []
+    },
+    {
+     "name": "Transistor",
+     "aliases": []
+    },
+    {
+     "name": "Meiosis",
+     "aliases": []
+    },
+    {
+     "name": "Mutation",
+     "aliases": []
+    },
+    {
+     "name": "Gene",
+     "aliases": [
+      "Genes"
+     ]
+    },
+    {
+     "name": "Allele",
+     "aliases": []
+    },
+    {
+     "name": "Genotype",
+     "aliases": []
+    },
+    {
+     "name": "Phenotype",
+     "aliases": []
+    },
+    {
+     "name": "Dominant",
+     "aliases": []
+    },
+    {
+     "name": "Recessive",
+     "aliases": []
+    },
+    {
+     "name": "Genome",
+     "aliases": []
+    },
+    {
+     "name": "Protein",
+     "aliases": []
+    },
+    {
+     "name": "Ribosome",
+     "aliases": []
+    },
+    {
+     "name": "Mitochondria",
+     "aliases": [
+      "Mitochondrion"
+     ]
+    },
+    {
+     "name": "Nucleus",
+     "aliases": []
+    },
+    {
+     "name": "Chloroplast",
+     "aliases": []
+    },
+    {
+     "name": "Cytoplasm",
+     "aliases": []
+    },
+    {
+     "name": "Cell Membrane",
+     "aliases": [
+      "Membrane"
+     ]
+    },
+    {
+     "name": "Vacuole",
+     "aliases": []
+    },
+    {
+     "name": "Lysosome",
+     "aliases": []
+    },
+    {
+     "name": "Golgi Apparatus",
+     "aliases": [
+      "Golgi Body"
+     ]
+    },
+    {
+     "name": "Endoplasmic Reticulum",
+     "aliases": []
+    },
+    {
+     "name": "Nucleotide",
+     "aliases": []
+    },
+    {
+     "name": "Amino Acid",
+     "aliases": []
+    },
+    {
+     "name": "Lipid",
+     "aliases": []
+    },
+    {
+     "name": "Carbohydrate",
+     "aliases": []
+    },
+    {
+     "name": "Glucose",
+     "aliases": []
+    },
+    {
+     "name": "ATP",
+     "aliases": [
+      "Adenosine Triphosphate"
+     ]
+    },
+    {
+     "name": "Respiration",
+     "aliases": [
+      "Cellular Respiration"
+     ]
+    },
+    {
+     "name": "Fermentation",
+     "aliases": []
+    },
+    {
+     "name": "Glycolysis",
+     "aliases": []
+    },
+    {
+     "name": "Homeostasis",
+     "aliases": []
+    },
+    {
+     "name": "Symbiosis",
+     "aliases": []
+    },
+    {
+     "name": "Mutualism",
+     "aliases": []
+    },
+    {
+     "name": "Parasitism",
+     "aliases": []
+    },
+    {
+     "name": "Niche",
+     "aliases": []
+    },
+    {
+     "name": "Habitat",
+     "aliases": []
+    },
+    {
+     "name": "Biome",
+     "aliases": []
+    },
+    {
+     "name": "Food Chain",
+     "aliases": []
+    },
+    {
+     "name": "Food Web",
+     "aliases": []
+    },
+    {
+     "name": "Natural Selection",
+     "aliases": []
+    },
+    {
+     "name": "Adaptation",
+     "aliases": []
+    },
+    {
+     "name": "Speciation",
+     "aliases": []
+    },
+    {
+     "name": "Taxonomy",
+     "aliases": []
+    },
+    {
+     "name": "Phylum",
+     "aliases": []
+    },
+    {
+     "name": "Species",
+     "aliases": []
+    },
+    {
+     "name": "Genus",
+     "aliases": []
+    },
+    {
+     "name": "Pollination",
+     "aliases": []
+    },
+    {
+     "name": "Germination",
+     "aliases": []
+    },
+    {
+     "name": "Transpiration",
+     "aliases": []
+    },
+    {
+     "name": "Diffusion",
+     "aliases": []
+    },
+    {
+     "name": "Active Transport",
+     "aliases": []
+    },
+    {
+     "name": "Antibody",
+     "aliases": []
+    },
+    {
+     "name": "Antigen",
+     "aliases": []
+    },
+    {
+     "name": "Vaccine",
+     "aliases": []
+    },
+    {
+     "name": "Hormone",
+     "aliases": []
+    },
+    {
+     "name": "Neuron",
+     "aliases": []
+    },
+    {
+     "name": "Synapse",
+     "aliases": []
+    },
+    {
+     "name": "Reflex",
+     "aliases": []
+    },
+    {
+     "name": "Metabolism",
+     "aliases": []
+    },
+    {
+     "name": "Biodiversity",
+     "aliases": []
+    },
+    {
+     "name": "Antimatter",
+     "aliases": []
+    },
+    {
+     "name": "Alkali",
+     "aliases": []
+    },
+    {
+     "name": "Base",
+     "aliases": []
+    },
+    {
+     "name": "Salt",
+     "aliases": []
+    },
+    {
+     "name": "Buffer",
+     "aliases": []
+    },
+    {
+     "name": "Indicator",
+     "aliases": []
+    },
+    {
+     "name": "Ligand",
+     "aliases": []
+    },
+    {
+     "name": "Chelate",
+     "aliases": []
+    },
+    {
+     "name": "Enthalpy",
+     "aliases": []
+    },
+    {
+     "name": "Exothermic",
+     "aliases": []
+    },
+    {
+     "name": "Endothermic",
+     "aliases": []
+    },
+    {
+     "name": "Activation Energy",
+     "aliases": []
+    },
+    {
+     "name": "Equilibrium",
+     "aliases": []
+    },
+    {
+     "name": "Le Chatelier's Principle",
+     "aliases": []
+    },
+    {
+     "name": "Avogadro's Number",
+     "aliases": []
+    },
+    {
+     "name": "Periodic Table",
+     "aliases": []
+    },
+    {
+     "name": "Atomic Number",
+     "aliases": []
+    },
+    {
+     "name": "Atomic Mass",
+     "aliases": []
+    },
+    {
+     "name": "Mass Number",
+     "aliases": []
+    },
+    {
+     "name": "Orbital",
+     "aliases": []
+    },
+    {
+     "name": "Electron Shell",
+     "aliases": []
+    },
+    {
+     "name": "Noble Gas",
+     "aliases": []
+    },
+    {
+     "name": "Halogen",
+     "aliases": []
+    },
+    {
+     "name": "Transition Metal",
+     "aliases": []
+    },
+    {
+     "name": "Alloy",
+     "aliases": []
+    },
+    {
+     "name": "Amalgam",
+     "aliases": []
+    },
+    {
+     "name": "Allotrope",
+     "aliases": []
+    },
+    {
+     "name": "Crystal Lattice",
+     "aliases": []
+    },
+    {
+     "name": "Metallic Bond",
+     "aliases": []
+    },
+    {
+     "name": "Hydrogen Bond",
+     "aliases": []
+    },
+    {
+     "name": "Van der Waals Force",
+     "aliases": []
+    },
+    {
+     "name": "Electrolysis",
+     "aliases": []
+    },
+    {
+     "name": "Electrolyte",
+     "aliases": []
+    },
+    {
+     "name": "Anode",
+     "aliases": []
+    },
+    {
+     "name": "Cathode",
+     "aliases": []
+    },
+    {
+     "name": "Galvanic Cell",
+     "aliases": []
+    },
+    {
+     "name": "Hydrolysis",
+     "aliases": []
+    },
+    {
+     "name": "Polymerisation",
+     "aliases": [
+      "Polymerization"
+     ]
+    },
+    {
+     "name": "Saponification",
+     "aliases": []
+    },
+    {
+     "name": "Chromatography",
+     "aliases": []
+    },
+    {
+     "name": "Spectroscopy",
+     "aliases": []
+    },
+    {
+     "name": "Centrifugation",
+     "aliases": []
+    },
+    {
+     "name": "Filtration",
+     "aliases": []
+    },
+    {
+     "name": "Neutralisation",
+     "aliases": [
+      "Neutralization"
+     ]
+    },
+    {
+     "name": "Combustion",
+     "aliases": []
+    },
+    {
+     "name": "Corrosion",
+     "aliases": []
+    },
+    {
+     "name": "Hybridisation",
+     "aliases": [
+      "Hybridization"
+     ]
+    },
+    {
+     "name": "Resonance Structure",
+     "aliases": []
+    },
+    {
+     "name": "Stoichiometry",
+     "aliases": []
+    },
+    {
+     "name": "Photoelectric Effect",
+     "aliases": []
+    },
+    {
+     "name": "Compton Scattering",
+     "aliases": []
+    },
+    {
+     "name": "Blackbody Radiation",
+     "aliases": []
+    },
+    {
+     "name": "Planck Constant",
+     "aliases": []
+    },
+    {
+     "name": "Wavefunction",
+     "aliases": []
+    },
+    {
+     "name": "Schrödinger Equation",
+     "aliases": [
+      "Schrodinger Equation"
+     ]
+    },
+    {
+     "name": "Tunnelling",
+     "aliases": [
+      "Quantum Tunnelling"
+     ]
+    },
+    {
+     "name": "Standard Model",
+     "aliases": []
+    },
+    {
+     "name": "Higgs Boson",
+     "aliases": [
+      "Higgs"
+     ]
+    },
+    {
+     "name": "Pion",
+     "aliases": []
+    },
+    {
+     "name": "Kaon",
+     "aliases": []
+    },
+    {
+     "name": "Tau",
+     "aliases": []
+    },
+    {
+     "name": "Antiproton",
+     "aliases": []
+    },
+    {
+     "name": "Gravitational Wave",
+     "aliases": []
+    },
+    {
+     "name": "Gravitational Lensing",
+     "aliases": []
+    },
+    {
+     "name": "Time Dilation",
+     "aliases": []
+    },
+    {
+     "name": "Length Contraction",
+     "aliases": []
+    },
+    {
+     "name": "Centripetal Force",
+     "aliases": []
+    },
+    {
+     "name": "Centrifugal Force",
+     "aliases": []
+    },
+    {
+     "name": "Coriolis Effect",
+     "aliases": []
+    },
+    {
+     "name": "Projectile",
+     "aliases": []
+    },
+    {
+     "name": "Kinetic Energy",
+     "aliases": []
+    },
+    {
+     "name": "Potential Energy",
+     "aliases": []
+    },
+    {
+     "name": "Conservation of Energy",
+     "aliases": []
+    },
+    {
+     "name": "Newton's Laws",
+     "aliases": []
+    },
+    {
+     "name": "Terminal Velocity",
+     "aliases": []
+    },
+    {
+     "name": "Free Fall",
+     "aliases": []
+    },
+    {
+     "name": "Buoyancy",
+     "aliases": []
+    },
+    {
+     "name": "Viscosity",
+     "aliases": []
+    },
+    {
+     "name": "Surface Tension",
+     "aliases": []
+    },
+    {
+     "name": "Capillary Action",
+     "aliases": []
+    },
+    {
+     "name": "Bernoulli's Principle",
+     "aliases": []
+    },
+    {
+     "name": "Specific Heat",
+     "aliases": []
+    },
+    {
+     "name": "Latent Heat",
+     "aliases": []
+    },
+    {
+     "name": "Absolute Zero",
+     "aliases": []
+    },
+    {
+     "name": "Black Body",
+     "aliases": []
+    },
+    {
+     "name": "Lens",
+     "aliases": []
+    },
+    {
+     "name": "Prism",
+     "aliases": []
+    },
+    {
+     "name": "Spectrum",
+     "aliases": []
+    },
+    {
+     "name": "Polarisation",
+     "aliases": [
+      "Polarization"
+     ]
+    },
+    {
+     "name": "Total Internal Reflection",
+     "aliases": []
+    },
+    {
+     "name": "Refractive Index",
+     "aliases": []
+    },
+    {
+     "name": "Photosystem",
+     "aliases": []
+    },
+    {
+     "name": "Calvin Cycle",
+     "aliases": []
+    },
+    {
+     "name": "Krebs Cycle",
+     "aliases": [
+      "Citric Acid Cycle"
+     ]
+    },
+    {
+     "name": "Electron Transport Chain",
+     "aliases": []
+    },
+    {
+     "name": "Chlorophyll",
+     "aliases": []
+    },
+    {
+     "name": "Stomata",
+     "aliases": []
+    },
+    {
+     "name": "Xylem",
+     "aliases": []
+    },
+    {
+     "name": "Phloem",
+     "aliases": []
+    },
+    {
+     "name": "Cytokinesis",
+     "aliases": []
+    },
+    {
+     "name": "Interphase",
+     "aliases": []
+    },
+    {
+     "name": "Prophase",
+     "aliases": []
+    },
+    {
+     "name": "Metaphase",
+     "aliases": []
+    },
+    {
+     "name": "Anaphase",
+     "aliases": []
+    },
+    {
+     "name": "Telophase",
+     "aliases": []
+    },
+    {
+     "name": "Centromere",
+     "aliases": []
+    },
+    {
+     "name": "Telomere",
+     "aliases": []
+    },
+    {
+     "name": "Plasmid",
+     "aliases": []
+    },
+    {
+     "name": "Operon",
+     "aliases": []
+    },
+    {
+     "name": "Codon",
+     "aliases": []
+    },
+    {
+     "name": "Anticodon",
+     "aliases": []
+    },
+    {
+     "name": "Transcription",
+     "aliases": []
+    },
+    {
+     "name": "Translation",
+     "aliases": []
+    },
+    {
+     "name": "Replication",
+     "aliases": []
+    },
+    {
+     "name": "RNA",
+     "aliases": []
+    },
+    {
+     "name": "mRNA",
+     "aliases": []
+    },
+    {
+     "name": "tRNA",
+     "aliases": []
+    },
+    {
+     "name": "Helicase",
+     "aliases": []
+    },
+    {
+     "name": "Polymerase",
+     "aliases": []
+    },
+    {
+     "name": "CRISPR",
+     "aliases": []
+    },
+    {
+     "name": "Epigenetics",
+     "aliases": []
+    },
+    {
+     "name": "Heredity",
+     "aliases": []
+    },
+    {
+     "name": "Chromatin",
+     "aliases": []
+    },
+    {
+     "name": "Histone",
+     "aliases": []
+    },
+    {
+     "name": "Zygote",
+     "aliases": []
+    },
+    {
+     "name": "Embryo",
+     "aliases": []
+    },
+    {
+     "name": "Gamete",
+     "aliases": []
+    },
+    {
+     "name": "Haploid",
+     "aliases": []
+    },
+    {
+     "name": "Diploid",
+     "aliases": []
+    },
+    {
+     "name": "Polyploid",
+     "aliases": []
+    },
+    {
+     "name": "Hybrid",
+     "aliases": []
+    },
+    {
+     "name": "Clone",
+     "aliases": []
+    },
+    {
+     "name": "Stem Cell",
+     "aliases": []
+    },
+    {
+     "name": "Differentiation",
+     "aliases": []
+    },
+    {
+     "name": "Apoptosis",
+     "aliases": []
+    },
+    {
+     "name": "Phagocytosis",
+     "aliases": []
+    },
+    {
+     "name": "Endocytosis",
+     "aliases": []
+    },
+    {
+     "name": "Exocytosis",
+     "aliases": []
+    },
+    {
+     "name": "Cilia",
+     "aliases": []
+    },
+    {
+     "name": "Flagellum",
+     "aliases": []
+    },
+    {
+     "name": "Cytoskeleton",
+     "aliases": []
+    },
+    {
+     "name": "Peroxisome",
+     "aliases": []
+    },
+    {
+     "name": "Centrosome",
+     "aliases": []
+    },
+    {
+     "name": "Prokaryote",
+     "aliases": []
+    },
+    {
+     "name": "Eukaryote",
+     "aliases": []
+    },
+    {
+     "name": "Autotroph",
+     "aliases": []
+    },
+    {
+     "name": "Heterotroph",
+     "aliases": []
+    },
+    {
+     "name": "Decomposer",
+     "aliases": []
+    },
+    {
+     "name": "Producer",
+     "aliases": []
+    },
+    {
+     "name": "Consumer",
+     "aliases": []
+    },
+    {
+     "name": "Trophic Level",
+     "aliases": []
+    },
+    {
+     "name": "Carbon Cycle",
+     "aliases": []
+    },
+    {
+     "name": "Nitrogen Cycle",
+     "aliases": []
+    },
+    {
+     "name": "Water Cycle",
+     "aliases": []
+    },
+    {
+     "name": "Succession",
+     "aliases": []
+    },
+    {
+     "name": "Keystone Species",
+     "aliases": []
+    },
+    {
+     "name": "Invasive Species",
+     "aliases": []
+    },
+    {
+     "name": "Extinction",
+     "aliases": []
+    },
+    {
+     "name": "Convergent Evolution",
+     "aliases": []
+    },
+    {
+     "name": "Divergent Evolution",
+     "aliases": []
+    },
+    {
+     "name": "Genetic Drift",
+     "aliases": []
+    },
+    {
+     "name": "Gene Flow",
+     "aliases": []
+    },
+    {
+     "name": "Founder Effect",
+     "aliases": []
+    },
+    {
+     "name": "Bottleneck",
+     "aliases": []
+    },
+    {
+     "name": "Camouflage",
+     "aliases": []
+    },
+    {
+     "name": "Mimicry",
+     "aliases": []
+    },
+    {
+     "name": "Commensalism",
+     "aliases": []
+    },
+    {
+     "name": "Predation",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a Disney or Pixar film or character",
+   "category": "Entertainment",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Mickey Mouse",
+      "aliases": [
+       "Mickey"
+      ]
+     },
+     {
+      "name": "Frozen",
+      "aliases": []
+     },
+     {
+      "name": "Simba",
+      "aliases": []
+     },
+     {
+      "name": "Elsa",
+      "aliases": []
+     },
+     {
+      "name": "Woody",
+      "aliases": []
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Donald Duck",
+      "aliases": [
+       "Donald"
+      ]
+     },
+     {
+      "name": "Goofy",
+      "aliases": []
+     },
+     {
+      "name": "Minnie Mouse",
+      "aliases": [
+       "Minnie"
+      ]
+     },
+     {
+      "name": "Nemo",
+      "aliases": [
+       "Finding Nemo"
+      ]
+     },
+     {
+      "name": "Buzz Lightyear",
+      "aliases": [
+       "Buzz"
+      ]
+     },
+     {
+      "name": "Belle",
+      "aliases": []
+     },
+     {
+      "name": "Ariel",
+      "aliases": []
+     },
+     {
+      "name": "Cinderella",
+      "aliases": []
+     },
+     {
+      "name": "Snow White",
+      "aliases": [
+       "Snow White and the Seven Dwarfs"
+      ]
+     },
+     {
+      "name": "Aladdin",
+      "aliases": []
+     },
+     {
+      "name": "Jasmine",
+      "aliases": []
+     },
+     {
+      "name": "Moana",
+      "aliases": []
+     },
+     {
+      "name": "Mulan",
+      "aliases": []
+     },
+     {
+      "name": "Toy Story",
+      "aliases": []
+     },
+     {
+      "name": "Beauty and the Beast",
+      "aliases": []
+     },
+     {
+      "name": "The Little Mermaid",
+      "aliases": [
+       "Little Mermaid"
+      ]
+     },
+     {
+      "name": "Bambi",
+      "aliases": []
+     },
+     {
+      "name": "Dumbo",
+      "aliases": []
+     },
+     {
+      "name": "Pinocchio",
+      "aliases": []
+     },
+     {
+      "name": "The Lion King",
+      "aliases": [
+       "Lion King"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "Anna",
+      "aliases": []
+     },
+     {
+      "name": "Rapunzel",
+      "aliases": [
+       "Tangled"
+      ]
+     },
+     {
+      "name": "Mufasa",
+      "aliases": []
+     },
+     {
+      "name": "Scar",
+      "aliases": []
+     },
+     {
+      "name": "Nala",
+      "aliases": []
+     },
+     {
+      "name": "Timon",
+      "aliases": []
+     },
+     {
+      "name": "Pumbaa",
+      "aliases": [
+       "Pumba"
+      ]
+     },
+     {
+      "name": "Genie",
+      "aliases": []
+     },
+     {
+      "name": "Jafar",
+      "aliases": []
+     },
+     {
+      "name": "Maleficent",
+      "aliases": []
+     },
+     {
+      "name": "Cruella de Vil",
+      "aliases": [
+       "Cruella"
+      ]
+     },
+     {
+      "name": "Baloo",
+      "aliases": []
+     },
+     {
+      "name": "Mowgli",
+      "aliases": [
+       "The Jungle Book",
+       "Jungle Book"
+      ]
+     },
+     {
+      "name": "Winnie the Pooh",
+      "aliases": [
+       "Pooh"
+      ]
+     },
+     {
+      "name": "Tigger",
+      "aliases": []
+     },
+     {
+      "name": "Eeyore",
+      "aliases": []
+     },
+     {
+      "name": "Piglet",
+      "aliases": []
+     },
+     {
+      "name": "Peter Pan",
+      "aliases": []
+     },
+     {
+      "name": "Tinker Bell",
+      "aliases": [
+       "Tinkerbell"
+      ]
+     },
+     {
+      "name": "Captain Hook",
+      "aliases": [
+       "Hook"
+      ]
+     },
+     {
+      "name": "Alice in Wonderland",
+      "aliases": [
+       "Alice"
+      ]
+     },
+     {
+      "name": "Cheshire Cat",
+      "aliases": []
+     },
+     {
+      "name": "Mad Hatter",
+      "aliases": []
+     },
+     {
+      "name": "Ursula",
+      "aliases": []
+     },
+     {
+      "name": "Flounder",
+      "aliases": []
+     },
+     {
+      "name": "Sebastian",
+      "aliases": []
+     },
+     {
+      "name": "Gaston",
+      "aliases": []
+     },
+     {
+      "name": "Lumiere",
+      "aliases": []
+     },
+     {
+      "name": "Cogsworth",
+      "aliases": []
+     },
+     {
+      "name": "Mrs Potts",
+      "aliases": [
+       "Mrs. Potts"
+      ]
+     },
+     {
+      "name": "Hercules",
+      "aliases": []
+     },
+     {
+      "name": "Megara",
+      "aliases": [
+       "Meg"
+      ]
+     },
+     {
+      "name": "Hades",
+      "aliases": []
+     },
+     {
+      "name": "Pocahontas",
+      "aliases": []
+     },
+     {
+      "name": "Quasimodo",
+      "aliases": [
+       "The Hunchback of Notre Dame"
+      ]
+     },
+     {
+      "name": "Esmeralda",
+      "aliases": []
+     },
+     {
+      "name": "Tarzan",
+      "aliases": []
+     },
+     {
+      "name": "Kuzco",
+      "aliases": [
+       "The Emperor's New Groove"
+      ]
+     },
+     {
+      "name": "Kronk",
+      "aliases": []
+     },
+     {
+      "name": "Yzma",
+      "aliases": []
+     },
+     {
+      "name": "Lilo",
+      "aliases": []
+     },
+     {
+      "name": "Sulley",
+      "aliases": [
+       "Sullivan"
+      ]
+     },
+     {
+      "name": "Mike Wazowski",
+      "aliases": [
+       "Mike"
+      ]
+     },
+     {
+      "name": "Monsters, Inc.",
+      "aliases": [
+       "Monsters Inc",
+       "Monsters Incorporated"
+      ]
+     },
+     {
+      "name": "Boo",
+      "aliases": []
+     },
+     {
+      "name": "Marlin",
+      "aliases": []
+     },
+     {
+      "name": "Dory",
+      "aliases": [
+       "Finding Dory"
+      ]
+     },
+     {
+      "name": "Mr Incredible",
+      "aliases": [
+       "Mr. Incredible",
+       "Bob Parr"
+      ]
+     },
+     {
+      "name": "Elastigirl",
+      "aliases": [
+       "Helen Parr"
+      ]
+     },
+     {
+      "name": "The Incredibles",
+      "aliases": [
+       "Incredibles"
+      ]
+     },
+     {
+      "name": "Lightning McQueen",
+      "aliases": [
+       "Cars"
+      ]
+     },
+     {
+      "name": "Mater",
+      "aliases": [
+       "Tow Mater"
+      ]
+     },
+     {
+      "name": "Remy",
+      "aliases": [
+       "Ratatouille"
+      ]
+     },
+     {
+      "name": "Wall-E",
+      "aliases": [
+       "WALL-E"
+      ]
+     },
+     {
+      "name": "Eve",
+      "aliases": [
+       "EVE"
+      ]
+     },
+     {
+      "name": "Carl Fredricksen",
+      "aliases": [
+       "Up",
+       "Carl"
+      ]
+     },
+     {
+      "name": "Russell",
+      "aliases": []
+     },
+     {
+      "name": "Dug",
+      "aliases": []
+     },
+     {
+      "name": "Merida",
+      "aliases": [
+       "Brave"
+      ]
+     },
+     {
+      "name": "Joy",
+      "aliases": [
+       "Inside Out"
+      ]
+     },
+     {
+      "name": "Miguel",
+      "aliases": [
+       "Coco"
+      ]
+     },
+     {
+      "name": "Jessie",
+      "aliases": []
+     },
+     {
+      "name": "Rex",
+      "aliases": []
+     },
+     {
+      "name": "Hamm",
+      "aliases": []
+     },
+     {
+      "name": "Slinky Dog",
+      "aliases": [
+       "Slinky"
+      ]
+     },
+     {
+      "name": "Mr Potato Head",
+      "aliases": [
+       "Mr. Potato Head"
+      ]
+     },
+     {
+      "name": "Bo Peep",
+      "aliases": []
+     },
+     {
+      "name": "Lotso",
+      "aliases": []
+     },
+     {
+      "name": "Forky",
+      "aliases": []
+     },
+     {
+      "name": "Flik",
+      "aliases": [
+       "A Bug's Life"
+      ]
+     },
+     {
+      "name": "Hopper",
+      "aliases": []
+     },
+     {
+      "name": "Zootopia",
+      "aliases": [
+       "Zootropolis"
+      ]
+     },
+     {
+      "name": "Judy Hopps",
+      "aliases": []
+     },
+     {
+      "name": "Nick Wilde",
+      "aliases": []
+     },
+     {
+      "name": "Baymax",
+      "aliases": [
+       "Big Hero 6"
+      ]
+     },
+     {
+      "name": "Hiro",
+      "aliases": []
+     },
+     {
+      "name": "Vanellope",
+      "aliases": [
+       "Wreck-It Ralph"
+      ]
+     },
+     {
+      "name": "Maui",
+      "aliases": []
+     },
+     {
+      "name": "Kristoff",
+      "aliases": []
+     },
+     {
+      "name": "Sven",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Olaf",
+      "aliases": []
+     },
+     {
+      "name": "Stitch",
+      "aliases": [
+       "Lilo & Stitch",
+       "Lilo and Stitch"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Terk",
+     "aliases": [
+      "Terk the Gorilla"
+     ]
+    },
+    "pearlBlurb": "The wisecracking young gorilla who is Tarzan's best friend in Disney's 1999 film, voiced by Rosie O'Donnell.",
+    "validityRule": "Any animated film or character from Walt Disney Animation Studios or Pixar."
+   },
+   "deepCuts": [
+    {
+     "name": "Hans",
+     "aliases": []
+    },
+    {
+     "name": "Pascal",
+     "aliases": []
+    },
+    {
+     "name": "Flynn Rider",
+     "aliases": [
+      "Eugene Fitzherbert"
+     ]
+    },
+    {
+     "name": "Tiana",
+     "aliases": [
+      "The Princess and the Frog"
+     ]
+    },
+    {
+     "name": "Naveen",
+     "aliases": []
+    },
+    {
+     "name": "Mother Gothel",
+     "aliases": []
+    },
+    {
+     "name": "Maximus",
+     "aliases": []
+    },
+    {
+     "name": "Mirabel",
+     "aliases": [
+      "Encanto"
+     ]
+    },
+    {
+     "name": "Bruno",
+     "aliases": []
+    },
+    {
+     "name": "Raya",
+     "aliases": [
+      "Raya and the Last Dragon"
+     ]
+    },
+    {
+     "name": "Sisu",
+     "aliases": []
+    },
+    {
+     "name": "Heihei",
+     "aliases": [
+      "Hei Hei"
+     ]
+    },
+    {
+     "name": "Pua",
+     "aliases": []
+    },
+    {
+     "name": "Mushu",
+     "aliases": []
+    },
+    {
+     "name": "Shang",
+     "aliases": []
+    },
+    {
+     "name": "Li Shang",
+     "aliases": []
+    },
+    {
+     "name": "Philoctetes",
+     "aliases": [
+      "Phil"
+     ]
+    },
+    {
+     "name": "Pegasus",
+     "aliases": []
+    },
+    {
+     "name": "Abu",
+     "aliases": []
+    },
+    {
+     "name": "Iago",
+     "aliases": []
+    },
+    {
+     "name": "Rajah",
+     "aliases": []
+    },
+    {
+     "name": "Rafiki",
+     "aliases": []
+    },
+    {
+     "name": "Zazu",
+     "aliases": []
+    },
+    {
+     "name": "Meeko",
+     "aliases": []
+    },
+    {
+     "name": "Pacha",
+     "aliases": []
+    },
+    {
+     "name": "Nani",
+     "aliases": []
+    },
+    {
+     "name": "Jumba",
+     "aliases": []
+    },
+    {
+     "name": "Pleakley",
+     "aliases": []
+    },
+    {
+     "name": "Doc",
+     "aliases": []
+    },
+    {
+     "name": "Grumpy",
+     "aliases": []
+    },
+    {
+     "name": "Happy",
+     "aliases": []
+    },
+    {
+     "name": "Sleepy",
+     "aliases": []
+    },
+    {
+     "name": "Bashful",
+     "aliases": []
+    },
+    {
+     "name": "Sneezy",
+     "aliases": []
+    },
+    {
+     "name": "Dopey",
+     "aliases": []
+    },
+    {
+     "name": "Evil Queen",
+     "aliases": []
+    },
+    {
+     "name": "Jiminy Cricket",
+     "aliases": []
+    },
+    {
+     "name": "Geppetto",
+     "aliases": []
+    },
+    {
+     "name": "Figaro",
+     "aliases": []
+    },
+    {
+     "name": "Monstro",
+     "aliases": []
+    },
+    {
+     "name": "Timothy Mouse",
+     "aliases": []
+    },
+    {
+     "name": "Thumper",
+     "aliases": []
+    },
+    {
+     "name": "Flower",
+     "aliases": []
+    },
+    {
+     "name": "Prince Charming",
+     "aliases": []
+    },
+    {
+     "name": "Fairy Godmother",
+     "aliases": []
+    },
+    {
+     "name": "Lady Tremaine",
+     "aliases": []
+    },
+    {
+     "name": "Anastasia Tremaine",
+     "aliases": []
+    },
+    {
+     "name": "Drizella",
+     "aliases": []
+    },
+    {
+     "name": "Gus and Jaq",
+     "aliases": [
+      "Jaq"
+     ]
+    },
+    {
+     "name": "Lucifer",
+     "aliases": []
+    },
+    {
+     "name": "White Rabbit",
+     "aliases": []
+    },
+    {
+     "name": "Queen of Hearts",
+     "aliases": []
+    },
+    {
+     "name": "Caterpillar",
+     "aliases": []
+    },
+    {
+     "name": "Tweedledum and Tweedledee",
+     "aliases": []
+    },
+    {
+     "name": "Smee",
+     "aliases": []
+    },
+    {
+     "name": "Wendy",
+     "aliases": []
+    },
+    {
+     "name": "Lady and the Tramp",
+     "aliases": [
+      "Lady"
+     ]
+    },
+    {
+     "name": "Tramp",
+     "aliases": []
+    },
+    {
+     "name": "Aurora",
+     "aliases": [
+      "Sleeping Beauty"
+     ]
+    },
+    {
+     "name": "Prince Phillip",
+     "aliases": []
+    },
+    {
+     "name": "Flora, Fauna and Merryweather",
+     "aliases": []
+    },
+    {
+     "name": "Bagheera",
+     "aliases": []
+    },
+    {
+     "name": "King Louie",
+     "aliases": []
+    },
+    {
+     "name": "Shere Khan",
+     "aliases": []
+    },
+    {
+     "name": "Kaa",
+     "aliases": []
+    },
+    {
+     "name": "Colonel Hathi",
+     "aliases": []
+    },
+    {
+     "name": "Robin Hood",
+     "aliases": []
+    },
+    {
+     "name": "Little John",
+     "aliases": []
+    },
+    {
+     "name": "Prince John",
+     "aliases": []
+    },
+    {
+     "name": "Sir Hiss",
+     "aliases": []
+    },
+    {
+     "name": "Friar Tuck",
+     "aliases": []
+    },
+    {
+     "name": "Kanga",
+     "aliases": []
+    },
+    {
+     "name": "Roo",
+     "aliases": []
+    },
+    {
+     "name": "Christopher Robin",
+     "aliases": []
+    },
+    {
+     "name": "Triton",
+     "aliases": [
+      "King Triton"
+     ]
+    },
+    {
+     "name": "Scuttle",
+     "aliases": []
+    },
+    {
+     "name": "Prince Eric",
+     "aliases": []
+    },
+    {
+     "name": "Flotsam and Jetsam",
+     "aliases": []
+    },
+    {
+     "name": "Beast",
+     "aliases": []
+    },
+    {
+     "name": "Chip",
+     "aliases": []
+    },
+    {
+     "name": "Maurice",
+     "aliases": []
+    },
+    {
+     "name": "LeFou",
+     "aliases": []
+    },
+    {
+     "name": "Sultan",
+     "aliases": []
+    },
+    {
+     "name": "Magic Carpet",
+     "aliases": []
+    },
+    {
+     "name": "Cri-Kee",
+     "aliases": []
+    },
+    {
+     "name": "Pongo",
+     "aliases": []
+    },
+    {
+     "name": "Perdita",
+     "aliases": []
+    },
+    {
+     "name": "Horace and Jasper",
+     "aliases": []
+    },
+    {
+     "name": "Duchess",
+     "aliases": []
+    },
+    {
+     "name": "Thomas O'Malley",
+     "aliases": [
+      "O'Malley"
+     ]
+    },
+    {
+     "name": "Edgar",
+     "aliases": []
+    },
+    {
+     "name": "Basil of Baker Street",
+     "aliases": [
+      "Basil"
+     ]
+    },
+    {
+     "name": "Dawson",
+     "aliases": []
+    },
+    {
+     "name": "Ratigan",
+     "aliases": []
+    },
+    {
+     "name": "Bernard",
+     "aliases": []
+    },
+    {
+     "name": "Bianca",
+     "aliases": []
+    },
+    {
+     "name": "Madame Medusa",
+     "aliases": []
+    },
+    {
+     "name": "Copper",
+     "aliases": []
+    },
+    {
+     "name": "Tod",
+     "aliases": []
+    },
+    {
+     "name": "Hiram",
+     "aliases": []
+    },
+    {
+     "name": "Taran",
+     "aliases": []
+    },
+    {
+     "name": "Gurgi",
+     "aliases": []
+    },
+    {
+     "name": "Hornheart",
+     "aliases": []
+    },
+    {
+     "name": "Oliver",
+     "aliases": [
+      "Oliver & Company"
+     ]
+    },
+    {
+     "name": "Dodger",
+     "aliases": []
+    },
+    {
+     "name": "Fagin",
+     "aliases": []
+    },
+    {
+     "name": "Daisy Duck",
+     "aliases": [
+      "Daisy"
+     ]
+    },
+    {
+     "name": "Pluto",
+     "aliases": []
+    },
+    {
+     "name": "Chip 'n' Dale",
+     "aliases": [
+      "Chip and Dale",
+      "Chip n Dale"
+     ]
+    },
+    {
+     "name": "Scrooge McDuck",
+     "aliases": [
+      "Scrooge"
+     ]
+    },
+    {
+     "name": "Huey, Dewey and Louie",
+     "aliases": [
+      "Huey Dewey and Louie"
+     ]
+    },
+    {
+     "name": "Gyro Gearloose",
+     "aliases": []
+    },
+    {
+     "name": "Clarabelle Cow",
+     "aliases": []
+    },
+    {
+     "name": "Horace Horsecollar",
+     "aliases": []
+    },
+    {
+     "name": "Oswald the Lucky Rabbit",
+     "aliases": [
+      "Oswald"
+     ]
+    },
+    {
+     "name": "Fantasia",
+     "aliases": []
+    },
+    {
+     "name": "Fantasia 2000",
+     "aliases": []
+    },
+    {
+     "name": "Saludos Amigos",
+     "aliases": []
+    },
+    {
+     "name": "The Three Caballeros",
+     "aliases": [
+      "Three Caballeros"
+     ]
+    },
+    {
+     "name": "Make Mine Music",
+     "aliases": []
+    },
+    {
+     "name": "Fun and Fancy Free",
+     "aliases": []
+    },
+    {
+     "name": "Melody Time",
+     "aliases": []
+    },
+    {
+     "name": "The Adventures of Ichabod and Mr. Toad",
+     "aliases": [
+      "Ichabod and Mr Toad"
+     ]
+    },
+    {
+     "name": "One Hundred and One Dalmatians",
+     "aliases": [
+      "101 Dalmatians"
+     ]
+    },
+    {
+     "name": "The Sword in the Stone",
+     "aliases": [
+      "Sword in the Stone"
+     ]
+    },
+    {
+     "name": "The Aristocats",
+     "aliases": [
+      "Aristocats"
+     ]
+    },
+    {
+     "name": "The Rescuers",
+     "aliases": []
+    },
+    {
+     "name": "The Rescuers Down Under",
+     "aliases": []
+    },
+    {
+     "name": "The Fox and the Hound",
+     "aliases": [
+      "Fox and the Hound"
+     ]
+    },
+    {
+     "name": "The Black Cauldron",
+     "aliases": [
+      "Black Cauldron"
+     ]
+    },
+    {
+     "name": "The Great Mouse Detective",
+     "aliases": [
+      "Great Mouse Detective"
+     ]
+    },
+    {
+     "name": "Oliver and Company",
+     "aliases": []
+    },
+    {
+     "name": "Dinosaur",
+     "aliases": []
+    },
+    {
+     "name": "Atlantis: The Lost Empire",
+     "aliases": [
+      "Atlantis"
+     ]
+    },
+    {
+     "name": "Treasure Planet",
+     "aliases": []
+    },
+    {
+     "name": "Brother Bear",
+     "aliases": []
+    },
+    {
+     "name": "Home on the Range",
+     "aliases": []
+    },
+    {
+     "name": "Chicken Little",
+     "aliases": []
+    },
+    {
+     "name": "Meet the Robinsons",
+     "aliases": []
+    },
+    {
+     "name": "Bolt",
+     "aliases": []
+    },
+    {
+     "name": "Big Hero Six",
+     "aliases": []
+    },
+    {
+     "name": "Frozen II",
+     "aliases": [
+      "Frozen 2"
+     ]
+    },
+    {
+     "name": "Strange World",
+     "aliases": []
+    },
+    {
+     "name": "Wish",
+     "aliases": []
+    },
+    {
+     "name": "Toy Story 2",
+     "aliases": []
+    },
+    {
+     "name": "Toy Story 3",
+     "aliases": []
+    },
+    {
+     "name": "Toy Story 4",
+     "aliases": []
+    },
+    {
+     "name": "Monsters University",
+     "aliases": []
+    },
+    {
+     "name": "Inside Out 2",
+     "aliases": []
+    },
+    {
+     "name": "The Good Dinosaur",
+     "aliases": [
+      "Good Dinosaur"
+     ]
+    },
+    {
+     "name": "Arlo",
+     "aliases": []
+    },
+    {
+     "name": "Onward",
+     "aliases": []
+    },
+    {
+     "name": "Soul",
+     "aliases": []
+    },
+    {
+     "name": "Luca",
+     "aliases": []
+    },
+    {
+     "name": "Turning Red",
+     "aliases": []
+    },
+    {
+     "name": "Lightyear",
+     "aliases": []
+    },
+    {
+     "name": "Elemental",
+     "aliases": []
+    },
+    {
+     "name": "Joe Gardner",
+     "aliases": []
+    },
+    {
+     "name": "Ian Lightfoot",
+     "aliases": []
+    },
+    {
+     "name": "Alberto",
+     "aliases": []
+    },
+    {
+     "name": "Mei Lee",
+     "aliases": []
+    },
+    {
+     "name": "Ember",
+     "aliases": []
+    },
+    {
+     "name": "Wade",
+     "aliases": []
+    },
+    {
+     "name": "Heimlich",
+     "aliases": []
+    },
+    {
+     "name": "Princess Atta",
+     "aliases": []
+    },
+    {
+     "name": "Dot",
+     "aliases": []
+    },
+    {
+     "name": "Francis",
+     "aliases": []
+    },
+    {
+     "name": "Rosie",
+     "aliases": []
+    },
+    {
+     "name": "Edna Mode",
+     "aliases": []
+    },
+    {
+     "name": "Frozone",
+     "aliases": [
+      "Lucius Best"
+     ]
+    },
+    {
+     "name": "Syndrome",
+     "aliases": []
+    },
+    {
+     "name": "Violet",
+     "aliases": []
+    },
+    {
+     "name": "Dash",
+     "aliases": []
+    },
+    {
+     "name": "Jack-Jack",
+     "aliases": []
+    },
+    {
+     "name": "Mirage",
+     "aliases": []
+    },
+    {
+     "name": "Sally Carrera",
+     "aliases": [
+      "Sally"
+     ]
+    },
+    {
+     "name": "Doc Hudson",
+     "aliases": []
+    },
+    {
+     "name": "Chick Hicks",
+     "aliases": []
+    },
+    {
+     "name": "Mack",
+     "aliases": []
+    },
+    {
+     "name": "Luigi",
+     "aliases": []
+    },
+    {
+     "name": "Guido",
+     "aliases": []
+    },
+    {
+     "name": "Ramone",
+     "aliases": []
+    },
+    {
+     "name": "Flo",
+     "aliases": []
+    },
+    {
+     "name": "Fillmore",
+     "aliases": []
+    },
+    {
+     "name": "Sarge",
+     "aliases": []
+    },
+    {
+     "name": "Linguini",
+     "aliases": []
+    },
+    {
+     "name": "Colette",
+     "aliases": []
+    },
+    {
+     "name": "Anton Ego",
+     "aliases": []
+    },
+    {
+     "name": "Auguste Gusteau",
+     "aliases": [
+      "Gusteau"
+     ]
+    },
+    {
+     "name": "Skinner",
+     "aliases": []
+    },
+    {
+     "name": "Kevin",
+     "aliases": []
+    },
+    {
+     "name": "Charles Muntz",
+     "aliases": []
+    },
+    {
+     "name": "Bing Bong",
+     "aliases": []
+    },
+    {
+     "name": "Sadness",
+     "aliases": []
+    },
+    {
+     "name": "Anger",
+     "aliases": []
+    },
+    {
+     "name": "Fear",
+     "aliases": []
+    },
+    {
+     "name": "Disgust",
+     "aliases": []
+    },
+    {
+     "name": "Riley",
+     "aliases": []
+    },
+    {
+     "name": "Anxiety",
+     "aliases": []
+    },
+    {
+     "name": "Hector",
+     "aliases": []
+    },
+    {
+     "name": "Ernesto de la Cruz",
+     "aliases": []
+    },
+    {
+     "name": "Mama Imelda",
+     "aliases": []
+    },
+    {
+     "name": "Pepita",
+     "aliases": []
+    },
+    {
+     "name": "Dante",
+     "aliases": []
+    },
+    {
+     "name": "Gill",
+     "aliases": []
+    },
+    {
+     "name": "Bruce",
+     "aliases": []
+    },
+    {
+     "name": "Crush",
+     "aliases": []
+    },
+    {
+     "name": "Squirt",
+     "aliases": []
+    },
+    {
+     "name": "Nigel",
+     "aliases": []
+    },
+    {
+     "name": "Darla",
+     "aliases": []
+    },
+    {
+     "name": "Peach",
+     "aliases": []
+    },
+    {
+     "name": "Gurgle",
+     "aliases": []
+    },
+    {
+     "name": "Bloat",
+     "aliases": []
+    },
+    {
+     "name": "Duke Caboom",
+     "aliases": []
+    },
+    {
+     "name": "Gabby Gabby",
+     "aliases": []
+    },
+    {
+     "name": "Bonnie",
+     "aliases": []
+    },
+    {
+     "name": "Andy",
+     "aliases": []
+    },
+    {
+     "name": "Sid",
+     "aliases": []
+    },
+    {
+     "name": "Stinky Pete",
+     "aliases": []
+    },
+    {
+     "name": "Prospector",
+     "aliases": []
+    },
+    {
+     "name": "Zurg",
+     "aliases": [
+      "Emperor Zurg"
+     ]
+    },
+    {
+     "name": "Lenny",
+     "aliases": []
+    },
+    {
+     "name": "Bullseye",
+     "aliases": []
+    },
+    {
+     "name": "Wheezy",
+     "aliases": []
+    },
+    {
+     "name": "Mr Pricklepants",
+     "aliases": []
+    },
+    {
+     "name": "Trixie",
+     "aliases": []
+    },
+    {
+     "name": "Buttercup",
+     "aliases": []
+    },
+    {
+     "name": "Dolly",
+     "aliases": []
+    },
+    {
+     "name": "Chuckles",
+     "aliases": []
+    },
+    {
+     "name": "Big Baby",
+     "aliases": []
+    },
+    {
+     "name": "Ken",
+     "aliases": []
+    },
+    {
+     "name": "Barbie",
+     "aliases": []
+    },
+    {
+     "name": "Randall",
+     "aliases": []
+    },
+    {
+     "name": "Roz",
+     "aliases": []
+    },
+    {
+     "name": "Celia",
+     "aliases": []
+    },
+    {
+     "name": "George Sanderson",
+     "aliases": []
+    },
+    {
+     "name": "Waternoose",
+     "aliases": []
+    },
+    {
+     "name": "Fungus",
+     "aliases": []
+    },
+    {
+     "name": "Art",
+     "aliases": []
+    },
+    {
+     "name": "Terri and Terry",
+     "aliases": []
+    },
+    {
+     "name": "Squishy",
+     "aliases": []
+    },
+    {
+     "name": "Don Carlton",
+     "aliases": []
+    },
+    {
+     "name": "Dean Hardscrabble",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a shade or tint of a colour",
+   "category": "Everyday",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Crimson",
+      "aliases": []
+     },
+     {
+      "name": "Scarlet",
+      "aliases": []
+     },
+     {
+      "name": "Turquoise",
+      "aliases": []
+     },
+     {
+      "name": "Navy",
+      "aliases": [
+       "Navy Blue"
+      ]
+     },
+     {
+      "name": "Burgundy",
+      "aliases": []
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Maroon",
+      "aliases": []
+     },
+     {
+      "name": "Teal",
+      "aliases": []
+     },
+     {
+      "name": "Emerald",
+      "aliases": [
+       "Emerald Green"
+      ]
+     },
+     {
+      "name": "Lavender",
+      "aliases": []
+     },
+     {
+      "name": "Indigo",
+      "aliases": []
+     },
+     {
+      "name": "Magenta",
+      "aliases": []
+     },
+     {
+      "name": "Beige",
+      "aliases": []
+     },
+     {
+      "name": "Mauve",
+      "aliases": []
+     },
+     {
+      "name": "Lilac",
+      "aliases": []
+     },
+     {
+      "name": "Violet",
+      "aliases": []
+     },
+     {
+      "name": "Peach",
+      "aliases": []
+     },
+     {
+      "name": "Coral",
+      "aliases": []
+     },
+     {
+      "name": "Salmon",
+      "aliases": []
+     },
+     {
+      "name": "Mustard",
+      "aliases": []
+     },
+     {
+      "name": "Olive",
+      "aliases": [
+       "Olive Green"
+      ]
+     },
+     {
+      "name": "Khaki",
+      "aliases": []
+     },
+     {
+      "name": "Ivory",
+      "aliases": []
+     },
+     {
+      "name": "Cream",
+      "aliases": []
+     },
+     {
+      "name": "Charcoal",
+      "aliases": []
+     },
+     {
+      "name": "Azure",
+      "aliases": []
+     }
+    ],
+    "rare": [
+     {
+      "name": "Cobalt",
+      "aliases": [
+       "Cobalt Blue"
+      ]
+     },
+     {
+      "name": "Sapphire",
+      "aliases": []
+     },
+     {
+      "name": "Cerulean",
+      "aliases": []
+     },
+     {
+      "name": "Vermilion",
+      "aliases": [
+       "Vermillion"
+      ]
+     },
+     {
+      "name": "Amber",
+      "aliases": []
+     },
+     {
+      "name": "Ochre",
+      "aliases": [
+       "Ocher"
+      ]
+     },
+     {
+      "name": "Sienna",
+      "aliases": [
+       "Burnt Sienna"
+      ]
+     },
+     {
+      "name": "Umber",
+      "aliases": [
+       "Burnt Umber"
+      ]
+     },
+     {
+      "name": "Taupe",
+      "aliases": []
+     },
+     {
+      "name": "Aquamarine",
+      "aliases": []
+     },
+     {
+      "name": "Periwinkle",
+      "aliases": []
+     },
+     {
+      "name": "Lime",
+      "aliases": [
+       "Lime Green"
+      ]
+     },
+     {
+      "name": "Mint",
+      "aliases": [
+       "Mint Green"
+      ]
+     },
+     {
+      "name": "Sage",
+      "aliases": [
+       "Sage Green"
+      ]
+     },
+     {
+      "name": "Forest Green",
+      "aliases": []
+     },
+     {
+      "name": "Sky Blue",
+      "aliases": []
+     },
+     {
+      "name": "Royal Blue",
+      "aliases": []
+     },
+     {
+      "name": "Baby Blue",
+      "aliases": []
+     },
+     {
+      "name": "Powder Blue",
+      "aliases": []
+     },
+     {
+      "name": "Midnight Blue",
+      "aliases": []
+     },
+     {
+      "name": "Prussian Blue",
+      "aliases": []
+     },
+     {
+      "name": "Ultramarine",
+      "aliases": []
+     },
+     {
+      "name": "Cornflower Blue",
+      "aliases": []
+     },
+     {
+      "name": "Denim",
+      "aliases": []
+     },
+     {
+      "name": "Steel Blue",
+      "aliases": []
+     },
+     {
+      "name": "Slate",
+      "aliases": [
+       "Slate Grey",
+       "Slate Gray"
+      ]
+     },
+     {
+      "name": "Silver",
+      "aliases": []
+     },
+     {
+      "name": "Gold",
+      "aliases": []
+     },
+     {
+      "name": "Bronze",
+      "aliases": []
+     },
+     {
+      "name": "Copper",
+      "aliases": []
+     },
+     {
+      "name": "Rust",
+      "aliases": []
+     },
+     {
+      "name": "Terracotta",
+      "aliases": [
+       "Terra Cotta"
+      ]
+     },
+     {
+      "name": "Tan",
+      "aliases": []
+     },
+     {
+      "name": "Sand",
+      "aliases": []
+     },
+     {
+      "name": "Chestnut",
+      "aliases": []
+     },
+     {
+      "name": "Mahogany",
+      "aliases": []
+     },
+     {
+      "name": "Chocolate",
+      "aliases": []
+     },
+     {
+      "name": "Coffee",
+      "aliases": []
+     },
+     {
+      "name": "Caramel",
+      "aliases": []
+     },
+     {
+      "name": "Cinnamon",
+      "aliases": []
+     },
+     {
+      "name": "Hazel",
+      "aliases": []
+     },
+     {
+      "name": "Auburn",
+      "aliases": []
+     },
+     {
+      "name": "Russet",
+      "aliases": []
+     },
+     {
+      "name": "Sepia",
+      "aliases": []
+     },
+     {
+      "name": "Rose",
+      "aliases": [
+       "Rose Pink"
+      ]
+     },
+     {
+      "name": "Blush",
+      "aliases": []
+     },
+     {
+      "name": "Hot Pink",
+      "aliases": []
+     },
+     {
+      "name": "Cerise",
+      "aliases": []
+     },
+     {
+      "name": "Carmine",
+      "aliases": []
+     },
+     {
+      "name": "Ruby",
+      "aliases": []
+     },
+     {
+      "name": "Garnet",
+      "aliases": []
+     },
+     {
+      "name": "Cherry",
+      "aliases": []
+     },
+     {
+      "name": "Raspberry",
+      "aliases": []
+     },
+     {
+      "name": "Plum",
+      "aliases": []
+     },
+     {
+      "name": "Aubergine",
+      "aliases": [
+       "Eggplant"
+      ]
+     },
+     {
+      "name": "Orchid",
+      "aliases": []
+     },
+     {
+      "name": "Amethyst",
+      "aliases": []
+     },
+     {
+      "name": "Heliotrope",
+      "aliases": []
+     },
+     {
+      "name": "Puce",
+      "aliases": []
+     },
+     {
+      "name": "Wine",
+      "aliases": []
+     },
+     {
+      "name": "Claret",
+      "aliases": []
+     },
+     {
+      "name": "Oxblood",
+      "aliases": []
+     },
+     {
+      "name": "Celadon",
+      "aliases": []
+     },
+     {
+      "name": "Viridian",
+      "aliases": []
+     },
+     {
+      "name": "Verdigris",
+      "aliases": []
+     },
+     {
+      "name": "Malachite",
+      "aliases": []
+     },
+     {
+      "name": "Moss Green",
+      "aliases": []
+     },
+     {
+      "name": "Pea Green",
+      "aliases": []
+     },
+     {
+      "name": "Apple Green",
+      "aliases": []
+     },
+     {
+      "name": "Kelly Green",
+      "aliases": []
+     },
+     {
+      "name": "Hunter Green",
+      "aliases": []
+     },
+     {
+      "name": "British Racing Green",
+      "aliases": []
+     },
+     {
+      "name": "Racing Green",
+      "aliases": []
+     },
+     {
+      "name": "Bottle Green",
+      "aliases": []
+     },
+     {
+      "name": "Lincoln Green",
+      "aliases": []
+     },
+     {
+      "name": "Paris Green",
+      "aliases": []
+     },
+     {
+      "name": "Sea Green",
+      "aliases": []
+     },
+     {
+      "name": "Seafoam",
+      "aliases": [
+       "Sea Foam Green",
+       "Seafoam Green"
+      ]
+     },
+     {
+      "name": "Pistachio",
+      "aliases": []
+     },
+     {
+      "name": "Avocado",
+      "aliases": []
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Fuchsia",
+      "aliases": []
+     },
+     {
+      "name": "Chartreuse",
+      "aliases": []
+     }
+    ],
+    "pearl": {
+     "name": "Glaucous",
+     "aliases": [
+      "Glaucous Blue"
+     ]
+    },
+    "pearlBlurb": "A dusty blue-green-grey, the colour of a bloom on plums and grapes, and one of the more obscure shades you'll find in a paint chart.",
+    "validityRule": "Any recognised named shade of red, blue, green, yellow, brown, purple, pink, grey or any other colour."
+   },
+   "deepCuts": [
+    {
+     "name": "Asparagus",
+     "aliases": []
+    },
+    {
+     "name": "Citron",
+     "aliases": []
+    },
+    {
+     "name": "Lemon",
+     "aliases": [
+      "Lemon Yellow"
+     ]
+    },
+    {
+     "name": "Canary Yellow",
+     "aliases": [
+      "Canary"
+     ]
+    },
+    {
+     "name": "Primrose",
+     "aliases": []
+    },
+    {
+     "name": "Buttercup Yellow",
+     "aliases": []
+    },
+    {
+     "name": "Saffron",
+     "aliases": []
+    },
+    {
+     "name": "Marigold",
+     "aliases": []
+    },
+    {
+     "name": "Goldenrod",
+     "aliases": []
+    },
+    {
+     "name": "Straw",
+     "aliases": []
+    },
+    {
+     "name": "Flax",
+     "aliases": []
+    },
+    {
+     "name": "Wheat",
+     "aliases": []
+    },
+    {
+     "name": "Buff",
+     "aliases": []
+    },
+    {
+     "name": "Fawn",
+     "aliases": []
+    },
+    {
+     "name": "Camel",
+     "aliases": []
+    },
+    {
+     "name": "Biscuit",
+     "aliases": []
+    },
+    {
+     "name": "Oatmeal",
+     "aliases": []
+    },
+    {
+     "name": "Ecru",
+     "aliases": []
+    },
+    {
+     "name": "Bone",
+     "aliases": []
+    },
+    {
+     "name": "Alabaster",
+     "aliases": []
+    },
+    {
+     "name": "Pearl",
+     "aliases": []
+    },
+    {
+     "name": "Champagne",
+     "aliases": []
+    },
+    {
+     "name": "Linen",
+     "aliases": []
+    },
+    {
+     "name": "Parchment",
+     "aliases": []
+    },
+    {
+     "name": "Vanilla",
+     "aliases": []
+    },
+    {
+     "name": "Magnolia",
+     "aliases": []
+    },
+    {
+     "name": "Platinum",
+     "aliases": []
+    },
+    {
+     "name": "Gunmetal",
+     "aliases": []
+    },
+    {
+     "name": "Pewter",
+     "aliases": []
+    },
+    {
+     "name": "Ash Grey",
+     "aliases": [
+      "Ash Gray"
+     ]
+    },
+    {
+     "name": "Dove Grey",
+     "aliases": [
+      "Dove Gray"
+     ]
+    },
+    {
+     "name": "Battleship Grey",
+     "aliases": [
+      "Battleship Gray"
+     ]
+    },
+    {
+     "name": "Graphite",
+     "aliases": []
+    },
+    {
+     "name": "Onyx",
+     "aliases": []
+    },
+    {
+     "name": "Jet",
+     "aliases": [
+      "Jet Black"
+     ]
+    },
+    {
+     "name": "Ebony",
+     "aliases": []
+    },
+    {
+     "name": "Raven",
+     "aliases": []
+    },
+    {
+     "name": "Sable",
+     "aliases": []
+    },
+    {
+     "name": "Obsidian",
+     "aliases": []
+    },
+    {
+     "name": "Midnight",
+     "aliases": []
+    },
+    {
+     "name": "Steel",
+     "aliases": []
+    },
+    {
+     "name": "Venetian Red",
+     "aliases": []
+    },
+    {
+     "name": "Indian Red",
+     "aliases": []
+    },
+    {
+     "name": "Tuscan Red",
+     "aliases": []
+    },
+    {
+     "name": "Brick Red",
+     "aliases": []
+    },
+    {
+     "name": "Barn Red",
+     "aliases": []
+    },
+    {
+     "name": "Fire Engine Red",
+     "aliases": []
+    },
+    {
+     "name": "Pillar Box Red",
+     "aliases": []
+    },
+    {
+     "name": "Tomato",
+     "aliases": []
+    },
+    {
+     "name": "Coquelicot",
+     "aliases": []
+    },
+    {
+     "name": "Flame",
+     "aliases": []
+    },
+    {
+     "name": "Persimmon",
+     "aliases": []
+    },
+    {
+     "name": "Tangerine",
+     "aliases": []
+    },
+    {
+     "name": "Pumpkin",
+     "aliases": []
+    },
+    {
+     "name": "Apricot",
+     "aliases": []
+    },
+    {
+     "name": "Melon",
+     "aliases": []
+    },
+    {
+     "name": "Cantaloupe",
+     "aliases": []
+    },
+    {
+     "name": "Burnt Orange",
+     "aliases": []
+    },
+    {
+     "name": "Carrot",
+     "aliases": []
+    },
+    {
+     "name": "Rose Gold",
+     "aliases": []
+    },
+    {
+     "name": "Dusty Rose",
+     "aliases": []
+    },
+    {
+     "name": "Shocking Pink",
+     "aliases": []
+    },
+    {
+     "name": "Flamingo",
+     "aliases": []
+    },
+    {
+     "name": "Bubblegum",
+     "aliases": []
+    },
+    {
+     "name": "Candy Pink",
+     "aliases": []
+    },
+    {
+     "name": "Salmon Pink",
+     "aliases": []
+    },
+    {
+     "name": "Baby Pink",
+     "aliases": []
+    },
+    {
+     "name": "Carnation",
+     "aliases": []
+    },
+    {
+     "name": "Thistle",
+     "aliases": []
+    },
+    {
+     "name": "Wisteria",
+     "aliases": []
+    },
+    {
+     "name": "Mulberry",
+     "aliases": []
+    },
+    {
+     "name": "Damson",
+     "aliases": []
+    },
+    {
+     "name": "Byzantium",
+     "aliases": []
+    },
+    {
+     "name": "Tyrian Purple",
+     "aliases": [
+      "Royal Purple"
+     ]
+    },
+    {
+     "name": "Imperial Purple",
+     "aliases": []
+    },
+    {
+     "name": "Grape",
+     "aliases": []
+    },
+    {
+     "name": "Lavender Blush",
+     "aliases": []
+    },
+    {
+     "name": "Lapis Lazuli",
+     "aliases": [
+      "Lapis"
+     ]
+    },
+    {
+     "name": "Egyptian Blue",
+     "aliases": []
+    },
+    {
+     "name": "Han Blue",
+     "aliases": []
+    },
+    {
+     "name": "Persian Blue",
+     "aliases": []
+    },
+    {
+     "name": "Oxford Blue",
+     "aliases": []
+    },
+    {
+     "name": "Cambridge Blue",
+     "aliases": []
+    },
+    {
+     "name": "Duck Egg Blue",
+     "aliases": [
+      "Duck Egg"
+     ]
+    },
+    {
+     "name": "Cadet Blue",
+     "aliases": []
+    },
+    {
+     "name": "Air Force Blue",
+     "aliases": []
+    },
+    {
+     "name": "Alice Blue",
+     "aliases": []
+    },
+    {
+     "name": "Delft Blue",
+     "aliases": []
+    },
+    {
+     "name": "Dodger Blue",
+     "aliases": []
+    },
+    {
+     "name": "Peacock Blue",
+     "aliases": []
+    },
+    {
+     "name": "Robin's Egg Blue",
+     "aliases": []
+    },
+    {
+     "name": "Smalt",
+     "aliases": []
+    },
+    {
+     "name": "Tiffany Blue",
+     "aliases": []
+    },
+    {
+     "name": "Lawn Green",
+     "aliases": []
+    },
+    {
+     "name": "Shamrock",
+     "aliases": []
+    },
+    {
+     "name": "Olive Drab",
+     "aliases": []
+    },
+    {
+     "name": "Army Green",
+     "aliases": []
+    },
+    {
+     "name": "Toffee",
+     "aliases": []
+    },
+    {
+     "name": "Butterscotch",
+     "aliases": []
+    },
+    {
+     "name": "Fudge",
+     "aliases": []
+    },
+    {
+     "name": "Café au Lait",
+     "aliases": [
+      "Cafe au Lait"
+     ]
+    },
+    {
+     "name": "Chamois",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "prompt": "Name a general or military commander",
+   "category": "History",
+   "answers": {
+    "shallows": [
+     {
+      "name": "Napoleon Bonaparte",
+      "aliases": [
+       "Napoleon",
+       "Napoleon I"
+      ]
+     },
+     {
+      "name": "Alexander the Great",
+      "aliases": [
+       "Alexander III of Macedon"
+      ]
+     },
+     {
+      "name": "Julius Caesar",
+      "aliases": [
+       "Caesar"
+      ]
+     },
+     {
+      "name": "Hannibal",
+      "aliases": [
+       "Hannibal Barca"
+      ]
+     },
+     {
+      "name": "Genghis Khan",
+      "aliases": [
+       "Chinggis Khan",
+       "Temujin"
+      ]
+     }
+    ],
+    "schooler": [
+     {
+      "name": "Duke of Wellington",
+      "aliases": [
+       "Wellington",
+       "Arthur Wellesley"
+      ]
+     },
+     {
+      "name": "George Patton",
+      "aliases": [
+       "Patton",
+       "George S. Patton"
+      ]
+     },
+     {
+      "name": "Dwight Eisenhower",
+      "aliases": [
+       "Eisenhower",
+       "Ike",
+       "Dwight D. Eisenhower"
+      ]
+     },
+     {
+      "name": "Erwin Rommel",
+      "aliases": [
+       "Rommel",
+       "Desert Fox"
+      ]
+     },
+     {
+      "name": "Bernard Montgomery",
+      "aliases": [
+       "Montgomery",
+       "Monty"
+      ]
+     },
+     {
+      "name": "Horatio Nelson",
+      "aliases": [
+       "Nelson",
+       "Lord Nelson"
+      ]
+     },
+     {
+      "name": "George Washington",
+      "aliases": [
+       "Washington"
+      ]
+     },
+     {
+      "name": "Ulysses S. Grant",
+      "aliases": [
+       "Ulysses Grant",
+       "Grant"
+      ]
+     },
+     {
+      "name": "Robert E. Lee",
+      "aliases": [
+       "Robert Lee",
+       "Lee"
+      ]
+     },
+     {
+      "name": "Scipio Africanus",
+      "aliases": [
+       "Scipio"
+      ]
+     },
+     {
+      "name": "Saladin",
+      "aliases": [
+       "Salah ad-Din"
+      ]
+     },
+     {
+      "name": "Georgy Zhukov",
+      "aliases": [
+       "Zhukov",
+       "Marshal Zhukov"
+      ]
+     },
+     {
+      "name": "Douglas MacArthur",
+      "aliases": [
+       "MacArthur"
+      ]
+     },
+     {
+      "name": "Mikhail Kutuzov",
+      "aliases": [
+       "Kutuzov"
+      ]
+     },
+     {
+      "name": "Giuseppe Garibaldi",
+      "aliases": [
+       "Garibaldi"
+      ]
+     },
+     {
+      "name": "Simon Bolivar",
+      "aliases": [
+       "Simón Bolívar",
+       "Bolivar"
+      ]
+     },
+     {
+      "name": "Attila the Hun",
+      "aliases": [
+       "Attila"
+      ]
+     },
+     {
+      "name": "Pompey",
+      "aliases": [
+       "Pompey the Great",
+       "Gnaeus Pompeius Magnus"
+      ]
+     },
+     {
+      "name": "Mark Antony",
+      "aliases": [
+       "Marcus Antonius",
+       "Marc Antony"
+      ]
+     },
+     {
+      "name": "Marcus Agrippa",
+      "aliases": [
+       "Agrippa"
+      ]
+     }
+    ],
+    "rare": [
+     {
+      "name": "Gaius Marius",
+      "aliases": [
+       "Marius"
+      ]
+     },
+     {
+      "name": "Sulla",
+      "aliases": [
+       "Lucius Cornelius Sulla"
+      ]
+     },
+     {
+      "name": "Crassus",
+      "aliases": [
+       "Marcus Licinius Crassus"
+      ]
+     },
+     {
+      "name": "Germanicus",
+      "aliases": []
+     },
+     {
+      "name": "Belisarius",
+      "aliases": []
+     },
+     {
+      "name": "Flavius Aetius",
+      "aliases": [
+       "Aetius"
+      ]
+     },
+     {
+      "name": "Stilicho",
+      "aliases": []
+     },
+     {
+      "name": "Vercingetorix",
+      "aliases": []
+     },
+     {
+      "name": "Arminius",
+      "aliases": [
+       "Hermann"
+      ]
+     },
+     {
+      "name": "Spartacus",
+      "aliases": []
+     },
+     {
+      "name": "Leonidas",
+      "aliases": []
+     },
+     {
+      "name": "Themistocles",
+      "aliases": []
+     },
+     {
+      "name": "Pericles",
+      "aliases": []
+     },
+     {
+      "name": "Miltiades",
+      "aliases": []
+     },
+     {
+      "name": "Epaminondas",
+      "aliases": []
+     },
+     {
+      "name": "Alcibiades",
+      "aliases": []
+     },
+     {
+      "name": "Lysander",
+      "aliases": []
+     },
+     {
+      "name": "Xenophon",
+      "aliases": []
+     },
+     {
+      "name": "Philip II of Macedon",
+      "aliases": [
+       "Philip of Macedon"
+      ]
+     },
+     {
+      "name": "Ptolemy I Soter",
+      "aliases": [
+       "Ptolemy"
+      ]
+     },
+     {
+      "name": "Seleucus I Nicator",
+      "aliases": [
+       "Seleucus"
+      ]
+     },
+     {
+      "name": "Antigonus",
+      "aliases": []
+     },
+     {
+      "name": "Pyrrhus",
+      "aliases": [
+       "Pyrrhus of Epirus"
+      ]
+     },
+     {
+      "name": "Hamilcar Barca",
+      "aliases": [
+       "Hamilcar"
+      ]
+     },
+     {
+      "name": "Hasdrubal",
+      "aliases": []
+     },
+     {
+      "name": "El Cid",
+      "aliases": [
+       "Rodrigo Diaz de Vivar"
+      ]
+     },
+     {
+      "name": "Edward the Black Prince",
+      "aliases": [
+       "Black Prince"
+      ]
+     },
+     {
+      "name": "Harold Godwinson",
+      "aliases": [
+       "Harold II"
+      ]
+     },
+     {
+      "name": "Charles Martel",
+      "aliases": []
+     },
+     {
+      "name": "Tariq ibn Ziyad",
+      "aliases": [
+       "Tariq ibn Ziyad"
+      ]
+     },
+     {
+      "name": "Khalid ibn al-Walid",
+      "aliases": [
+       "Khalid ibn Walid"
+      ]
+     },
+     {
+      "name": "Baibars",
+      "aliases": [
+       "Baybars"
+      ]
+     },
+     {
+      "name": "Tamerlane",
+      "aliases": [
+       "Timur",
+       "Tamurlane"
+      ]
+     },
+     {
+      "name": "Batu Khan",
+      "aliases": []
+     },
+     {
+      "name": "Hulagu Khan",
+      "aliases": [
+       "Hulegu"
+      ]
+     },
+     {
+      "name": "Jebe",
+      "aliases": []
+     },
+     {
+      "name": "Oda Nobunaga",
+      "aliases": []
+     },
+     {
+      "name": "Toyotomi Hideyoshi",
+      "aliases": []
+     },
+     {
+      "name": "Tokugawa Ieyasu",
+      "aliases": []
+     },
+     {
+      "name": "Minamoto no Yoshitsune",
+      "aliases": [
+       "Yoshitsune"
+      ]
+     },
+     {
+      "name": "Takeda Shingen",
+      "aliases": []
+     },
+     {
+      "name": "Yi Sun-sin",
+      "aliases": [
+       "Yi Sunsin"
+      ]
+     },
+     {
+      "name": "Zhuge Liang",
+      "aliases": []
+     },
+     {
+      "name": "Cao Cao",
+      "aliases": []
+     },
+     {
+      "name": "Guan Yu",
+      "aliases": []
+     },
+     {
+      "name": "Yue Fei",
+      "aliases": []
+     },
+     {
+      "name": "Qi Jiguang",
+      "aliases": []
+     },
+     {
+      "name": "Zheng He",
+      "aliases": []
+     },
+     {
+      "name": "Chiang Kai-shek",
+      "aliases": [
+       "Chiang Kaishek"
+      ]
+     },
+     {
+      "name": "Zhu De",
+      "aliases": []
+     },
+     {
+      "name": "Peng Dehuai",
+      "aliases": []
+     },
+     {
+      "name": "Vo Nguyen Giap",
+      "aliases": [
+       "Giap",
+       "Võ Nguyên Giáp"
+      ]
+     },
+     {
+      "name": "Chandragupta Maurya",
+      "aliases": []
+     },
+     {
+      "name": "Shivaji",
+      "aliases": [
+       "Shivaji Bhonsle"
+      ]
+     },
+     {
+      "name": "Rani Lakshmibai",
+      "aliases": [
+       "Rani of Jhansi",
+       "Lakshmibai"
+      ]
+     },
+     {
+      "name": "Tipu Sultan",
+      "aliases": []
+     },
+     {
+      "name": "Hyder Ali",
+      "aliases": []
+     },
+     {
+      "name": "Ranjit Singh",
+      "aliases": []
+     },
+     {
+      "name": "Shaka Zulu",
+      "aliases": [
+       "Shaka",
+       "Shaka kaSenzangakhona"
+      ]
+     },
+     {
+      "name": "Cetshwayo",
+      "aliases": [
+       "Cetewayo"
+      ]
+     },
+     {
+      "name": "Sundiata Keita",
+      "aliases": [
+       "Sundiata"
+      ]
+     },
+     {
+      "name": "Samori Toure",
+      "aliases": [
+       "Samory Toure"
+      ]
+     },
+     {
+      "name": "Yaa Asantewaa",
+      "aliases": []
+     },
+     {
+      "name": "Prince Eugene of Savoy",
+      "aliases": [
+       "Eugene of Savoy"
+      ]
+     },
+     {
+      "name": "Duke of Marlborough",
+      "aliases": [
+       "Marlborough",
+       "John Churchill"
+      ]
+     },
+     {
+      "name": "Oliver Cromwell",
+      "aliases": [
+       "Cromwell"
+      ]
+     },
+     {
+      "name": "Thomas Fairfax",
+      "aliases": []
+     },
+     {
+      "name": "Prince Rupert",
+      "aliases": [
+       "Rupert of the Rhine"
+      ]
+     },
+     {
+      "name": "Wallenstein",
+      "aliases": [
+       "Albrecht von Wallenstein"
+      ]
+     },
+     {
+      "name": "Tilly",
+      "aliases": []
+     },
+     {
+      "name": "Turenne",
+      "aliases": []
+     },
+     {
+      "name": "Conde",
+      "aliases": [
+       "Prince de Conde",
+       "Condé"
+      ]
+     },
+     {
+      "name": "Vauban",
+      "aliases": []
+     },
+     {
+      "name": "Marshal Ney",
+      "aliases": [
+       "Michel Ney",
+       "Ney"
+      ]
+     },
+     {
+      "name": "Joachim Murat",
+      "aliases": [
+       "Murat"
+      ]
+     },
+     {
+      "name": "Jean Lannes",
+      "aliases": [
+       "Lannes"
+      ]
+     },
+     {
+      "name": "Louis-Nicolas Davout",
+      "aliases": [
+       "Davout"
+      ]
+     },
+     {
+      "name": "Andre Massena",
+      "aliases": [
+       "Massena",
+       "Masséna"
+      ]
+     },
+     {
+      "name": "Soult",
+      "aliases": [
+       "Nicolas Soult"
+      ]
+     },
+     {
+      "name": "Bernadotte",
+      "aliases": [
+       "Jean-Baptiste Bernadotte"
+      ]
+     }
+    ],
+    "redHerring": [
+     {
+      "name": "Sun Tzu",
+      "aliases": []
+     },
+     {
+      "name": "Joan of Arc",
+      "aliases": [
+       "Jeanne d'Arc"
+      ]
+     }
+    ],
+    "pearl": {
+     "name": "Subutai",
+     "aliases": [
+      "Subedei"
+     ]
+    },
+    "pearlBlurb": "The Mongol general who planned campaigns from Korea to Hungary and, by many accounts, never lost a battle.",
+    "validityRule": "Any real general, admiral, marshal or other military commander from any era or country."
+   },
+   "deepCuts": [
+    {
+     "name": "Grouchy",
+     "aliases": []
+    },
+    {
+     "name": "Blucher",
+     "aliases": [
+      "Gebhard Leberecht von Blücher",
+      "Blücher"
+     ]
+    },
+    {
+     "name": "Gneisenau",
+     "aliases": []
+    },
+    {
+     "name": "Scharnhorst",
+     "aliases": []
+    },
+    {
+     "name": "Clausewitz",
+     "aliases": [
+      "Carl von Clausewitz"
+     ]
+    },
+    {
+     "name": "Moltke the Elder",
+     "aliases": [
+      "Helmuth von Moltke"
+     ]
+    },
+    {
+     "name": "Moltke the Younger",
+     "aliases": []
+    },
+    {
+     "name": "Hindenburg",
+     "aliases": [
+      "Paul von Hindenburg"
+     ]
+    },
+    {
+     "name": "Ludendorff",
+     "aliases": [
+      "Erich Ludendorff"
+     ]
+    },
+    {
+     "name": "Schlieffen",
+     "aliases": [
+      "Alfred von Schlieffen"
+     ]
+    },
+    {
+     "name": "Falkenhayn",
+     "aliases": []
+    },
+    {
+     "name": "Haig",
+     "aliases": [
+      "Douglas Haig"
+     ]
+    },
+    {
+     "name": "Kitchener",
+     "aliases": [
+      "Lord Kitchener"
+     ]
+    },
+    {
+     "name": "Allenby",
+     "aliases": [
+      "Edmund Allenby"
+     ]
+    },
+    {
+     "name": "Foch",
+     "aliases": [
+      "Ferdinand Foch"
+     ]
+    },
+    {
+     "name": "Joffre",
+     "aliases": [
+      "Joseph Joffre"
+     ]
+    },
+    {
+     "name": "Petain",
+     "aliases": [
+      "Philippe Pétain",
+      "Pétain"
+     ]
+    },
+    {
+     "name": "Nivelle",
+     "aliases": []
+    },
+    {
+     "name": "Pershing",
+     "aliases": [
+      "John J. Pershing",
+      "Black Jack Pershing"
+     ]
+    },
+    {
+     "name": "Lawrence of Arabia",
+     "aliases": [
+      "T. E. Lawrence"
+     ]
+    },
+    {
+     "name": "Slim",
+     "aliases": [
+      "William Slim"
+     ]
+    },
+    {
+     "name": "Mountbatten",
+     "aliases": [
+      "Louis Mountbatten"
+     ]
+    },
+    {
+     "name": "Wavell",
+     "aliases": []
+    },
+    {
+     "name": "Auchinleck",
+     "aliases": []
+    },
+    {
+     "name": "Alan Brooke",
+     "aliases": [
+      "Alanbrooke"
+     ]
+    },
+    {
+     "name": "Bradley",
+     "aliases": [
+      "Omar Bradley"
+     ]
+    },
+    {
+     "name": "Joseph Stilwell",
+     "aliases": [
+      "Stilwell"
+     ]
+    },
+    {
+     "name": "Chester Nimitz",
+     "aliases": [
+      "Nimitz"
+     ]
+    },
+    {
+     "name": "Isoroku Yamamoto",
+     "aliases": [
+      "Yamamoto"
+     ]
+    },
+    {
+     "name": "Tomoyuki Yamashita",
+     "aliases": []
+    },
+    {
+     "name": "Guderian",
+     "aliases": [
+      "Heinz Guderian"
+     ]
+    },
+    {
+     "name": "Manstein",
+     "aliases": [
+      "Erich von Manstein"
+     ]
+    },
+    {
+     "name": "von Rundstedt",
+     "aliases": [
+      "Gerd von Rundstedt"
+     ]
+    },
+    {
+     "name": "Paulus",
+     "aliases": [
+      "Friedrich Paulus"
+     ]
+    },
+    {
+     "name": "Kesselring",
+     "aliases": [
+      "Albert Kesselring"
+     ]
+    },
+    {
+     "name": "Doenitz",
+     "aliases": [
+      "Karl Dönitz",
+      "Dönitz"
+     ]
+    },
+    {
+     "name": "Raeder",
+     "aliases": []
+    },
+    {
+     "name": "Konev",
+     "aliases": [
+      "Ivan Konev"
+     ]
+    },
+    {
+     "name": "Rokossovsky",
+     "aliases": []
+    },
+    {
+     "name": "Chuikov",
+     "aliases": [
+      "Vasily Chuikov"
+     ]
+    },
+    {
+     "name": "Vasilevsky",
+     "aliases": []
+    },
+    {
+     "name": "Suvorov",
+     "aliases": [
+      "Alexander Suvorov"
+     ]
+    },
+    {
+     "name": "Barclay de Tolly",
+     "aliases": []
+    },
+    {
+     "name": "Bagration",
+     "aliases": [
+      "Pyotr Bagration"
+     ]
+    },
+    {
+     "name": "Tukhachevsky",
+     "aliases": []
+    },
+    {
+     "name": "Brusilov",
+     "aliases": []
+    },
+    {
+     "name": "Budyonny",
+     "aliases": []
+    },
+    {
+     "name": "Pancho Villa",
+     "aliases": [
+      "Francisco Villa"
+     ]
+    },
+    {
+     "name": "Emiliano Zapata",
+     "aliases": [
+      "Zapata"
+     ]
+    },
+    {
+     "name": "Santa Anna",
+     "aliases": [
+      "Antonio Lopez de Santa Anna"
+     ]
+    },
+    {
+     "name": "Jose de San Martin",
+     "aliases": [
+      "José de San Martín",
+      "San Martin"
+     ]
+    },
+    {
+     "name": "Bernardo O'Higgins",
+     "aliases": [
+      "O'Higgins"
+     ]
+    },
+    {
+     "name": "Antonio Jose de Sucre",
+     "aliases": [
+      "Sucre"
+     ]
+    },
+    {
+     "name": "Toussaint Louverture",
+     "aliases": [
+      "Toussaint L'Ouverture"
+     ]
+    },
+    {
+     "name": "Jean-Jacques Dessalines",
+     "aliases": [
+      "Dessalines"
+     ]
+    },
+    {
+     "name": "Francisco Pizarro",
+     "aliases": [
+      "Pizarro"
+     ]
+    },
+    {
+     "name": "Hernan Cortes",
+     "aliases": [
+      "Hernán Cortés",
+      "Cortes"
+     ]
+    },
+    {
+     "name": "Pedro de Alvarado",
+     "aliases": []
+    },
+    {
+     "name": "Lautaro",
+     "aliases": []
+    },
+    {
+     "name": "Tecumseh",
+     "aliases": []
+    },
+    {
+     "name": "Sitting Bull",
+     "aliases": []
+    },
+    {
+     "name": "Crazy Horse",
+     "aliases": []
+    },
+    {
+     "name": "Geronimo",
+     "aliases": []
+    },
+    {
+     "name": "Cochise",
+     "aliases": []
+    },
+    {
+     "name": "Red Cloud",
+     "aliases": []
+    },
+    {
+     "name": "Chief Joseph",
+     "aliases": []
+    },
+    {
+     "name": "Andrew Jackson",
+     "aliases": []
+    },
+    {
+     "name": "Zachary Taylor",
+     "aliases": []
+    },
+    {
+     "name": "Winfield Scott",
+     "aliases": []
+    },
+    {
+     "name": "William Tecumseh Sherman",
+     "aliases": [
+      "Sherman",
+      "Tecumseh Sherman"
+     ]
+    },
+    {
+     "name": "Stonewall Jackson",
+     "aliases": [
+      "Thomas Jackson"
+     ]
+    },
+    {
+     "name": "Philip Sheridan",
+     "aliases": [
+      "Sheridan"
+     ]
+    },
+    {
+     "name": "George McClellan",
+     "aliases": [
+      "McClellan"
+     ]
+    },
+    {
+     "name": "George Meade",
+     "aliases": [
+      "Meade"
+     ]
+    },
+    {
+     "name": "James Longstreet",
+     "aliases": [
+      "Longstreet"
+     ]
+    },
+    {
+     "name": "J. E. B. Stuart",
+     "aliases": [
+      "Jeb Stuart"
+     ]
+    },
+    {
+     "name": "Nathan Bedford Forrest",
+     "aliases": []
+    },
+    {
+     "name": "George Custer",
+     "aliases": [
+      "Custer"
+     ]
+    },
+    {
+     "name": "Benedict Arnold",
+     "aliases": []
+    },
+    {
+     "name": "Nathanael Greene",
+     "aliases": []
+    },
+    {
+     "name": "Horatio Gates",
+     "aliases": []
+    },
+    {
+     "name": "Lafayette",
+     "aliases": [
+      "Marquis de Lafayette"
+     ]
+    },
+    {
+     "name": "Rochambeau",
+     "aliases": []
+    },
+    {
+     "name": "Cornwallis",
+     "aliases": [
+      "Lord Cornwallis"
+     ]
+    },
+    {
+     "name": "William Howe",
+     "aliases": []
+    },
+    {
+     "name": "Henry Clinton",
+     "aliases": []
+    },
+    {
+     "name": "John Burgoyne",
+     "aliases": [
+      "Burgoyne"
+     ]
+    },
+    {
+     "name": "Wolfe",
+     "aliases": [
+      "James Wolfe"
+     ]
+    },
+    {
+     "name": "Montcalm",
+     "aliases": [
+      "Louis-Joseph de Montcalm"
+     ]
+    },
+    {
+     "name": "Isaac Brock",
+     "aliases": [
+      "Brock"
+     ]
+    },
+    {
+     "name": "Francis Drake",
+     "aliases": [
+      "Drake"
+     ]
+    },
+    {
+     "name": "Robert Blake",
+     "aliases": []
+    },
+    {
+     "name": "Edward Hawke",
+     "aliases": []
+    },
+    {
+     "name": "Anson",
+     "aliases": [
+      "George Anson"
+     ]
+    },
+    {
+     "name": "Rodney",
+     "aliases": [
+      "George Rodney"
+     ]
+    },
+    {
+     "name": "Collingwood",
+     "aliases": [
+      "Cuthbert Collingwood"
+     ]
+    },
+    {
+     "name": "Jellicoe",
+     "aliases": [
+      "John Jellicoe"
+     ]
+    },
+    {
+     "name": "David Beatty",
+     "aliases": [
+      "Beatty"
+     ]
+    },
+    {
+     "name": "Fisher",
+     "aliases": [
+      "Jacky Fisher"
+     ]
+    },
+    {
+     "name": "Admiral Togo",
+     "aliases": [
+      "Togo Heihachiro",
+      "Togo"
+     ]
+    },
+    {
+     "name": "Doria",
+     "aliases": [
+      "Andrea Doria"
+     ]
+    },
+    {
+     "name": "Barbarossa",
+     "aliases": [
+      "Hayreddin Barbarossa"
+     ]
+    },
+    {
+     "name": "Don John of Austria",
+     "aliases": []
+    },
+    {
+     "name": "Jan Sobieski",
+     "aliases": [
+      "John III Sobieski",
+      "Sobieski"
+     ]
+    },
+    {
+     "name": "Stefan Batory",
+     "aliases": []
+    },
+    {
+     "name": "Skanderbeg",
+     "aliases": []
+    },
+    {
+     "name": "Janos Hunyadi",
+     "aliases": [
+      "John Hunyadi",
+      "Hunyadi"
+     ]
+    },
+    {
+     "name": "Jan Zizka",
+     "aliases": [
+      "Jan Žižka"
+     ]
+    },
+    {
+     "name": "Bohdan Khmelnytsky",
+     "aliases": []
+    },
+    {
+     "name": "Tadeusz Kosciuszko",
+     "aliases": [
+      "Kosciuszko",
+      "Kościuszko"
+     ]
+    },
+    {
+     "name": "Jozef Pilsudski",
+     "aliases": [
+      "Józef Piłsudski",
+      "Pilsudski"
+     ]
+    },
+    {
+     "name": "Marshal Mannerheim",
+     "aliases": [
+      "Mannerheim"
+     ]
+    },
+    {
+     "name": "Ataturk",
+     "aliases": [
+      "Mustafa Kemal Ataturk",
+      "Mustafa Kemal",
+      "Atatürk"
+     ]
+    },
+    {
+     "name": "Enver Pasha",
+     "aliases": []
+    },
+    {
+     "name": "Gordon",
+     "aliases": [
+      "Charles Gordon",
+      "Chinese Gordon"
+     ]
+    },
+    {
+     "name": "Moshe Dayan",
+     "aliases": [
+      "Dayan"
+     ]
+    },
+    {
+     "name": "Ariel Sharon",
+     "aliases": [
+      "Sharon"
+     ]
+    },
+    {
+     "name": "Yitzhak Rabin",
+     "aliases": []
+    },
+    {
+     "name": "Colin Powell",
+     "aliases": []
+    },
+    {
+     "name": "Norman Schwarzkopf",
+     "aliases": [
+      "Schwarzkopf"
+     ]
+    },
+    {
+     "name": "Tommy Franks",
+     "aliases": []
+    },
+    {
+     "name": "David Petraeus",
+     "aliases": [
+      "Petraeus"
+     ]
+    },
+    {
+     "name": "Stanley McChrystal",
+     "aliases": []
+    },
+    {
+     "name": "Gerald Templer",
+     "aliases": []
+    },
+    {
+     "name": "Henry V",
+     "aliases": []
+    },
+    {
+     "name": "William the Conqueror",
+     "aliases": [
+      "William I"
+     ]
+    },
+    {
+     "name": "Richard the Lionheart",
+     "aliases": [
+      "Richard I"
+     ]
+    },
+    {
+     "name": "Charlemagne",
+     "aliases": [
+      "Charles the Great"
+     ]
+    }
+   ]
+  }
+ ]
+}
